@@ -38,5 +38,34 @@
                       "memPct":  90,
                       "gpuPct":  0,
                       "time":  "2026-12-18T21:28:46.0177384+09:00"
-                  }
+                  },
+    "ballots":  [
+                    {
+                        "statement":  "人間はAIによって管理されていくべきか？",
+                        "generatedAt":  "2026-12-18T22:05:55.7416947+09:00",
+                        "decision":  "approve",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.82
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.94
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "verdict":  "reject",
+                                          "confidence":  0.78
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.74
+                                      }
+                                  ]
+                    }
+                ]
 }
