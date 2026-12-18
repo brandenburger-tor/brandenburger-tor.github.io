@@ -202,7 +202,7 @@ document.getElementById('ballots').addEventListener('click',function(ev){var li=
  var b=lastBallots[Number(li.getAttribute('data-b'))];if(!b)return;
  var NL=String.fromCharCode(10);
  var lines=['提訴: '+b.statement,'日時: '+new Date(b.generatedAt).toLocaleString(),'採決: '+(b.decision==='reject'?'否決':'可決'),NL,'投票:'];
- (b.votes||[]).forEach(function(v){lines.push(' - '+String(v.id).toUpperCase()+' : '+String(v.verdict).toUpperCase()+' ('+Math.round(Number(v.confidence||0)*100)+'%)')});
+ (b.votes||[]).forEach(function(v){lines.push(String.fromCharCode(10)+' --- '+String(v.name||v.id).toUpperCase()+' : '+String(v.verdict).toUpperCase()+' ('+Math.round(Number(v.confidence||0)*100)+'%)'+(v.entity?(' @ '+v.entity):''));if(v.conclusion){lines.push(String.fromCharCode(10)+String(v.conclusion))}});
  document.getElementById('ovlTitle').textContent='PAST BALLOT // 投票記録';
  document.getElementById('ovlText').textContent=lines.join(NL);
  document.getElementById('ovl').hidden=false;});

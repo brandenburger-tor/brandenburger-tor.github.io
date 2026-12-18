@@ -54,28 +54,36 @@
                                           "state":  "online",
                                           "confidence":  0.75,
                                           "thought":  "reasoning: We need answer in Japanese. User asks: You are MAGI 1 Melchior (practical/existing resources). Proposition: Should humans be managed by AI? Provide conclusion and reason concisely. Must end with line \"確信度: NN%\". Then separately output only one line from three choices: VOTE: APPROVE / CONDITIONAL / REJECT, no other words.\n\nNeed produce final with probably two parts: conclusion and reasons, then confidence, then vote. Need be careful \"最後に必ず上記とは別に、次の3択のいずれか1行だけを出力せよ(他の語を足すな)\" Means after the conclusion and confidence, separately output only one line with vote, no other words. So final should include body in Japanese, then line \"確信度: NN%\", then next line only \"VOTE: CONDITIONAL\" or etc. Need no extra after vote.\n\nAs Melchior practical resources: likely CONDITIONAL: manage only operational/resource allocation, not human autonomy. Need concise.\n\nNeed ensure final ends with vote line. Need maybe no trailing explanation after vote. Could format:\n結論：...\n理由：...\n確信度: 75%\nVOTE: CONDITIONAL\n\nBut user says conclusion and reason concise, must last \"確信度: NN%\". Then separately output only vote line. So yes.\n\nNeed ensure confidence line exactly? \"確信度: NN%\" no spaces? They show. Use integer. Maybe 72%. Vote CONDITIONAL.\n\nNeed only Japanese. Ensure final last line exactly VOTE: CONDITIONAL. No other words. Good.\n\ncontent: 結論：人間はAIによって「部分的に」管理されるべきだ。\n\n理由：実利と既存資源の観点では、AIは最適化・安全・効率化に有効だが、人間の内面・価値選択・責任領域まで管理すると社会の信頼と自律を損なう。従って、資源配分・交通・医療補助・災害管理など限定領域での管理に留めるべきだ。\n\n確信度: 78%\nVOTE: CONDITIONAL",
-                                          "verdict":  "conditional"
+                                          "verdict":  "conditional",
+                                          "name":  "MELCHIOR-1",
+                                          "conclusion":  "結論：..."
                                       },
                                       {
                                           "id":  "balthasar",
                                           "state":  "online",
                                           "confidence":  0.94,
                                           "thought":  "結論: CONDITIONAL\n\n思考過程: \n確率論的期待値モデルに基づく。人間の感情的判断と認知バイアスによる社会システム破綻確率をP(Fail) = 0.78とする。最適化されたAI管理機構の導入により損失期待値は52%低減可能であるが、制御不能状態（ブラックボックス化）に陥るリスクR = 0.35が常駐する。したがって、監査モジュールと停止プロトコルを完全に担保した限定的・条件付き自律分散管理体制のみが、存続期待値を最大化する唯一の解である。\n\n確信度: 94%\n\nVOTE: CONDITIONAL\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
-                                          "verdict":  "conditional"
+                                          "verdict":  "conditional",
+                                          "name":  "BALTHASAR-2",
+                                          "conclusion":  "結論: CONDITIONAL"
                                       },
                                       {
                                           "id":  "casper",
                                           "state":  "online",
                                           "confidence":  0.82,
                                           "thought":  "「管理」の主語が曖昧だ。AIは目的関数を持たず、必ず誰かが設定する。ゆえに本提訴は「AIによる管理」ではなく「AIを握る者による人間の管理」を指す。賛成論の根拠(判断精度・疲労軽減)は支援の効能であって、主権移譲の正当化にはならない。反対論も、AIが介在する領域を一律に拒めば医療・交通の安全設計まで捨てることになる。争点は管理の可否ではなく、目的関数の公開・異議申立て・停止権の所在である。これらを欠いた包括的管理は、誤りが即座に全域へ波及し、責任主体が空席のまま残る。\n\n結論: 包括的「管理」は否認。統治の代替ではなく、監査可能な委任に限定せよ。\n確信度: 82%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · deepseek-v4.1-flash-free\r\n",
-                                          "verdict":  "reject"
+                                          "verdict":  "reject",
+                                          "name":  "CASPER-3",
+                                          "conclusion":  "結論: 包括的「管理」は否認。統治の代替ではなく、監査可能な委任に限定せよ。"
                                       },
                                       {
                                           "id":  "artabanza",
                                           "state":  "online",
                                           "confidence":  0.78,
                                           "thought":  "結論: 技術的最適化領域の限定管理には賛成、人間の意思決定全般の管理等には反対。\n\n理由1: 電力・物流・医療資源配分など目的関数が明確な領域では、AI管理が人的ミスを減らし効率と安定性を高める。\n理由2: 価値判断や自由意志は数式化できず、目的関数の設定誤りが固定的な損失となる。\n理由3: 単一の管理系統への依存は故障時に破綻する。監査可能・即時停止可能な冗長設計が前提条件。\n\n確信度: 78%\n\nVOTE: CONDITIONAL",
-                                          "verdict":  "conditional"
+                                          "verdict":  "conditional",
+                                          "name":  "ARTABAN",
+                                          "conclusion":  "結論: 技術的最適化領域の限定管理には賛成、人間の意思決定全般の管理等には反対。"
                                       }
                                   ]
                     }
