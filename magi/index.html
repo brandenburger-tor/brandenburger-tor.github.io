@@ -110,8 +110,8 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       <div class="bt">決議</div><div class="bs mono">RESOLUTION</div>
       <div class="resV vt-none" id="res">決議未定</div>
       <div class="tally mono" id="tally" hidden></div>
-      <div class="dsTitle" id="dsTitle" hidden>少数意見</div>
-      <ul class="dissent" id="dissent"></ul>
+      <div class="dsTitle" id="dsTitle">PAST BALLOTS // 過去の投票</div>
+      <ul class="dissent" id="ballots"><li class="note">投票記録なし</li></ul>
     </div>
     </div>
   <div class="ovl" id="ovl" hidden><div class="ovlBox"><div class="ovlHead"><span id="ovlTitle"></span><button id="ovlX" class="ovlX mono" type="button">閉じる ✕</button></div><div class="ovlText" id="ovlText"></div></div></div>
@@ -160,13 +160,15 @@ function render(status){
  else if(votes.length){var total=votes.length;verdict='conditional';
   if(count.reject*2>total)verdict='rejected';else if(count.approve===total)verdict='approved';}
  var res=document.getElementById('res');
- if(!verdict){res.textContent='決議未定';res.className='resV vt-none';document.getElementById('tally').hidden=true;document.getElementById('dsTitle').hidden=true;document.getElementById('dissent').innerHTML=''}
+ if(!verdict){res.textContent='決議未定';res.className='resV vt-none';document.getElementById('tally').hidden=true}
  else{var labels={approved:'可決',rejected:'否決'};verdict=(verdict==='conditional')?'approved':verdict;
   res.textContent=labels[verdict];res.className='resV vt-'+verdict;
   var tl=document.getElementById('tally');tl.hidden=false;tl.innerHTML='<span>approve: '+count.approve+'</span><span>cond: '+count.conditional+'</span><span>reject: '+count.reject+'</span>';
-  var dis=Array.isArray(declared&&declared.dissent)?declared.dissent:systems.filter(function(s){return s.verdict&&s.verdict!==(verdict==='approved'?'approve':verdict==='rejected'?'reject':'conditional')}).map(function(s){return s.meta.name+' ('+s.verdict+', '+Math.round(s.confidence*100)+'%)'});
-  document.getElementById('dsTitle').hidden=false;
-  document.getElementById('dissent').innerHTML=dis.length?dis.map(function(x){return '<li>'+escapeHtml(String(x))+'</li>'}).join(''):'<li class="note">なし</li>'}
+  var bl=Array.isArray(status&&status.ballots)?status.ballots.slice().reverse():[];
+  lastBallots=bl;
+  var bel=document.getElementById('ballots');
+  bel.innerHTML=bl.length?bl.slice(0,5).map(function(b,i){var d=new Date(b.generatedAt);var lab=b.decision==='reject'?'否決':'可決';var col=b.decision==='reject'?'var(--red)':'var(--teal)';
+   return '<li class="brow" data-b="'+i+'" style="cursor:pointer"><b style="color:'+col+'">'+lab+'</b> <span class="mono" style="color:#6d7a88">'+pad(d.getMonth()+1)+'/'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())+'</span> — '+escapeHtml(String(b.statement).slice(0,30))+'</li>'}).join(''):'<li class="note">投票記録なし</li>'}
  document.getElementById('statusList').innerHTML=systems.map(function(s){var c=s.state==='online'?'#4fd1c5':s.state==='deliberating'?'#e8b34b':'#39434e';
   var eng=s.meta.engine?'<span class="mono" style="color:#6d7a88;font-size:10px;margin-left:8px">('+s.meta.engine+')</span>':'';
   var tag=s.meta.role.indexOf('MAGI-')===0?('-'+s.meta.role.slice(5)):'';
@@ -191,6 +193,15 @@ function poll(){fetch('status.json?t='+Date.now()).then(function(r){if(!r.ok)thr
 poll();setInterval(poll,8000);
 // 思考の全文をモーダル(別窓風の重ね表示)で開く
 var lastThoughts=[];
+var lastBallots=[];
+document.getElementById('ballots').addEventListener('click',function(ev){var li=ev.target.closest?ev.target.closest('.brow'):null;if(!li)return;
+ var b=lastBallots[Number(li.getAttribute('data-b'))];if(!b)return;
+ var NL=String.fromCharCode(10);
+ var lines=['提訴: '+b.statement,'日時: '+new Date(b.generatedAt).toLocaleString(),'採決: '+(b.decision==='reject'?'否決':'可決'),NL,'投票:'];
+ (b.votes||[]).forEach(function(v){lines.push(' - '+String(v.id).toUpperCase()+' : '+String(v.verdict).toUpperCase()+' ('+Math.round(Number(v.confidence||0)*100)+'%)')});
+ document.getElementById('ovlTitle').textContent='PAST BALLOT // 投票記録';
+ document.getElementById('ovlText').textContent=lines.join(NL);
+ document.getElementById('ovl').hidden=false;});
 document.getElementById('thoughts').addEventListener('click',function(ev){
  var col=ev.target.closest?ev.target.closest('.tcol'):null;if(!col)return;
  var i=Number(col.getAttribute('data-i'));var s=lastThoughts[i];if(!s)return;
