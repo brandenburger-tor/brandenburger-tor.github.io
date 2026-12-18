@@ -27,7 +27,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .box::before{content:"";position:absolute;left:-1px;top:-1px;width:18px;height:18px;border-left:2px solid var(--gold);border-top:2px solid var(--gold)}
 .box::after{content:"";position:absolute;right:-1px;bottom:-1px;width:18px;height:18px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .bt{color:var(--gold);font-size:16px;font-weight:700;letter-spacing:.3em}
-.bs{color:var(--dim);font-size:10px;letter-spacing:.3em;margin-bottom:10px}
+.bs{color:#e6e2d6;font-size:10px;letter-spacing:.3em;margin-bottom:10px}
 .stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word}
 .stmt b{color:var(--gold)}
 .cluster{position:relative;height:470px;max-width:760px;margin:0 auto}
@@ -106,12 +106,16 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 33 L50 38 M50 50 L27 50 M50 50 L73 50 M50 62 L50 65" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
       <div class="core">MAGI</div>
     </div></div>
-    <div class="box">
-      <div class="bt">決議</div><div class="bs mono">RESOLUTION</div>
-      <div class="resV vt-none" id="res">決議未定</div>
-      <div class="tally mono" id="tally" hidden></div>
-      <div class="dsTitle" id="dsTitle">PAST BALLOTS // 過去の投票</div>
-      <ul class="dissent" id="ballots"><li class="note">投票記録なし</li></ul>
+    <div class="colL">
+      <div class="box">
+        <div class="bt">決議</div><div class="bs mono">RESOLUTION</div>
+        <div class="resV vt-none" id="res">決議未定</div>
+        <div class="tally mono" id="tally" hidden></div>
+      </div>
+      <div class="box" style="margin-top:12px">
+        <div class="bt" style="color:var(--gold)">過去の投票</div><div class="bs mono" style="color:#e6e2d6">PAST BALLOTS</div>
+        <ul class="dissent" id="ballots"><li class="note">投票記録なし</li></ul>
+      </div>
     </div>
     </div>
   <div class="ovl" id="ovl" hidden><div class="ovlBox"><div class="ovlHead"><span id="ovlTitle"></span><button id="ovlX" class="ovlX mono" type="button">閉じる ✕</button></div><div class="ovlText" id="ovlText"></div></div></div>
