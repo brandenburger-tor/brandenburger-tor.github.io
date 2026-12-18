@@ -103,7 +103,7 @@ function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0]
  return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v}}
 function render(status){
  var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
- document.getElementById('stmt').innerHTML=status&&status.statement?'escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
+ document.getElementById('stmt').innerHTML=status&&status.statement?escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
  var cluster=document.getElementById('cluster');
  Array.prototype.slice.call(cluster.querySelectorAll('.hex')).forEach(function(n){n.remove()});
  var glyphs={approve:'承認',reject:'否定',conditional:'条件付'};var stateLabel={online:'ON-LINE',deliberating:'審議中',idle:'STANDBY'};
