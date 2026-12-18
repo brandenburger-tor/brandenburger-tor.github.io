@@ -36,6 +36,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .hexName{font-weight:700;letter-spacing:.1em;font-size:13px}
 .hexRole{font-size:9px;letter-spacing:.25em;opacity:.75;margin-top:1px}
 .hexVerdict{font-size:26px;font-weight:900;margin-top:8px;letter-spacing:.35em}
+.hex.v-reject .hexVerdict,.hex.v-conditional .hexVerdict,.hex.v-approve .hexVerdict{color:#05070a}
 .hexState{font-size:9px;letter-spacing:.22em;margin-top:4px}.v-reject .hexName,.v-reject .hexRole,.v-conditional .hexName,.v-conditional .hexRole,.v-approve .hexName,.v-approve .hexRole{color:inherit;opacity:.9}
 .hexConf{margin-top:6px;height:3px;background:#1d2630}.hexConfFill{height:100%}
 .idle{background:rgba(30,38,46,.85);color:#7c8894}
@@ -160,7 +161,7 @@ function render(status){
   if(count.reject*2>total)verdict='rejected';else if(count.approve===total)verdict='approved';}
  var res=document.getElementById('res');
  if(!verdict){res.textContent='決議未定';res.className='resV vt-none';document.getElementById('tally').hidden=true;document.getElementById('dsTitle').hidden=true;document.getElementById('dissent').innerHTML=''}
- else{var labels={approved:'承認',conditional:'条件付可決',rejected:'否決'};
+ else{var labels={approved:'可決',rejected:'否決'};verdict=(verdict==='conditional')?'approved':verdict;
   res.textContent=labels[verdict];res.className='resV vt-'+verdict;
   var tl=document.getElementById('tally');tl.hidden=false;tl.innerHTML='<span>approve: '+count.approve+'</span><span>cond: '+count.conditional+'</span><span>reject: '+count.reject+'</span>';
   var dis=Array.isArray(declared&&declared.dissent)?declared.dissent:systems.filter(function(s){return s.verdict&&s.verdict!==(verdict==='approved'?'approve':verdict==='rejected'?'reject':'conditional')}).map(function(s){return s.meta.name+' ('+s.verdict+', '+Math.round(s.confidence*100)+'%)'});
