@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAGI Control Room</title>
+<style>
+:root{--gold:#e8b34b;--teal:#4fd1c5;--red:#e05656;--violet:#a884e0;--line:#2b3540;--dim:#6d7a88;--ink:#e6e2d6}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07090b 70%) fixed #07090b;color:var(--ink);font-family:"Segoe UI",Meiryo,sans-serif;letter-spacing:.02em}
+.mono{font-family:Consolas,"Courier New",monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:18px 20px 40px}
+.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.brand{font-size:22px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
+.brand small{color:var(--dim);font-size:11px;letter-spacing:.2em;margin-left:10px}
+.time{font-size:26px;color:var(--gold);text-shadow:0 0 12px rgba(232,179,75,.45);text-align:right}
+.sub{font-size:11px;color:var(--dim)}
+.stage{display:grid;grid-template-columns:minmax(230px,300px) minmax(340px,1fr) minmax(230px,300px);gap:14px;align-items:start}
+@media(max-width:980px){.stage{grid-template-columns:1fr}}
+.box{border:1px solid var(--line);background:rgba(14,19,24,.85);border-radius:4px;padding:14px;position:relative}
+.box::before{content:"";position:absolute;left:-1px;top:-1px;width:18px;height:18px;border-left:2px solid var(--gold);border-top:2px solid var(--gold)}
+.box::after{content:"";position:absolute;right:-1px;bottom:-1px;width:18px;height:18px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold)}
+.bt{color:var(--gold);font-size:16px;font-weight:700;letter-spacing:.3em}
+.bs{color:var(--dim);font-size:10px;letter-spacing:.3em;margin-bottom:10px}
+.stmt{color:#aeb8c2;font-size:12px;line-height:1.6;word-break:break-word}
+.stmt b{color:var(--gold)}
+.cluster{position:relative;min-height:470px}
+.wires{position:absolute;inset:0;width:100%;height:100%}
+.hex{position:absolute;clip-path:polygon(8% 0,92% 0,100% 12%,100% 88%,92% 100%,8% 100%);background:rgba(16,22,28,.92);padding:16px 18px}
+.hexName{font-weight:700;letter-spacing:.12em;font-size:15px}
+.hexRole{font-size:10px;letter-spacing:.3em;opacity:.75;margin-top:2px}
+.hexVerdict{font-size:30px;font-weight:800;margin-top:8px;letter-spacing:.35em}
+.hexState{font-size:10px;letter-spacing:.25em;margin-top:6px}
+.hexConf{margin-top:8px;height:4px;background:#1d2630}.hexConfFill{height:100%}
+.idle{background:rgba(30,38,46,.85);color:#7c8894}
+.delib{background:rgba(36,30,16,.95);color:var(--gold);animation:pulse 1.2s ease-in-out infinite}
+.online{background:#0e3a3e;color:var(--teal)}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.core{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:12px;box-shadow:0 0 24px rgba(232,179,75,.25)}
+.resV{font-size:30px;font-weight:800;letter-spacing:.3em;margin:10px 0}
+.vt-approved{color:var(--teal)}.vt-conditional{color:var(--gold)}.vt-rejected{color:var(--red)}.vt-none{color:#55606c}
+.tally{display:flex;gap:14px;font-size:11px;color:#8b96a2}
+.dsTitle{color:var(--gold);font-size:11px;letter-spacing:.25em;margin:12px 0 4px}
+.dissent{margin:0;padding-left:18px;font-size:12px;color:#aeb8c2}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:980px){.row{grid-template-columns:1fr}}
+.srow{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed #1d2630;font-size:12px}
+.dot{width:8px;height:8px;border-radius:50%}
+.thoughts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:6px}
+.tcol{border:1px solid #1d2630;border-radius:3px;padding:10px;max-height:320px;overflow-y:auto}
+.tname{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
+.ttext{font-size:11px;line-height:1.55;white-space:pre-wrap;word-break:break-word;color:#c6cdd5}
+.note{color:#55606c;font-size:12px}
+.err{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div><span class="brand">MAGI</span><small class="mono">三系統 + 補助系統 ARTABANZA // 審議状態</small></div>
+    <div class="mono"><div class="time" id="clock">--:--:--</div><div class="sub">LOCAL TIME</div></div>
+  </div>
+  <div class="stage">
+    <div class="box">
+      <div class="bt">提訴</div><div class="bs mono">PROPOSITION</div>
+      <div class="stmt" id="stmt"><span class="note">提訴データなし</span></div>
+    </div>
+    <div class="box"><div class="cluster" id="cluster">
+      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 14 L50 47 M50 47 L20 62 M50 47 L80 62 M50 60 L50 85" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
+      <div class="core">MAGI</div>
+    </div></div>
+    <div class="box">
+      <div class="bt">決議</div><div class="bs mono">RESOLUTION</div>
+      <div class="resV vt-none" id="res">決議未定</div>
+      <div class="tally mono" id="tally" hidden></div>
+      <div class="dsTitle" id="dsTitle" hidden>少数意見</div>
+      <ul class="dissent" id="dissent"></ul>
+    </div>
+  </div>
+  <div class="row">
+    <div class="box"><div class="bs mono">MAGI 系統状態</div><div id="statusList"></div></div>
+    <div class="box"><div class="bs mono">TELEMETRY</div><div class="note">計測データなし</div></div>
+  </div>
+  <div class="box" style="margin-top:14px"><div class="bs mono">各系統の思考</div><div class="thoughts" id="thoughts"><div class="note">審議待機中</div></div></div>
+  <div class="note" id="err" style="margin-top:8px"></div>
+</div>
+<script>
+var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',pos:'top:0%;left:50%;transform:translateX(-50%);width:46%'},
+{id:'casper',name:'CASPER',role:'MAGI-2',pos:'top:52%;left:0%;width:40%'},
+{id:'melchior',name:'MELCHIOR',role:'MAGI-3',pos:'top:52%;right:0%;left:auto;width:40%'},
+{id:'artabanza',name:'ARTABANZA',role:'AUX',pos:'top:84%;left:50%;transform:translateX(-50%);width:30%;min-width:150px'}];
+function pad(n){return String(n).padStart(2,'0')}
+function tick(){var d=new Date();document.getElementById('clock').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
+setInterval(tick,1000);tick();
+function escapeHtml(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0];
+ var st=String((r&&r.state)||'idle').toLowerCase();st=(st==='online'||st==='on-line')?'online':(st==='deliberating')?'deliberating':'idle';
+ var c=Number(r&&r.confidence);if(!isFinite(c))c=0;if(c>1&&c<=100)c=c/100;c=Math.max(0,Math.min(1,c));
+ var v=String((r&&(r.verdict||r.vote))||'').toLowerCase();v=(v==='approve'||v==='reject'||v==='conditional')?v:null;
+ return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v}}
+function render(status){
+ var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
+ document.getElementById('stmt').innerHTML=status&&status.statement?'<b>提訴 // </b>'+escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
+ var cluster=document.getElementById('cluster');
+ Array.prototype.slice.call(cluster.querySelectorAll('.hex')).forEach(function(n){n.remove()});
+ var glyphs={approve:'承認',reject:'否定',conditional:'条件付'};var stateLabel={online:'ON-LINE',deliberating:'審議中',idle:'STANDBY'};
+ systems.forEach(function(s){var d=document.createElement('div');
+  d.className='hex '+(s.state==='online'?'online':s.state==='deliberating'?'delib':'idle');
+  d.setAttribute('style',s.meta.pos);
+  d.innerHTML='<div class="hexName">'+s.meta.name+(s.meta.role==='AUX'?' <span style="color:#a884e0">//AUX</span>':'')+'</div>'+
+   '<div class="hexRole">'+s.meta.role+'</div>'+
+   '<div class="hexVerdict">'+(glyphs[s.verdict]||'—')+'</div>'+
+   '<div class="hexState">'+stateLabel[s.state]+'</div>'+
+   (s.state==='online'?'<div class="hexConf"><div class="hexConfFill" style="width:'+Math.round(s.confidence*100)+'%;background:currentColor"></div></div>':'');
+  cluster.appendChild(d)});
+ var votes=systems.filter(function(s){return s.state==='online'&&s.verdict});
+ var count={approve:0,conditional:0,reject:0};votes.forEach(function(s){count[s.verdict]++});
+ var declared=status&&status.decision,dv=String((declared&&declared.verdict)||'').toLowerCase();
+ var verdict=null;if(dv==='approved'||dv==='conditional'||dv==='rejected')verdict=dv;
+ else if(votes.length){var total=votes.length;verdict='conditional';
+  if(count.reject*2>total)verdict='rejected';else if(count.approve===total)verdict='approved';}
+ var res=document.getElementById('res');
+ if(!verdict){res.textContent='決議未定';res.className='resV vt-none';document.getElementById('tally').hidden=true;document.getElementById('dsTitle').hidden=true;document.getElementById('dissent').innerHTML=''}
+ else{var labels={approved:'承認',conditional:'条件付可決',rejected:'否決'};
+  res.textContent=labels[verdict];res.className='resV vt-'+verdict;
+  var tl=document.getElementById('tally');tl.hidden=false;tl.innerHTML='<span>approve: '+count.approve+'</span><span>cond: '+count.conditional+'</span><span>reject: '+count.reject+'</span>';
+  var dis=Array.isArray(declared&&declared.dissent)?declared.dissent:systems.filter(function(s){return s.verdict&&s.verdict!==(verdict==='approved'?'approve':verdict==='rejected'?'reject':'conditional')}).map(function(s){return s.meta.name+' ('+s.verdict+', '+Math.round(s.confidence*100)+'%)'});
+  document.getElementById('dsTitle').hidden=false;
+  document.getElementById('dissent').innerHTML=dis.length?dis.map(function(x){return '<li>'+escapeHtml(String(x))+'</li>'}).join(''):'<li class="note">なし</li>'}
+ document.getElementById('statusList').innerHTML=systems.map(function(s){var c=s.state==='online'?'#4fd1c5':s.state==='deliberating'?'#e8b34b':'#39434e';
+  return '<div class="srow"><span class="dot" style="background:'+c+'"></span><span>'+s.meta.name+'</span><span style="margin-left:auto;color:'+c+'">'+stateLabel[s.state]+'</span></div>'}).join('');
+ var act=systems.filter(function(s){return s.thought});
+ document.getElementById('thoughts').innerHTML=act.length?act.map(function(s){return '<div class="tcol"><div class="tname mono">'+s.meta.name+' // '+s.meta.role+'</div><div class="ttext">'+escapeHtml(s.thought)+'</div></div>'}).join(''):'<div class="note">審議待機中</div>';
+ document.getElementById('err').textContent=''}
+function poll(){fetch('status.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(render).catch(function(e){document.getElementById('err').textContent='状態の読み取り失敗: '+e.message})}
+poll();setInterval(poll,8000);
+</script>
+</body>
+</html>
