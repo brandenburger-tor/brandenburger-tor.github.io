@@ -171,7 +171,18 @@ function render(status){
   var eng=s.meta.engine?'<span class="mono" style="color:#6d7a88;font-size:10px;margin-left:8px">('+s.meta.engine+')</span>':'';
   var tag=s.meta.role.indexOf('MAGI-')===0?('-'+s.meta.role.slice(5)):'';
   return '<div class="srow"><span class="dot" style="background:'+c+'"></span><span>'+s.meta.name+tag+' '+eng+'</span><span style="margin-left:auto;color:'+c+'">'+stateLabel[s.state]+'</span></div>'}).join('');
- setProc(!!(status&&status.statement),systems.some(function(s){return s.state==='deliberating'}),verdict);
+setProc(!!(status&&status.statement),systems.some(function(s){return s.state==='deliberating'}),verdict);
+ var tel=Array.isArray(status&&status.telemetry)?status.telemetry[0]:(status&&status.telemetry)||null;
+ var telBox=document.getElementById('tel');
+ if(tel&&typeof tel==='object'){
+  var row=function(label,val,pct,valTxt){pct=Math.max(0,Math.min(100,Number(pct)||0));
+   return '<div class="tel"><span class="telLabel mono">'+label+'</span><div class="telBar"><i style="width:'+pct+'%"></i></div><span class="telVal mono">'+valTxt+'</span></div>'};
+  var parts='';
+  if(tel.cpu!=null)parts+=row('CPU',tel.cpu,tel.cpu,tel.cpu+' %');
+  if(tel.memPct!=null)parts+=row('RAM',tel.memPct,tel.memPct,String(tel.memUsedGB)+' / '+String(tel.memTotalGB)+' GB');
+  if(tel.gpuPct!=null){var gv=tel.gpuPct+' %'+(tel.gpuTempC!=null?' / '+tel.gpuTempC+'°C':'');parts+=row('GPU',tel.gpuPct,tel.gpuPct,gv);}
+  telBox.innerHTML=parts||'<div class="note">計測データなし</div>';
+ } else telBox.innerHTML='<div class="note">計測データなし</div>';
  var act=systems.filter(function(s){return s.thought}).map(function(s,i){s.ti=i;return s});
  lastThoughts=act;
  document.getElementById('thoughts').innerHTML=act.length?act.map(function(s){return '<div class="tcol" data-i="'+s.ti+'" style="cursor:pointer" title="クリックで全文"><div class="tname mono">'+s.meta.name+' // '+s.meta.role+'</div><div class="ttext">'+escapeHtml(s.thought)+'</div></div>'}).join(''):'<div class="note">審議待機中</div>';
