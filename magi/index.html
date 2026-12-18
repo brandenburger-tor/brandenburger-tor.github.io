@@ -10,7 +10,7 @@
 body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07090b 70%) fixed #07090b;color:var(--ink);font-family:"Segoe UI",Meiryo,sans-serif;letter-spacing:.02em}
 .mono{font-family:Consolas,"Courier New",monospace}
 .wrap{max-width:2360px;margin:0 auto;padding:10px 16px 24px}
-.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}.head{position:relative}.hdTitle{position:absolute;left:50%;transform:translateX(-50%);text-align:center}
+.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}.head{position:relative}.hdTitle{position:absolute;left:50%;transform:translateX(-50%);text-align:center}.head>.mono{margin-left:auto}
 .brand{font-size:30px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
 .brand small{color:var(--dim);font-size:11px;letter-spacing:.2em;margin-left:10px}
 .time{font-size:26px;color:var(--gold);text-shadow:0 0 12px rgba(232,179,75,.45);text-align:right}
@@ -57,6 +57,11 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .dot{width:8px;height:8px;border-radius:50%}
 .thoughts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px;margin-top:6px}
 .tcol{border:1px solid #1d2630;border-radius:3px;padding:10px;max-height:200px;overflow-y:auto}
+.tel{display:flex;align-items:center;gap:10px;margin:7px 0}
+.telLabel{width:110px;font-size:10px;letter-spacing:.2em;color:#55606c}
+.telBar{flex:1;height:8px;background:#1d2630;border-radius:2px;overflow:hidden}
+.telBar i{display:block;height:100%;background:var(--teal)}
+.telVal{width:96px;text-align:right;font-size:11px;color:#aeb8c2}
 .tname{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
 .ttext{font-size:11px;line-height:1.55;white-space:pre-wrap;word-break:break-word;color:#c6cdd5}
 
@@ -111,7 +116,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
   <div class="ovl" id="ovl" hidden><div class="ovlBox"><div class="ovlHead"><span id="ovlTitle"></span><button id="ovlX" class="ovlX mono" type="button">閉じる ✕</button></div><div class="ovlText" id="ovlText"></div></div></div>
   <div class="row">
     <div class="box"><div class="bs mono">MAGI 系統状態</div><div id="statusList"></div></div>
-    <div class="box"><div class="bs mono">TELEMETRY</div><div class="note">計測データなし</div></div>
+    <div class="box"><div class="bs mono">TELEMETRY</div><div id="tel"><div class="note">計測データなし</div></div></div>
   </div>
   <div class="box" style="margin-top:14px"><div class="bs mono">各系統の思考</div><div class="thoughts" id="thoughts"><div class="note">審議待機中</div></div></div>
   <div class="note" id="err" style="margin-top:8px"></div>
