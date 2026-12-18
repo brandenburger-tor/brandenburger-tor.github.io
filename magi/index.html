@@ -24,7 +24,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .bs{color:var(--dim);font-size:10px;letter-spacing:.3em;margin-bottom:10px}
 .stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word}
 .stmt b{color:var(--gold)}
-.cluster{position:relative;height:400px;max-width:760px;margin:0 auto}
+.cluster{position:relative;height:470px;max-width:760px;margin:0 auto}
 .wires{position:absolute;inset:0;width:100%;height:100%}
  .hex{position:absolute;width:230px;min-height:150px;text-align:center;padding:14px 20px;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);background:rgba(16,22,28,.92);padding:10px 14px}
 .hexName{font-weight:700;letter-spacing:.1em;font-size:13px}
@@ -39,7 +39,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .v-conditional{background:#3a2f12;color:var(--gold)}
 .v-approve{background:#0e3a3e;color:var(--teal)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
-.core{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:10px;box-shadow:0 0 24px rgba(232,179,75,.25)}
+.core{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:10px;box-shadow:0 0 24px rgba(232,179,75,.25)}
 .resV{font-size:30px;font-weight:800;letter-spacing:.3em;margin:10px 0}
 .vt-approved{color:var(--teal)}.vt-conditional{color:var(--gold)}.vt-rejected{color:var(--red)}.vt-none{color:#55606c}
 .tally{display:flex;gap:14px;font-size:11px;color:#8b96a2}
@@ -53,6 +53,16 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .tcol{border:1px solid #1d2630;border-radius:3px;padding:10px;max-height:200px;overflow-y:auto}
 .tname{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold);margin-bottom:6px}
 .ttext{font-size:11px;line-height:1.55;white-space:pre-wrap;word-break:break-word;color:#c6cdd5}
+
+.proc{margin-top:26px;display:flex;flex-direction:column;gap:0}
+.pstep{border:1px solid var(--line);background:rgba(14,19,24,.9);padding:12px 10px;text-align:center;color:#55606c}
+.pstep .pj{font-size:15px;font-weight:700;letter-spacing:.3em}
+.pstep .pe{font-size:9px;letter-spacing:.3em;color:#454f5a;margin-top:3px}
+.pstep.on{border-color:var(--gold);color:var(--gold);box-shadow:0 0 14px rgba(232,179,75,.18)}
+.pstep.on .pe{color:#9a8a5f}
+.pconn{width:1px;height:18px;background:var(--line);margin:0 auto}
+.pconn.on{background:var(--gold)}
+.procTitle{color:var(--dim);font-size:10px;letter-spacing:.3em;margin-top:22px}
 .note{color:#55606c;font-size:12px}
 .err{color:var(--red)}
 </style>
@@ -69,7 +79,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       <div class="stmt" id="stmt"><span class="note">提訴データなし</span></div>
     </div>
     <div class="box"><div class="cluster" id="cluster">
-      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 26 L50 44 M50 52 L26 52 M50 52 L74 52 M50 60 L50 72" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
+      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 30 L50 43 M50 51 L27 53 M50 51 L73 53 M50 58 L50 70" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
       <div class="core">MAGI</div>
     </div></div>
     <div class="box">
@@ -79,7 +89,15 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       <div class="dsTitle" id="dsTitle" hidden>少数意見</div>
       <ul class="dissent" id="dissent"></ul>
     </div>
-  </div>
+  <div class="procTitle mono">PROCESS // 進行状態</div>
+      <div class="proc">
+        <div class="pstep" id="pProp"><div class="pj">提訴</div><div class="pe">PROPOSITION</div></div>
+        <div class="pconn" id="c1"></div>
+        <div class="pstep" id="pDelib"><div class="pj">審議中</div><div class="pe">DELIBERATION</div></div>
+        <div class="pconn" id="c2"></div>
+        <div class="pstep" id="pRes"><div class="pj">決議</div><div class="pe">RESOLUTION</div></div>
+      </div>
+    </div>
   <div class="row">
     <div class="box"><div class="bs mono">MAGI 系統状態</div><div id="statusList"></div></div>
     <div class="box"><div class="bs mono">TELEMETRY</div><div class="note">計測データなし</div></div>
@@ -88,10 +106,10 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
   <div class="note" id="err" style="margin-top:8px"></div>
 </div>
 <script>
-var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemini-4-hydrogen',pos:'top:15%;left:50%;transform:translate(-50%,-50%);width:230px'},
-{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:52%;left:14%;transform:translate(-50%,-50%);width:230px'},
-{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:52%;left:86%;transform:translate(-50%,-50%);width:230px'},
-{id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1',pos:'top:84%;left:50%;transform:translate(-50%,-50%);width:230px'}];
+var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemini-4-hydrogen',pos:'top:19%;left:50%;transform:translate(-50%,-50%);width:230px'},
+{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:54%;left:14%;transform:translate(-50%,-50%);width:230px'},
+{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:54%;left:86%;transform:translate(-50%,-50%);width:230px'},
+{id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1',pos:'top:80%;left:50%;transform:translate(-50%,-50%);width:230px'}];
 function pad(n){return String(n).padStart(2,'0')}
 function tick(){var d=new Date();document.getElementById('clock').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
 setInterval(tick,1000);tick();
@@ -101,6 +119,7 @@ function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0]
  var c=Number(r&&r.confidence);if(!isFinite(c))c=0;if(c>1&&c<=100)c=c/100;c=Math.max(0,Math.min(1,c));
  var v=String((r&&(r.verdict||r.vote))||'').toLowerCase();v=(v==='approve'||v==='reject'||v==='conditional')?v:null;
  return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v}}
+function setProc(hasSt,delib,verdict){var set=function(id,on){var el=document.getElementById(id);if(el){el.className=on?"pstep on":"pstep"}};set("pProp",hasSt);set("pDelib",delib);set("pRes",!!verdict);var c1=document.getElementById("c1"),c2=document.getElementById("c2");if(c1)c1.className=hasSt?"pconn on":"pconn";if(c2)c2.className=(hasSt&&verdict)?"pconn on":"pconn";}
 function render(status){
  var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
  document.getElementById('stmt').innerHTML=status&&status.statement?escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
@@ -135,6 +154,7 @@ function render(status){
   var eng=s.meta.engine?'<span class="mono" style="color:#6d7a88;font-size:10px;margin-left:8px">('+s.meta.engine+')</span>':'';
   var tag=s.meta.role.indexOf('MAGI-')===0?('-'+s.meta.role.slice(5)):'';
   return '<div class="srow"><span class="dot" style="background:'+c+'"></span><span>'+s.meta.name+tag+' '+eng+'</span><span style="margin-left:auto;color:'+c+'">'+stateLabel[s.state]+'</span></div>'}).join('');
+ setProc(!!(status&&status.statement),systems.some(function(s){return s.state==='deliberating'}),verdict);
  var act=systems.filter(function(s){return s.thought});
  document.getElementById('thoughts').innerHTML=act.length?act.map(function(s){return '<div class="tcol"><div class="tname mono">'+s.meta.name+' // '+s.meta.role+'</div><div class="ttext">'+escapeHtml(s.thought)+'</div></div>'}).join(''):'<div class="note">審議待機中</div>';
  document.getElementById('err').textContent=''}
