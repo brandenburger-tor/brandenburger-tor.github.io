@@ -22,22 +22,22 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .box::after{content:"";position:absolute;right:-1px;bottom:-1px;width:18px;height:18px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .bt{color:var(--gold);font-size:16px;font-weight:700;letter-spacing:.3em}
 .bs{color:var(--dim);font-size:10px;letter-spacing:.3em;margin-bottom:10px}
-.stmt{color:#aeb8c2;font-size:12px;line-height:1.6;word-break:break-word}
+.stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word}
 .stmt b{color:var(--gold)}
 .cluster{position:relative;height:400px;max-width:760px;margin:0 auto}
 .wires{position:absolute;inset:0;width:100%;height:100%}
  .hex{position:absolute;width:230px;min-height:150px;text-align:center;padding:14px 20px;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);background:rgba(16,22,28,.92);padding:10px 14px}
 .hexName{font-weight:700;letter-spacing:.1em;font-size:13px}
 .hexRole{font-size:9px;letter-spacing:.25em;opacity:.75;margin-top:1px}
-.hexVerdict{font-size:26px;font-weight:900;margin-top:8px;letter-spacing:.35em;color:#06080a;text-shadow:none}
+.hexVerdict{font-size:26px;font-weight:900;margin-top:8px;letter-spacing:.35em}
 .hexState{font-size:9px;letter-spacing:.22em;margin-top:4px}.v-reject .hexName,.v-reject .hexRole,.v-conditional .hexName,.v-conditional .hexRole,.v-approve .hexName,.v-approve .hexRole{color:inherit;opacity:.9}
 .hexConf{margin-top:6px;height:3px;background:#1d2630}.hexConfFill{height:100%}
 .idle{background:rgba(30,38,46,.85);color:#7c8894}
 .delib{background:rgba(36,30,16,.95);color:var(--gold);animation:pulse 1.2s ease-in-out infinite}
 .online{background:#0e3a3e;color:var(--teal)}
-.v-reject{background:#d9605e;color:#06080a}
-.v-conditional{background:#e0b34b;color:#06080a}
-.v-approve{background:#6fd3c7;color:#06080a}
+.v-reject{background:#40171a;color:var(--red)}
+.v-conditional{background:#3a2f12;color:var(--gold)}
+.v-approve{background:#0e3a3e;color:var(--teal)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
 .core{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:10px;box-shadow:0 0 24px rgba(232,179,75,.25)}
 .resV{font-size:30px;font-weight:800;letter-spacing:.3em;margin:10px 0}
@@ -69,7 +69,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       <div class="stmt" id="stmt"><span class="note">提訴データなし</span></div>
     </div>
     <div class="box"><div class="cluster" id="cluster">
-      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 26 L50 44 M50 52 L34 52 M50 52 L66 52 M50 60 L50 72" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
+      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 26 L50 44 M50 52 L26 52 M50 52 L74 52 M50 60 L50 72" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
       <div class="core">MAGI</div>
     </div></div>
     <div class="box">
@@ -89,8 +89,8 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 </div>
 <script>
 var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemini-4-hydrogen',pos:'top:15%;left:50%;transform:translate(-50%,-50%);width:230px'},
-{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:52%;left:24%;transform:translate(-50%,-50%);width:230px'},
-{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:52%;left:76%;transform:translate(-50%,-50%);width:230px'},
+{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:52%;left:14%;transform:translate(-50%,-50%);width:230px'},
+{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:52%;left:86%;transform:translate(-50%,-50%);width:230px'},
 {id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1',pos:'top:84%;left:50%;transform:translate(-50%,-50%);width:230px'}];
 function pad(n){return String(n).padStart(2,'0')}
 function tick(){var d=new Date();document.getElementById('clock').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
@@ -103,7 +103,7 @@ function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0]
  return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v}}
 function render(status){
  var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
- document.getElementById('stmt').innerHTML=status&&status.statement?'<b>提訴 // </b>'+escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
+ document.getElementById('stmt').innerHTML=status&&status.statement?'escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
  var cluster=document.getElementById('cluster');
  Array.prototype.slice.call(cluster.querySelectorAll('.hex')).forEach(function(n){n.remove()});
  var glyphs={approve:'承認',reject:'否定',conditional:'条件付'};var stateLabel={online:'ON-LINE',deliberating:'審議中',idle:'STANDBY'};
