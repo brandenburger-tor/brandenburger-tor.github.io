@@ -45,7 +45,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .v-conditional{background:#3a2f12;color:var(--gold)}
 .v-approve{background:#0e3a3e;color:var(--teal)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
-.core{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.2em;font-size:10px;box-shadow:0 0 24px rgba(232,179,75,.25)}
+.core{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:130px;height:130px;border-radius:50%;border:1px solid var(--gold);background:rgba(10,12,14,.95);display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:800;letter-spacing:.12em;font-size:30px;box-shadow:0 0 24px rgba(232,179,75,.25)}
 .resV{font-size:30px;font-weight:800;letter-spacing:.3em;margin:10px 0}
 .vt-approved{color:var(--teal)}.vt-conditional{color:var(--gold)}.vt-rejected{color:var(--red)}.vt-none{color:#55606c}
 .tally{display:flex;gap:14px;font-size:11px;color:#8b96a2}
@@ -76,7 +76,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 <body>
 <div class="wrap">
   <div class="head">
-    <div class="hdTitle"><span class="brand">MAGI</span><small class="mono">三系統 + 補助系統 ARTABAN</small></div>
+    <div class="hdTitle"><span class="brand">MAGI</span><small class="mono"> 三系統 + 補助系統 ARTABAN</small></div>
     <div class="mono"><div class="time" id="clock">--:--:--</div><div class="sub">LOCAL TIME</div></div>
   </div>
   <div class="stage">
@@ -97,7 +97,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
       </div>
     </div>
     <div class="box"><div class="cluster" id="cluster">
-      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 30 L50 46 M50 54 L27 54 M50 54 L73 54 M50 62 L50 70" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
+      <svg class="wires" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M50 33 L50 38 M50 52 L27 52 M50 52 L73 52 M50 66 L50 70" stroke="rgba(232,179,75,.5)" stroke-width="0.5" stroke-dasharray="2 1.6" fill="none"/></svg>
       <div class="core">MAGI</div>
     </div></div>
     <div class="box">
@@ -117,10 +117,10 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
   <div class="note" id="err" style="margin-top:8px"></div>
 </div>
 <script>
-var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemini-4-hydrogen',pos:'top:19%;left:50%;transform:translate(-50%,-50%);width:230px'},
-{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:54%;left:14%;transform:translate(-50%,-50%);width:230px'},
-{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:54%;left:86%;transform:translate(-50%,-50%);width:230px'},
-{id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1',pos:'top:80%;left:50%;transform:translate(-50%,-50%);width:230px'}];
+var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemini-4-hydrogen',pos:'top:16%;left:50%;transform:translate(-50%,-50%);width:230px'},
+{id:'casper',name:'CASPER',role:'MAGI-2',engine:'opencode / deepseek-v4.1-flash-free',pos:'top:52%;left:14%;transform:translate(-50%,-50%);width:230px'},
+{id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve',pos:'top:52%;left:86%;transform:translate(-50%,-50%);width:230px'},
+{id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1',pos:'top:86%;left:50%;transform:translate(-50%,-50%);width:230px'}];
 function pad(n){return String(n).padStart(2,'0')}
 function tick(){var d=new Date();document.getElementById('clock').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
 setInterval(tick,1000);tick();
