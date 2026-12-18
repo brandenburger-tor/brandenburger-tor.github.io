@@ -139,7 +139,7 @@ function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0]
  var st=String((r&&r.state)||'idle').toLowerCase();st=(st==='online'||st==='on-line')?'online':(st==='deliberating')?'deliberating':'idle';
  var c=Number(r&&r.confidence);if(!isFinite(c))c=0;if(c>1&&c<=100)c=c/100;c=Math.max(0,Math.min(1,c));
  var v=String((r&&(r.verdict||r.vote))||'').toLowerCase();v=(v==='approve'||v==='reject'||v==='conditional')?v:null;
- return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v}}
+ return{meta:m||{name:String(r&&r.id||'?'),role:'',pos:''},state:st,confidence:c,thought:String((r&&(r.thought||r.thinking))||''),verdict:v,entity:String((r&&r.entity)||'')}}
 function setProc(hasSt,delib,verdict){var set=function(id,on){var el=document.getElementById(id);if(el){el.className=on?"pstep on":"pstep"}};set("pProp",hasSt);set("pDelib",delib);set("pRes",!!verdict);var c1=document.getElementById("c1"),c2=document.getElementById("c2");if(c1)c1.className=hasSt?"pconn on":"pconn";if(c2)c2.className=(hasSt&&verdict)?"pconn on":"pconn";}
 function render(status){
  var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
@@ -174,7 +174,7 @@ function render(status){
   bel.innerHTML=bl.length?bl.slice(0,5).map(function(b,i){var d=new Date(b.generatedAt);var lab=b.decision==='reject'?'否決':'可決';var col=b.decision==='reject'?'var(--red)':'var(--teal)';
    return '<li class="brow" data-b="'+i+'" style="cursor:pointer"><b style="color:'+col+'">'+lab+'</b> <span class="mono" style="color:#6d7a88">'+pad(d.getMonth()+1)+'/'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())+'</span> — '+escapeHtml(String(b.statement).slice(0,30))+'</li>'}).join(''):'<li class="note">投票記録なし</li>'}
  document.getElementById('statusList').innerHTML=systems.map(function(s){var c=s.state==='online'?'#4fd1c5':s.state==='deliberating'?'#e8b34b':'#39434e';
-  var eng=s.meta.engine?'<span class="mono" style="color:#6d7a88;font-size:10px;margin-left:8px">('+s.meta.engine+')</span>':'';
+  var en=s.entity||s.meta.engine;var eng=en?'<span class="mono" style="color:#6d7a88;font-size:10px;margin-left:8px">('+escapeHtml(en)+')</span>':'';
   var tag=s.meta.role.indexOf('MAGI-')===0?('-'+s.meta.role.slice(5)):'';
   return '<div class="srow"><span class="dot" style="background:'+c+'"></span><span>'+s.meta.name+tag+' '+eng+'</span><span style="margin-left:auto;color:'+c+'">'+stateLabel[s.state]+'</span></div>'}).join('');
 setProc(!!(status&&status.statement),systems.some(function(s){return s.state==='deliberating'}),verdict);
