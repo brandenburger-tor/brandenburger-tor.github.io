@@ -160,10 +160,11 @@
    "notes": ""
   },
   {
-   "title": "Disgaea PC",
-   "normalized": "disgaea pc",
+   "title": "魔界戦記ディスガイア PC",
+   "normalized": "魔界戦記ディスガイア pc",
    "aliases": [
-    "app405900"
+    "app405900",
+    "Disgaea PC"
    ],
    "platforms": [
     "steam"
@@ -268,10 +269,11 @@
    "notes": ""
   },
   {
-   "title": "Disgaea 2 PC",
-   "normalized": "disgaea 2 pc",
+   "title": "魔界戦記ディスガイア2 PC",
+   "normalized": "魔界戦記ディスガイア2 pc",
    "aliases": [
-    "app495280"
+    "app495280",
+    "Disgaea 2 PC"
    ],
    "platforms": [
     "steam"
@@ -304,10 +306,11 @@
    "notes": ""
   },
   {
-   "title": "Labyrinth of Refrain: Coven of Dusk",
-   "normalized": "labyrinth of refrain coven of dusk",
+   "title": "ルフランの地下迷宮と魔女ノ旅団 ",
+   "normalized": "ルフランの地下迷宮と魔女ノ旅団",
    "aliases": [
-    "app566540"
+    "app566540",
+    "Labyrinth of Refrain: Coven of Dusk"
    ],
    "platforms": [
     "steam"
@@ -328,10 +331,11 @@
    "notes": ""
   },
   {
-   "title": "CHRONO TRIGGER",
-   "normalized": "chrono trigger",
+   "title": "クロノ・トリガー",
+   "normalized": "クロノ トリガー",
    "aliases": [
-    "app613830"
+    "app613830",
+    "CHRONO TRIGGER"
    ],
    "platforms": [
     "steam"
@@ -352,10 +356,11 @@
    "notes": ""
   },
   {
-   "title": "428 Shibuya Scramble",
-   "normalized": "428 shibuya scramble",
+   "title": "428 〜封鎖された渋谷で〜",
+   "normalized": "428 封鎖された渋谷で",
    "aliases": [
-    "app648590"
+    "app648590",
+    "428 Shibuya Scramble"
    ],
    "platforms": [
     "steam"
@@ -472,10 +477,11 @@
    "notes": ""
   },
   {
-   "title": "OCTOPATH TRAVELER",
-   "normalized": "octopath traveler",
+   "title": "オクトパストラベラー",
+   "normalized": "オクトパストラベラー",
    "aliases": [
-    "app921570"
+    "app921570",
+    "OCTOPATH TRAVELER"
    ],
    "platforms": [
     "steam"
@@ -484,10 +490,11 @@
    "notes": ""
   },
   {
-   "title": "Atelier Rorona ~The Alchemist of Arland~ DX",
-   "normalized": "atelier rorona the alchemist of arland dx",
+   "title": "ロロナのアトリエ ～アーランドの錬金術士～ DX",
+   "normalized": "ロロナのアトリエ アーランドの錬金術士 dx",
    "aliases": [
-    "app936160"
+    "app936160",
+    "Atelier Rorona ~The Alchemist of Arland~ DX"
    ],
    "platforms": [
     "steam"
@@ -496,10 +503,11 @@
    "notes": ""
   },
   {
-   "title": "Atelier Totori ~The Adventurer of Arland~ DX",
-   "normalized": "atelier totori the adventurer of arland dx",
+   "title": "トトリのアトリエ ～アーランドの錬金術士２～ DX",
+   "normalized": "トトリのアトリエ アーランドの錬金術士2 dx",
    "aliases": [
-    "app936180"
+    "app936180",
+    "Atelier Totori ~The Adventurer of Arland~ DX"
    ],
    "platforms": [
     "steam"
@@ -508,10 +516,11 @@
    "notes": ""
   },
   {
-   "title": "Atelier Meruru ~The Apprentice of Arland~ DX",
-   "normalized": "atelier meruru the apprentice of arland dx",
+   "title": "メルルのアトリエ ～アーランドの錬金術士３～ DX",
+   "normalized": "メルルのアトリエ アーランドの錬金術士3 dx",
    "aliases": [
-    "app936190"
+    "app936190",
+    "Atelier Meruru ~The Apprentice of Arland~ DX"
    ],
    "platforms": [
     "steam"
@@ -532,10 +541,11 @@
    "notes": ""
   },
   {
-   "title": "Banner of the Maid",
-   "normalized": "banner of the maid",
+   "title": "聖女戦旗 Banner of the Maid",
+   "normalized": "聖女戦旗 banner of the maid",
    "aliases": [
-    "app994730"
+    "app994730",
+    "Banner of the Maid"
    ],
    "platforms": [
     "steam"
@@ -568,10 +578,11 @@
    "notes": ""
   },
   {
-   "title": "Adabana Odd Tales",
-   "normalized": "adabana odd tales",
+   "title": "徒花異譚",
+   "normalized": "徒花異譚",
    "aliases": [
-    "app1094820"
+    "app1094820",
+    "Adabana Odd Tales"
    ],
    "platforms": [
     "steam"
@@ -580,10 +591,11 @@
    "notes": ""
   },
   {
-   "title": "Persona 4 Golden",
-   "normalized": "persona 4 golden",
+   "title": "ペルソナ4 ザ・ゴールデン",
+   "normalized": "ペルソナ4 ザ ゴールデン",
    "aliases": [
-    "app1113000"
+    "app1113000",
+    "Persona 4 Golden"
    ],
    "platforms": [
     "steam"
@@ -592,10 +604,11 @@
    "notes": ""
   },
   {
-   "title": "Prison Princess",
-   "normalized": "prison princess",
+   "title": "プリズンプリンセス",
+   "normalized": "プリズンプリンセス",
    "aliases": [
-    "app1151740"
+    "app1151740",
+    "Prison Princess"
    ],
    "platforms": [
     "steam"
@@ -604,11 +617,12 @@
    "notes": ""
   },
   {
-   "title": "Return to Shironagasu Island",
-   "normalized": "return to shironagasu island",
+   "title": "シロナガス島への帰還 -Return to Shironagasu Island-",
+   "normalized": "シロナガス島への帰還 return to shironagasu island",
    "aliases": [
     "app1156990",
-    "シロナガス島の帰還"
+    "シロナガス島の帰還",
+    "Return to Shironagasu Island"
    ],
    "platforms": [
     "steam"
@@ -617,10 +631,11 @@
    "notes": ""
   },
   {
-   "title": "Paradise Killer",
-   "normalized": "paradise killer",
+   "title": "パラダイスキラー",
+   "normalized": "パラダイスキラー",
    "aliases": [
-    "app1160220"
+    "app1160220",
+    "Paradise Killer"
    ],
    "platforms": [
     "steam"
@@ -641,10 +656,11 @@
    "notes": ""
   },
   {
-   "title": "Orbital Bullet",
-   "normalized": "orbital bullet",
+   "title": "Orbital Bullet – 360° ローグライト",
+   "normalized": "orbital bullet 360 ローグライト",
    "aliases": [
-    "app1167680"
+    "app1167680",
+    "Orbital Bullet"
    ],
    "platforms": [
     "steam"
@@ -785,10 +801,11 @@
    "notes": ""
   },
   {
-   "title": "Wizardry: The Five Ordeals",
-   "normalized": "wizardry the five ordeals",
+   "title": "Wizardry外伝 五つの試練",
+   "normalized": "wizardry外伝 五つの試練",
    "aliases": [
-    "app1308700"
+    "app1308700",
+    "Wizardry: The Five Ordeals"
    ],
    "platforms": [
     "steam"
@@ -797,10 +814,11 @@
    "notes": ""
   },
   {
-   "title": "UNREAL LIFE",
-   "normalized": "unreal life",
+   "title": "アンリアルライフ",
+   "normalized": "アンリアルライフ",
    "aliases": [
-    "app1335560"
+    "app1335560",
+    "UNREAL LIFE"
    ],
    "platforms": [
     "steam"
@@ -821,10 +839,11 @@
    "notes": ""
   },
   {
-   "title": "Ocean's Heart",
-   "normalized": "ocean s heart",
+   "title": "オーシャンズハート",
+   "normalized": "オーシャンズハート",
    "aliases": [
-    "app1393750"
+    "app1393750",
+    "Ocean's Heart"
    ],
    "platforms": [
     "steam"
@@ -833,10 +852,11 @@
    "notes": ""
   },
   {
-   "title": "BRAVELY DEFAULT II",
-   "normalized": "bravely default ii",
+   "title": "ブレイブリーデフォルトⅡ",
+   "normalized": "ブレイブリーデフォルトii",
    "aliases": [
-    "app1446650"
+    "app1446650",
+    "BRAVELY DEFAULT II"
    ],
    "platforms": [
     "steam"
@@ -857,10 +877,11 @@
    "notes": ""
   },
   {
-   "title": "Marfusha:Sentinel Girls ",
-   "normalized": "marfusha sentinel girls",
+   "title": "溶鉄のマルフーシャ:Sentinel Girls",
+   "normalized": "溶鉄のマルフーシャ sentinel girls",
    "aliases": [
-    "app1456820"
+    "app1456820",
+    "Marfusha:Sentinel Girls "
    ],
    "platforms": [
     "steam"
@@ -881,10 +902,11 @@
    "notes": ""
   },
   {
-   "title": "STONKS-9800: Stock Market Simulator",
-   "normalized": "stonks 9800 stock market simulator",
+   "title": "STONKS-9800: 株式取引ゲーム",
+   "normalized": "stonks 9800 株式取引ゲーム",
    "aliases": [
-    "app1539140"
+    "app1539140",
+    "STONKS-9800: Stock Market Simulator"
    ],
    "platforms": [
     "steam"
@@ -905,10 +927,11 @@
    "notes": ""
   },
   {
-   "title": "7 Years From Now",
-   "normalized": "7 years from now",
+   "title": "7年後で待ってる",
+   "normalized": "7年後で待ってる",
    "aliases": [
-    "app1562920"
+    "app1562920",
+    "7 Years From Now"
    ],
    "platforms": [
     "steam"
@@ -941,10 +964,11 @@
    "notes": ""
   },
   {
-   "title": "Potato Flowers in Full Bloom",
-   "normalized": "potato flowers in full bloom",
+   "title": "両手いっぱいに芋の花を",
+   "normalized": "両手いっぱいに芋の花を",
    "aliases": [
-    "app1601280"
+    "app1601280",
+    "Potato Flowers in Full Bloom"
    ],
    "platforms": [
     "steam"
@@ -965,10 +989,11 @@
    "notes": ""
   },
   {
-   "title": "Volcano Princess",
-   "normalized": "volcano princess",
+   "title": "火山の娘",
+   "normalized": "火山の娘",
    "aliases": [
-    "app1669980"
+    "app1669980",
+    "Volcano Princess"
    ],
    "platforms": [
     "steam"
@@ -1001,10 +1026,11 @@
    "notes": ""
   },
   {
-   "title": "Afterimage",
-   "normalized": "afterimage",
+   "title": "アフターイメージ",
+   "normalized": "アフターイメージ",
    "aliases": [
-    "app1701520"
+    "app1701520",
+    "Afterimage"
    ],
    "platforms": [
     "steam"
@@ -1049,10 +1075,11 @@
    "notes": ""
   },
   {
-   "title": "Maid Cafe on Electric Street",
-   "normalized": "maid cafe on electric street",
+   "title": "電気街の喫茶店",
+   "normalized": "電気街の喫茶店",
    "aliases": [
-    "app1789030"
+    "app1789030",
+    "Maid Cafe on Electric Street"
    ],
    "platforms": [
     "steam"
@@ -1073,10 +1100,11 @@
    "notes": ""
   },
   {
-   "title": "Etrian Odyssey III HD",
-   "normalized": "etrian odyssey iii hd",
+   "title": "世界樹の迷宮Ⅲ 星海の来訪者 HD REMASTER",
+   "normalized": "世界樹の迷宮iii 星海の来訪者 hd remaster",
    "aliases": [
-    "app1810820"
+    "app1810820",
+    "Etrian Odyssey III HD"
    ],
    "platforms": [
     "steam"
@@ -1085,10 +1113,11 @@
    "notes": ""
   },
   {
-   "title": "Station Manager",
-   "normalized": "station manager",
+   "title": "箱庭シティ鉄道",
+   "normalized": "箱庭シティ鉄道",
    "aliases": [
-    "app1842690"
+    "app1842690",
+    "Station Manager"
    ],
    "platforms": [
     "steam"
@@ -1097,10 +1126,11 @@
    "notes": ""
   },
   {
-   "title": "Brigandine The Legend of Runersia",
-   "normalized": "brigandine the legend of runersia",
+   "title": "ブリガンダイン ルーナジア戦記",
+   "normalized": "ブリガンダイン ルーナジア戦記",
    "aliases": [
-    "app1843940"
+    "app1843940",
+    "Brigandine The Legend of Runersia"
    ],
    "platforms": [
     "steam"
@@ -1109,10 +1139,11 @@
    "notes": ""
   },
   {
-   "title": "Dungeon Village",
-   "normalized": "dungeon village",
+   "title": "冒険ダンジョン村",
+   "normalized": "冒険ダンジョン村",
    "aliases": [
-    "app1859360"
+    "app1859360",
+    "Dungeon Village"
    ],
    "platforms": [
     "steam"
@@ -1121,10 +1152,11 @@
    "notes": ""
   },
   {
-   "title": "Etrian Odyssey II HD",
-   "normalized": "etrian odyssey ii hd",
+   "title": "世界樹の迷宮Ⅱ 諸王の聖杯 HD REMASTER",
+   "normalized": "世界樹の迷宮ii 諸王の聖杯 hd remaster",
    "aliases": [
-    "app1868170"
+    "app1868170",
+    "Etrian Odyssey II HD"
    ],
    "platforms": [
     "steam"
@@ -1133,10 +1165,11 @@
    "notes": ""
   },
   {
-   "title": "Etrian Odyssey HD",
-   "normalized": "etrian odyssey hd",
+   "title": "世界樹の迷宮 HD REMASTER",
+   "normalized": "世界樹の迷宮 hd remaster",
    "aliases": [
-    "app1868180"
+    "app1868180",
+    "Etrian Odyssey HD"
    ],
    "platforms": [
     "steam"
@@ -1145,10 +1178,11 @@
    "notes": ""
   },
   {
-   "title": "Shin Megami Tensei V: Vengeance",
-   "normalized": "shin megami tensei v vengeance",
+   "title": "真・女神転生Ⅴ Vengeance",
+   "normalized": "真 女神転生v vengeance",
    "aliases": [
-    "app1875830"
+    "app1875830",
+    "Shin Megami Tensei V: Vengeance"
    ],
    "platforms": [
     "steam"
@@ -1157,10 +1191,11 @@
    "notes": ""
   },
   {
-   "title": "Pocket Mirror ~ GoldenerTraum",
-   "normalized": "pocket mirror goldenertraum",
+   "title": "ポケットミラー～黄金の夢",
+   "normalized": "ポケットミラー 黄金の夢",
    "aliases": [
-    "app1899060"
+    "app1899060",
+    "Pocket Mirror ~ GoldenerTraum"
    ],
    "platforms": [
     "steam"
@@ -1181,10 +1216,11 @@
    "notes": ""
   },
   {
-   "title": "Ghost Trick: Phantom Detective",
-   "normalized": "ghost trick phantom detective",
+   "title": "ゴースト トリック",
+   "normalized": "ゴースト トリック",
    "aliases": [
-    "app1967430"
+    "app1967430",
+    "Ghost Trick: Phantom Detective"
    ],
    "platforms": [
     "steam"
@@ -1193,10 +1229,11 @@
    "notes": ""
   },
   {
-   "title": "OCTOPATH TRAVELER II",
-   "normalized": "octopath traveler ii",
+   "title": "オクトパストラベラー II",
+   "normalized": "オクトパストラベラー ii",
    "aliases": [
-    "app1971650"
+    "app1971650",
+    "OCTOPATH TRAVELER II"
    ],
    "platforms": [
     "steam"
@@ -1205,10 +1242,11 @@
    "notes": ""
   },
   {
-   "title": "Mega Mall Story 2",
-   "normalized": "mega mall story 2",
+   "title": "開店デパート日記2",
+   "normalized": "開店デパート日記2",
    "aliases": [
-    "app1983700"
+    "app1983700",
+    "Mega Mall Story 2"
    ],
    "platforms": [
     "steam"
@@ -1229,10 +1267,11 @@
    "notes": ""
   },
   {
-   "title": "Dokimon Quest",
-   "normalized": "dokimon quest",
+   "title": "ドキモンクエスト",
+   "normalized": "ドキモンクエスト",
    "aliases": [
-    "app2019300"
+    "app2019300",
+    "Dokimon Quest"
    ],
    "platforms": [
     "steam"
@@ -1253,10 +1292,11 @@
    "notes": ""
   },
   {
-   "title": "Kairobotica",
-   "normalized": "kairobotica",
+   "title": "星になったカイロくん",
+   "normalized": "星になったカイロくん",
    "aliases": [
-    "app2072150"
+    "app2072150",
+    "Kairobotica"
    ],
    "platforms": [
     "steam"
@@ -1265,10 +1305,11 @@
    "notes": ""
   },
   {
-   "title": "Tropical Resort Story",
-   "normalized": "tropical resort story",
+   "title": "南国バカンス島",
+   "normalized": "南国バカンス島",
    "aliases": [
-    "app2119680"
+    "app2119680",
+    "Tropical Resort Story"
    ],
    "platforms": [
     "steam"
@@ -1277,10 +1318,11 @@
    "notes": ""
   },
   {
-   "title": "Staffer Case: A Supernatural Mystery Adventure",
-   "normalized": "staffer case a supernatural mystery adventure",
+   "title": "Staffer Case:超能力推理アドベンチャー",
+   "normalized": "staffer case 超能力推理アドベンチャー",
    "aliases": [
-    "app2128480"
+    "app2128480",
+    "Staffer Case: A Supernatural Mystery Adventure"
    ],
    "platforms": [
     "steam"
@@ -1289,10 +1331,11 @@
    "notes": ""
   },
   {
-   "title": "DUNGEON ARTIFACT",
-   "normalized": "dungeon artifact",
+   "title": "ダンジョンアーティファクト",
+   "normalized": "ダンジョンアーティファクト",
    "aliases": [
-    "app2144220"
+    "app2144220",
+    "DUNGEON ARTIFACT"
    ],
    "platforms": [
     "steam"
@@ -1313,10 +1356,11 @@
    "notes": ""
   },
   {
-   "title": "Persona 3 Reload",
-   "normalized": "persona 3 reload",
+   "title": "ペルソナ３ リロード",
+   "normalized": "ペルソナ3 リロード",
    "aliases": [
-    "app2161700"
+    "app2161700",
+    "Persona 3 Reload"
    ],
    "platforms": [
     "steam"
@@ -1325,10 +1369,11 @@
    "notes": ""
   },
   {
-   "title": "Pocket Academy 3",
-   "normalized": "pocket academy 3",
+   "title": "名門ポケット学院3",
+   "normalized": "名門ポケット学院3",
    "aliases": [
-    "app2191490"
+    "app2191490",
+    "Pocket Academy 3"
    ],
    "platforms": [
     "steam"
@@ -1337,10 +1382,11 @@
    "notes": ""
   },
   {
-   "title": "Yog-Sothoth's Yard",
-   "normalized": "yog sothoth s yard",
+   "title": "ヨグ=ソトースの庭",
+   "normalized": "ヨグ ソトースの庭",
    "aliases": [
-    "app2194530"
+    "app2194530",
+    "Yog-Sothoth's Yard"
    ],
    "platforms": [
     "steam"
@@ -1373,10 +1419,11 @@
    "notes": ""
   },
   {
-   "title": "Cafe Master Story",
-   "normalized": "cafe master story",
+   "title": "喫茶ブレンド物語",
+   "normalized": "喫茶ブレンド物語",
    "aliases": [
-    "app2427100"
+    "app2427100",
+    "Cafe Master Story"
    ],
    "platforms": [
     "steam"
@@ -1385,10 +1432,11 @@
    "notes": ""
   },
   {
-   "title": "Backpack Battles",
-   "normalized": "backpack battles",
+   "title": "バックパック・バトル",
+   "normalized": "バックパック バトル",
    "aliases": [
-    "app2427700"
+    "app2427700",
+    "Backpack Battles"
    ],
    "platforms": [
     "steam"
@@ -1397,10 +1445,11 @@
    "notes": ""
   },
   {
-   "title": "High Sea Saga DX",
-   "normalized": "high sea saga dx",
+   "title": "大海賊クエスト島DX",
+   "normalized": "大海賊クエスト島dx",
    "aliases": [
-    "app2431880"
+    "app2431880",
+    "High Sea Saga DX"
    ],
    "platforms": [
     "steam"
@@ -1409,10 +1458,11 @@
    "notes": ""
   },
   {
-   "title": "Neko Odyssey",
-   "normalized": "neko odyssey",
+   "title": "ミキとネコの島 -Neko Odyssey-",
+   "normalized": "ミキとネコの島 neko odyssey",
    "aliases": [
-    "app2476350"
+    "app2476350",
+    "Neko Odyssey"
    ],
    "platforms": [
     "steam"
@@ -1421,10 +1471,11 @@
    "notes": ""
   },
   {
-   "title": "Dream Town Island",
-   "normalized": "dream town island",
+   "title": "創造タウンズ島",
+   "normalized": "創造タウンズ島",
    "aliases": [
-    "app2488340"
+    "app2488340",
+    "Dream Town Island"
    ],
    "platforms": [
     "steam"
@@ -1433,10 +1484,11 @@
    "notes": ""
   },
   {
-   "title": "Garden of Witches",
-   "normalized": "garden of witches",
+   "title": "魔女の庭",
+   "normalized": "魔女の庭",
    "aliases": [
-    "app2530470"
+    "app2530470",
+    "Garden of Witches"
    ],
    "platforms": [
     "steam"
@@ -1445,10 +1497,11 @@
    "notes": ""
   },
   {
-   "title": "Tales of Graces f Remastered",
-   "normalized": "tales of graces f remastered",
+   "title": "テイルズ オブ グレイセス エフ リマスター",
+   "normalized": "テイルズ オブ グレイセス エフ リマスター",
    "aliases": [
-    "app2530980"
+    "app2530980",
+    "Tales of Graces f Remastered"
    ],
    "platforms": [
     "steam"
@@ -1469,10 +1522,11 @@
    "notes": ""
   },
   {
-   "title": "Tiny Aquarium",
-   "normalized": "tiny aquarium",
+   "title": "世界魚愛好会：放置ほっこりタイム",
+   "normalized": "世界魚愛好会 放置ほっこりタイム",
    "aliases": [
-    "app2581950"
+    "app2581950",
+    "Tiny Aquarium"
    ],
    "platforms": [
     "steam"
@@ -1493,10 +1547,11 @@
    "notes": ""
   },
   {
-   "title": "No Case Should Remain Unsolved",
-   "normalized": "no case should remain unsolved",
+   "title": "未解決事件は終わらせないといけないから",
+   "normalized": "未解決事件は終わらせないといけないから",
    "aliases": [
-    "app2676840"
+    "app2676840",
+    "No Case Should Remain Unsolved"
    ],
    "platforms": [
     "steam"
@@ -1505,10 +1560,11 @@
    "notes": ""
   },
   {
-   "title": "Journey of Realm：Dawn Dew",
-   "normalized": "journey of realm dawn dew",
+   "title": "朝露：境界旅程",
+   "normalized": "朝露 境界旅程",
    "aliases": [
-    "app2678640"
+    "app2678640",
+    "Journey of Realm：Dawn Dew"
    ],
    "platforms": [
     "steam"
@@ -1517,10 +1573,11 @@
    "notes": ""
   },
   {
-   "title": "Kemono Teatime",
-   "normalized": "kemono teatime",
+   "title": "けものティータイム",
+   "normalized": "けものティータイム",
    "aliases": [
-    "app2698470"
+    "app2698470",
+    "Kemono Teatime"
    ],
    "platforms": [
     "steam"
@@ -1529,10 +1586,11 @@
    "notes": ""
   },
   {
-   "title": "Mirage Feathers",
-   "normalized": "mirage feathers",
+   "title": "ミラージュフェザーズ / Mirage Feathers",
+   "normalized": "ミラージュフェザーズ mirage feathers",
    "aliases": [
-    "app2719060"
+    "app2719060",
+    "Mirage Feathers"
    ],
    "platforms": [
     "steam"
@@ -1541,10 +1599,11 @@
    "notes": ""
   },
   {
-   "title": "Petit Game Collection vol.1",
-   "normalized": "petit game collection vol 1",
+   "title": "プチゲームコレクション vol.1",
+   "normalized": "プチゲームコレクション vol 1",
    "aliases": [
-    "app2757490"
+    "app2757490",
+    "Petit Game Collection vol.1"
    ],
    "platforms": [
     "steam"
@@ -1553,10 +1612,11 @@
    "notes": ""
   },
   {
-   "title": "Sea Fantasy",
-   "normalized": "sea fantasy",
+   "title": "Sea Fantasy / シーファンタジー",
+   "normalized": "sea fantasy シーファンタジー",
    "aliases": [
-    "app2835110"
+    "app2835110",
+    "Sea Fantasy"
    ],
    "platforms": [
     "steam"

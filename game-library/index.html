@@ -27,13 +27,14 @@
 <script>
 let LIB=[],HIST=[];
 const P={psn:"PlayStation",switch:"Switch",steam:"Steam",ps3:"PS3",ps4:"PS4",ps5:"PS5"};
-function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/[^\w\s]/g,' ').replace(/\s+/g,' ').trim();}
+function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();}
 function sim(a,b){const m=Math.min(a.length,b.length);if(!m)return 0;let s=0;for(let i=0;i<m;i++)if(a[i]===b[i])s++;return s/Math.max(a.length,b.length);}
 function score(q,e){
   const cs=[norm(e.title),e.normalized||'',...(e.aliases||[]).map(norm)];let b=0;
-  for(const c of cs){
+  for(let c of cs){
     if(!c)continue;
-    if(c.includes(q)||q.includes(c))b=Math.max(b,.95);
+    c=c.trim();
+    if(c.length>=4&&(c.includes(q)||q.includes(c)))b=Math.max(b,.95);
     // 途中入力対策: どちらかの単語が接頭辞で始まれば強い候補(prefix一致)
     if(c.split(' ').some(w=>w.startsWith(q))||q.split(' ').some(w=>c.includes(w)&&w.length>=3))b=Math.max(b,.93);
     b=Math.max(b,sim(q,c));
