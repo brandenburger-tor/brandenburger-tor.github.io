@@ -8,7 +8,7 @@
   body{font-family:"Hiragino Sans","Meiryo",sans-serif;max-width:760px;margin:1.5em auto;padding:0 14px;background:#16181d;color:#e6e6e6}
   h1{font-size:1.25em} .src{color:#9aa;font-size:.85em}
   #q{width:100%;padding:.7em;font-size:1.05em;border-radius:8px;border:1px solid #444;background:#22252c;color:#eee;box-sizing:border-box}
-  #hint{color:#9aa;font-size:.85em;margin:.5em 0}
+  #hint,.hint{color:#9aa;font-size:.85em;margin:.5em 0}
   .hit{border:1px solid #333;border-left:4px solid #555;border-radius:8px;padding:.7em .9em;margin:.55em 0;background:#1d2027}
   .own{border-left-color:#6ac46a}.near{border-left-color:#ffd76a}.none{border-left-color:#a55}
   .pl{display:inline-block;background:#2c3140;border-radius:4px;padding:0 .45em;margin:0 .15em;font-size:.82em}
@@ -35,6 +35,7 @@
 <script>
 let LIB=[],HIST=[];
 const P={psn:"PlayStation",switch:"Switch",steam:"Steam",ps3:"PS3",ps4:"PS4",ps5:"PS5"};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 /* 入口ゲート(magi と同形式: パスはJS平文・セッション中だけ開く) */
 (function(){
   const GATE_PASS='game42';
@@ -71,7 +72,7 @@ function score(q,e){
 }
 function badge(p){return `<span class="pl">${P[p]||p}</span>`;}
 function refs(t){return HIST.filter(e=>norm(e.title).includes(t)||t.includes(norm(e.title))).slice(0,4)
-  .map(e=>`${e.year}年${e.month}月 ${e.platforms.join('/')}`).join(' / ');}
+  .map(e=>`${e.year}年${e.month}月 ${e.platforms.map(esc).join('/')}`).join(' / ');}
 const out=document.getElementById('out'),q=document.getElementById('q');
 q.addEventListener('input',()=>{
   const n=norm(q.value);
@@ -85,12 +86,12 @@ q.addEventListener('input',()=>{
   }
   let h='';
   for(const [,e] of exact){
-    h+=`<div class="hit own"><b>所持</b> 「${e.title}」 ${e.platforms.map(badge).join('')}`
-      +(e.purchase_date?`<div class="meta">購入 ${e.purchase_date}${e.notes?' / '+e.notes:''}</div>`:'')
+    h+=`<div class="hit own"><b>所持</b> 「${esc(e.title)}」 ${e.platforms.map(badge).join('')}`
+      +(e.purchase_date?`<div class="meta">購入 ${esc(e.purchase_date)}${e.notes?' / '+esc(e.notes):''}</div>`:'')
       +'</div>';
   }
-  if(near.length){h+='<div id="hint">もしかして:(近い順) いずれも外なら未所持です</div>';
-    for(const [,e] of near)h+=`<div class="hit near">${e.title} ${e.platforms.map(badge).join('')}</div>`;}
+  if(near.length){h+='<div class="hint">もしかして:(近い順) いずれも外なら未所持です</div>';
+    for(const [,e] of near)h+=`<div class="hit near">${esc(e.title)} ${e.platforms.map(badge).join('')}</div>`;}
   out.innerHTML=h;
 });
 const CB='?cb='+Date.now();
