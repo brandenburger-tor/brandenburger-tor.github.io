@@ -29,7 +29,17 @@ let LIB=[],HIST=[];
 const P={psn:"PlayStation",switch:"Switch",steam:"Steam",ps3:"PS3",ps4:"PS4",ps5:"PS5"};
 function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/[^\w\s]/g,' ').replace(/\s+/g,' ').trim();}
 function sim(a,b){const m=Math.min(a.length,b.length);if(!m)return 0;let s=0;for(let i=0;i<m;i++)if(a[i]===b[i])s++;return s/Math.max(a.length,b.length);}
-function score(q,e){const cs=[norm(e.title),e.normalized||'',...(e.aliases||[]).map(norm)];let b=0;for(const c of cs){if(!c)continue;if(c.includes(q)||q.includes(c))b=Math.max(b,.9);b=Math.max(b,sim(q,c));}return b;}
+function score(q,e){
+  const cs=[norm(e.title),e.normalized||'',...(e.aliases||[]).map(norm)];let b=0;
+  for(const c of cs){
+    if(!c)continue;
+    if(c.includes(q)||q.includes(c))b=Math.max(b,.95);
+    // 途中入力対策: どちらかの単語が接頭辞で始まれば強い候補(prefix一致)
+    if(c.split(' ').some(w=>w.startsWith(q))||q.split(' ').some(w=>c.includes(w)&&w.length>=3))b=Math.max(b,.93);
+    b=Math.max(b,sim(q,c));
+  }
+  return b;
+}
 function badge(p){return `<span class="pl">${P[p]||p}</span>`;}
 function refs(t){return HIST.filter(e=>norm(e.title).includes(t)||t.includes(norm(e.title))).slice(0,4)
   .map(e=>`${e.year}年${e.month}月 ${e.platforms.join('/')}`).join(' / ');}
@@ -54,7 +64,8 @@ q.addEventListener('input',()=>{
     for(const [,e] of near)h+=`<div class="hit near">${e.title} ${e.platforms.map(badge).join('')}</div>`;}
   out.innerHTML=h;
 });
-Promise.all([fetch('data/library.json').then(r=>r.json()),fetch('../psplus/data.json').then(r=>r.json())])
+const CB='?cb='+Date.now();
+Promise.all([fetch('data/library.json'+CB).then(r=>r.json()),fetch('../psplus/data.json'+CB).then(r=>r.json())])
   .then(([l,h])=>{LIB=l.entries;HIST=h.entries;document.getElementById('hint').textContent=`所持 ${LIB.length}件 / 参考DB ${HIST.length}件 読込済`;});
 </script>
 </body>
