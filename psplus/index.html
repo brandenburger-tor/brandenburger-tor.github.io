@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS Plus フリープレイ過去一覧(2010〜現在)</title>
+<style>
+  body{font-family:"Hiragino Sans","Meiryo",sans-serif;max-width:900px;margin:1em auto;padding:0 12px;background:#16181d;color:#e6e6e6}
+  h1{font-size:1.3em} p.src{color:#9aa;font-size:.85em}
+  #q{width:100%;padding:.6em;font-size:1em;border-radius:6px;border:1px solid #444;background:#22252c;color:#eee;box-sizing:border-box}
+  #hint{color:#9aa;font-size:.85em;margin:.4em 0}
+  .hit{border:1px solid #333;border-radius:8px;padding:.6em .8em;margin:.5em 0;background:#1d2027}
+  .hit b{color:#ffd76a}
+  .pl{display:inline-block;background:#2c3140;border-radius:4px;padding:0 .4em;margin:0 .2em;font-size:.8em}
+  .ym{color:#8fb3ff;font-size:.85em}
+  details{margin:.4em 0}
+  summary{cursor:pointer;color:#cfd6e4}
+  table{width:100%;border-collapse:collapse;font-size:.9em}
+  td{border-bottom:1px solid #2c2f38;padding:.25em .4em;vertical-align:top}
+  td.ym{white-space:nowrap}
+</style>
+</head>
+<body>
+<h1>PS Plus フリープレイ過去一覧</h1>
+<p class="src">データ: totoneko.net(WP REST API)の写し 2010年6月〜。GA = ゲームアーカイブス(PS3/PSP/PS Vita)。2013/6・2014/2 はGA一括配信で件数集中。</p>
+<input id="q" placeholder="タイトル検索(例: hollow、リトルビッグプラネット)" autocomplete="off">
+<div id="hint">入力を始めると検索します。近い表記も「もしかして:」で出します。</div>
+<div id="out"></div>
+<script>
+let DATA=[];
+const PLAT={PS5:1,PS4:1,PS3:1,Vita:1,GA:1};
+function norm(s){return s.normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/[^\w\s]/g,' ').replace(/\s+/g,' ').trim();}
+function sim(a,b){const m=Math.min(a.length,b.length);if(!m)return 0;let same=0;const n=Math.max(a.length,b.length);for(let i=0;i<m;i++)if(a[i]===b[i])same++;return same/n;}
+function score(q,e){const cands=[norm(e.title)];let best=0;for(const c of cands){if(c.includes(q)||q.includes(c))best=Math.max(best,.9);best=Math.max(best,sim(q,c));}return best;}
+function badge(p){return `<span class="pl">${p}</span>`;}
+function row(e){return `<tr><td class="ym">${e.year}年${e.month}月</td><td>${e.platforms.map(badge).join('')}</td><td>${e.title.replace(/</g,'&lt;')}</td></tr>`;}
+const out=document.getElementById('out'),q=document.getElementById('q');
+function renderList(){
+  const byYear={};
+  DATA.forEach(e=>{(byYear[e.year]=byYear[e.year]||[]).push(e);});
+  out.innerHTML=Object.keys(byYear).sort((a,b)=>b-a).map(y=>{
+    const es=byYear[y].sort((a,b)=>a.month-b.month||a.title.localeCompare(b.title));
+    return `<details><summary>${y}年(${es.length}件)</summary><table>${es.map(row).join('')}</table></details>`;
+  }).join('');
+}
+q.addEventListener('input',()=>{
+  const qn=norm(q.value);
+  if(!qn){renderList();return;}
+  const scored=DATA.map(e=>[score(qn,e),e]).sort((a,b)=>b[0]-a[0]);
+  const exact=scored.filter(([s])=>s>=.92).slice(0,60);
+  const near=exact.length?scored.filter(([s])=>s>=.55&&s<.92).slice(0,10):scored.filter(([s])=>s>=.4).slice(0,15);
+  let html='';
+  if(exact.length){html+=exact.map(([,e])=>`<div class="hit">${e.year}年${e.month}月 ${e.platforms.map(badge).join('')} ${e.title.replace(/</g,'&lt;')}</div>`).join('');}
+  if(near.length){html+='<div id="hint">もしかして:(近い順)</div>'+near.map(([,e])=>`<div class="hit"><span class="ym">${e.year}年${e.month}月</span> ${e.platforms.map(badge).join('')} ${e.title.replace(/</g,'&lt;')}</div>`).join('');}
+  if(!html)html='<div class="hit">該当なし(近いタイトルも無し)= 過去にフリープレイ未提供</div>';
+  out.innerHTML=html;
+});
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d.entries;renderList();});
+</script>
+</body>
+</html>

@@ -1,0 +1,9087 @@
+{
+ "source": "totoneko.net (WP REST API, pages slug=freeplay-*)",
+ "note": "過去フリープレイの写し。出典の更新時は再取り込み。機種 GA = ゲームアーカイブス(PS3/PSP/PS Vita向け配信クラシック)。2013/6(125件)と2014/2(67件)はゲームアーカイブス一括配信の月で件数が集中している(実データ通り、異常値ではない)",
+ "entries": [
+  {
+   "year": 2010,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "リトルビッグプラネット"
+  },
+  {
+   "year": 2010,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ゴミ箱-GOMIBAKO-"
+  },
+  {
+   "year": 2010,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SIREN: New Translation(Episode 1,2,3,4)"
+  },
+  {
+   "year": 2010,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "WARHAWK"
+  },
+  {
+   "year": 2010,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "detuned グミ先輩の不思議空間"
+  },
+  {
+   "year": 2010,
+   "month": 10,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アーク ザ ラッド"
+  },
+  {
+   "year": 2010,
+   "month": 11,
+   "platforms": [
+    "GA"
+   ],
+   "title": "KulaQuest"
+  },
+  {
+   "year": 2010,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ポポロクロイス物語"
+  },
+  {
+   "year": 2011,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ガンナーズヘヴン"
+  },
+  {
+   "year": 2011,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "パネキット"
+  },
+  {
+   "year": 2011,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "WipEout"
+  },
+  {
+   "year": 2011,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ここ掘れ!プッカ"
+  },
+  {
+   "year": 2011,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "DEPTH"
+  },
+  {
+   "year": 2011,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ここ掘れ!プッカ"
+  },
+  {
+   "year": 2011,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "みんなのGOLF 2"
+  },
+  {
+   "year": 2011,
+   "month": 8,
+   "platforms": [
+    "GA"
+   ],
+   "title": "I.Q FINAL"
+  },
+  {
+   "year": 2011,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "MASSIVE ACTION GAME (MAG)"
+  },
+  {
+   "year": 2011,
+   "month": 10,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アーク ザ ラッド III"
+  },
+  {
+   "year": 2011,
+   "month": 11,
+   "platforms": [
+    "GA"
+   ],
+   "title": "どっちもメチャメチャドッチメチャ"
+  },
+  {
+   "year": 2011,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スパイロ×スパークス トンでもツアーズ"
+  },
+  {
+   "year": 2012,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "XI[sai] JUMBO"
+  },
+  {
+   "year": 2012,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "レジェンド オブ ドラグーン"
+  },
+  {
+   "year": 2012,
+   "month": 5,
+   "platforms": [
+    "GA"
+   ],
+   "title": "NIGHTMARE CREATURES"
+  },
+  {
+   "year": 2012,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ファイヤーパニック ～マックのレスキュー大作戦～"
+  },
+  {
+   "year": 2012,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "がんばれ森川君2号"
+  },
+  {
+   "year": 2012,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ルミネス スーパーノヴァ"
+  },
+  {
+   "year": 2012,
+   "month": 8,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Jumping Flash!® 2 アロハ男爵大弱りの巻"
+  },
+  {
+   "year": 2012,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ゴールデンアックス"
+  },
+  {
+   "year": 2012,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "パズルクエスト：ギャラクトリクス"
+  },
+  {
+   "year": 2012,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "パズルクエスト～アガリアの騎士～"
+  },
+  {
+   "year": 2012,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "フロッガーリターンズ"
+  },
+  {
+   "year": 2012,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "みんニャのパターGOLF"
+  },
+  {
+   "year": 2012,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソニック・ザ・ヘッジホッグ"
+  },
+  {
+   "year": 2012,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ラチェット＆クランク FUTURE外伝 海賊ダークウォーターの秘宝"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "God of War HD & God of War II HD"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "INFLUENCE(TM)"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "おいでよロコロコ！！ BuuBuu Cocoreccho!"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "クレイジータクシー ダブルパンチ"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "GA"
+   ],
+   "title": "グラディウス"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "サルゲッチュ ピポサル戦記"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "レミングス"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "墨鬼 SUMIONI"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "餓狼伝説"
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "platforms": [
+    "GA"
+   ],
+   "title": "高橋名人の新冒険島"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "AFTER BURNER CLIMAX"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "THE 功夫"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Virtua Fighter 5 Final Showdown"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アサルトアーミーズ"
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "出たな!! ツインビー"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "AR COMBAT DigiQ −ともだち戦車隊−"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "DAYTONA USA"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ModNation 無限のカート王国 ポータブル"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Mr. PAIN"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソニック・ザ・ヘッジホッグ2"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV 数独"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "極限脱出ADV 善人シボウデス"
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "真・三國無双 NEXT"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Dokuro"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アンチャーテッド -地図なき冒険の始まり-"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ゲットバス"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "サムライスピリッツ"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スーパースターソルジャー"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV カックロ"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ブレイジングレーザーズ"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "マジシャンロード"
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "リッジレーサー"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "PC原人"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SIREN: New Translation"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "いっき おんらいん"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ザ・ハウス・オブ・ザ・デッド3"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV スリザーリンク"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "モトローダーII"
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "１００万トンのバラバラ"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "NINJA GAIDEN Σ PLUS"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "PC原人2"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ソルジャーブレイド"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "Vita",
+    "PSP"
+   ],
+   "title": "タイムトラベラーズ"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ダンボール戦機 ブースト"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV ぬりかべ"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "マリシアス"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "獣王記"
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "英雄伝説 空の軌跡 FC PSP® the Best"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "GUILTY GEAR XX ΛCORE PLUS"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "GA"
+   ],
+   "title": "PC原人3"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "THE KING OF FIGHTERS' 94"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "Vita",
+    "PSP"
+   ],
+   "title": "ダンボール戦機W"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV へやわけ"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "GA"
+   ],
+   "title": "バトルエース"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ボンバーマンウルトラ"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "ワールドヒーローズ"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "侍道2ポータブル"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "特殊報道部"
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "蒼の英雄 Birds of Steel"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ARMORED CORE"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ARMORED CORE MASTER OF ARENA"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ARMORED CORE PROJECT PHANTASMA"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "BattleFantasia"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "CG昔話 じいさん２度びっくり!!"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "DATURA"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ECHO NIGHT #2 眠りの支配者"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "I.Ｑ® FINAL"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "KING'S FIELD"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "KING'S FIELD Ⅱ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "KING'S FIELD Ⅲ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "LSD"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "LUNATIC DAWN Ⅲ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Lunatic Dawn Odyssey"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Neo ATLAS"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Neo ATLAS II"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Neorude2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Neorude～刻まれた紋章～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "PATAPON"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Prismaticallization"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "REVERTHION"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SHADOW TOWER"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.100 THE 宇宙飛行士"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.15 THE パチンコ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.32 THE ボクシング"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.33 THE 卓球"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.35 THE シューティング"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.39 THE 麻雀2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.48 THE パズル2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.55 THE ダーツ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.56 THE スナイパー"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.57 THE 迷路"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.60 THE テーブルホッケー"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.63 THE ガンシューティング2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.65 THE ゴルフ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.69 THE パターゴルフ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.70 THE ウォーシミュレーション ～人の創りし者達～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.71 THE 恋愛シミュレーション2 ～ふれあい～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.82 THE 潜水艦"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.88 THE ギャル麻雀 LoveSongs アイドルはハイレート"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.91 THE ギャンブラー"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.95 THE 飛行機"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.97 THE スカッシュ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.98 THE フットサル"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SuperLite 1500シリーズ チキチキちきん"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "THUNDERFORCE Ⅴ Perfect System"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "TILK～青い海から来た少女～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "U.P.P."
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Wizard's Harmony® 2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Wizard's Harmony® R"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "XI[sai]"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ZERO DIVIDE™"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ZEUS CARNAGE HEART SECOND"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "おみせde店主"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "かまいたちの夜 特別篇"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "がんばれゴエモン宇宙海賊アコギング"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "がんばれ森川君2号"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "くるりんPA！"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "みちのく秘湯恋物語 kai"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "みんなのGOLF2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "もってけたまごWithがんばれ！かものはし"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アテナの家庭盤～ファミリーゲームス～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アーク ザ ラッド"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "カルドセプト エキスパンション・プラス"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ガンパレード・マーチ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "キッチンぱにっく"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ギルティギア 復刻版"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "クルトン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "グリルロジック"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "コナミアンティークス MSXコレクション Vol.1"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "コナミアンティークス MSXコレクション Vol.2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ザ・コンビニ2 ～全国チェーン展開だ！～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ザ・ハウス・オブ・ザ・デッド4"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スペクトラルタワー"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スペクトラルフォース2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スーパーブラックバスX"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "テーマ アクアリウム"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "テーマパーク"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "テーマパーク ワールド"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "テーマホスピタル"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "デザエモン Kids！"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ドカポン！怒りの鉄剣"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV 美術館"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ニュートピア"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ニュートピアII"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ハイオクタン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ハームフルパーク"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "パカパカパッション™2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "パカパカパッション™スペシャル"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ビルクラッシュ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ファイヤープロレスリングG"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ブリガンダイン グランドエディション"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ブロキッズ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "プロジェクト・ガイアレイ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "プロ麻雀 極PLUS"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ボンバーマン ファンタジーレース"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ボンバーマンランド"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ポケットチューナー"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ポピュラス ザ・ビギニング"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ポポロクロイス物語"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "マイガーデン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "マジック カーペット"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "マール王国の人形姫"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ライジング ザン ザ・サムライガンマン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ラングリッサーI＆II"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ラングリッサーⅣ＆Ⅴ FINAL EDITION"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "リトルプリンセス マール王国の人形姫２"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ルナ・ウィング～時を越えた聖戦～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "レイマン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "レイマン オリジン"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "三洋パチンコパラダイス3 ～わんわん大行進～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "三洋パチンコパラダイス5 ～ウキウキ大漁旗～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "井出洋介の麻雀教室"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "厄痛 ～呪いのゲーム～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "右左(U-SA)"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "女子高生の放課後．．．ぷくんパ"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "学校をつくろう!! 校長先生物語"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "峠MAX 2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "川のぬし釣り～秘境を求めて～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "御神楽少女探偵団"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "新装開店!!わんわん海物語 ～三洋パチンコパラダイスDX～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "東京魔人學園剣風帖"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "無限回廊 −序曲−"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "玉繭物語"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "球転界"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "痛快!!スロット・シューティング"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "真・女神転生if…"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "真・女神転生デビルチルドレン黒の書・赤の書"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "超兄貴 ～究極無敵銀河最強男～"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "重装機兵ヴァルケン2"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "鋼鉄霊域"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "風雨来記"
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "魔法使いになる方法"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ELEVATOR ACTION DELUXE"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "エイリアンクラッシュ"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "コミックスゾーン"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "シェルノサージュ～失われた星へ捧ぐ詩～"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ダンジョンエクスプローラー"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV ましゅ"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ルミネス エレクトロニック シンフォニー"
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "蘭島物語 レアランドストーリー 少女の約定"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ICO"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SIREN"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "The Last Guy"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ギルティギア ジャッジメント"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV ひとりにしてくれ"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ラングリッサー 光輝の末裔"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "リーグボウリング"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ワンダと巨像"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "喧嘩番長ポータブル"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "GA"
+   ],
+   "title": "改造町人シュビビンマン"
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "龍虎の拳"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "GRAVITY DAZE/重力的眩暈：上層への帰還において、彼女の内宇宙に生じた摂動"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ダブルダンジョン"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV 橋をかけろ"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "GA"
+   ],
+   "title": "改造町人シュビビンマン2"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "白騎士物語 -光と闇の覚醒-"
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "英雄伝説 空の軌跡SC"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "DJMAX TECHNIKA TUNE"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Zombie Driver HD"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "アレックスキッドのミラクルワールド"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "GA"
+   ],
+   "title": "オルディネス"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ギルティギア イグゼクス アクセントコア プラスアール"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV 四角に切れ"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "レインボーシックス ベガス"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "探偵 神宮寺三郎 灰とダイヤモンド"
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "platforms": [
+    "GA"
+   ],
+   "title": "改造町人シュビビンマン3"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "CHAOS;HEAD NOAH"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "THE KING OF FIGHTERS'95"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ぽっちゃり☆プリンセス"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ぽっちゃり☆プリンセスポータブル"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "ショックトルーパーズ"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "スカルガールズ"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ソウルキャリバー Broken Destiny"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV ナンバーリンク"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "バイキングぽいぽい!!"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "俺の屍を越えてゆけ"
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "魔界戦記ディスガイア3 Return PSVita the Best"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ARMORED CORE FORMULA FRONT international"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "H.A.W.X.2"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "LIMBO"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Rocketbirds: Hardboiled Chicken"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "STEINS;GATE"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ことばのパズルもじぴったん大辞典"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ウィンズ オブ サンダー"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "カオスコード"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ゲート オブ サンダー"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニコリのパズルV ヤジリン"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ラグナロク オデッセイ"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "勇者のくせになまいきだ｡"
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "塊魂 ノ・ビ～タ"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "0からの麻雀 麻雀幼稚園 たまご組"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "LIMBO"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Rocketbirds: Hardboiled Chicken"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SPACE GRIFFON VF-9"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SuperLite 1500シリーズ COTTON ORIGINAL"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ここ掘れ！プッカ"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アサルトガンナーズ"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アルバレアの乙女～麗しの聖騎士たち～"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ゴーストリコン アドバンスウォーファイター 2"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "セガエイジスオンライン スーパーハングオン"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "デビルクラッシュ"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "デモンゲイズ"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ドリーム・ジェネレーション ～恋か？ 仕事か！？～"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ファーランドストーリー 四つの封印"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "マリオネットカンパニー2"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "メモリアル☆シリーズ サンソフト Vol.1"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "モータートゥーン・グランプリ USA EDITION"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "初恋ばれんたいん"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "初恋ばれんたいんスペシャル"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "猛獣使いと王子様"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "英雄伝説 空の軌跡 the 3rd PSP®the Best"
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "platforms": [
+    "GA"
+   ],
+   "title": "超兄貴"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "0からの将棋 将棋幼稚園 あゆみ組"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "0からの麻雀 麻雀幼稚園 たまご組2 ～大会へ行こう！～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "BAROQUE▲SYNDROME"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "BELTLOGGER 9"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "CLOCK TOWER 2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "CLOCK TOWER GHOST HEAD"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Contrast"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "DANGAN～弾丸～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "DESERTED ISLAND"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "DREAM C CLUB Complete Edipyon!"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Knight&Baby"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "NOON"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "RESOGUN"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol,101 THE 銭湯"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.18 THE ボーリング"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.31 THE サウンドノベル"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.44 THE カード2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.45 THE ブロックくずし2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.49 THE カジノ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.53 THE ヘリコプター"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.64 THE キックボクシング"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.78 THE ゼロヨン"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.85 ＴＨＥ 戦国武将 ～天下統一の野望～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.86 THE 鬼ごっこ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.87 THE 競艇"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.90 THE 戦車"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.99 THE 剣道 ～剣の花道～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "STREET BOARDERS2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "SuperLite 1500シリーズ ザンファイン"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "TOKYO JUNGLE"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "Wizard's Harmony"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ZERO DIVIDE 2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ZEUSII Carnage Heart"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "value 1500 The 上海"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "くっつけっと"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "どすこい伝説"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ひみつ戦隊メタモルVデラックス"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ふぃんがあ★ふらっしんぐ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "わくわくダービー"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "アドヴァンスト ヴァリアブル・ジオ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "オアシスロード"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "オズの魔法使い ～Another World ～ ルングルング"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "キャロムショット2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ギャラクシーファイト"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "シェルノサージュ～失われた星へ捧ぐ詩～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "シルバー事件"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スペクトラルタワー2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スペクトラルフォース"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スラップハッピーリズムバスターズ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "センチメンタルグラフティ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ソウル・サクリファイス"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ドラゴンマネー"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ハードエッジ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ファイナルラウンド"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ファーストクイーンIV"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ブラスターマスター"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "プロレス戦国伝 HYPER TAG MATCH"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "プロレス戦国伝2 格闘絵巻"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "ベースボールスターズ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "メタルスラッグ"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "メモリアル☆シリーズ サンソフト Vol.4"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "メモリアル☆シリーズ サンソフト Vol.5"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "メモリアル☆シリーズ サンソフト Vol.6"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ヴィークル・キャヴァリアー"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "三洋パチンコパラダイス2"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "天使同盟"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "小さな王国エルトリア"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "幻想のアルテミス"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "御意見無用II"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "真・女神転生II"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "砂のエンブレイス"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "竜機伝承～DRAGOON～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "精霊召喚～プリンセスオブダークネス～"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "風の丘公園にて"
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "platforms": [
+    "GA"
+   ],
+   "title": "麻雀占いフォルトゥーナ～月の女神たち～"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "Custom Drive(カスタムドライブ)"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "HEAVY FIRE AFGHANISTAN"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "HEAVY FIRE SHATTERED SPEAR"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "NiGHTS into dreams…"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "イース セルセタの樹海"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "イースI・II"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "クラッシュ・バンディクー"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "サルゲッチュ"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "スパイロ・ザ・ドラゴン"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ツイステッド・メタル EX"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "パネキット"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ワンダと巨像"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "俺の料理"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "戦国天下統一"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "萌え萌え大戦争☆げんだいばーん＋＋(ぷらすぷらす)"
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "platforms": [
+    "GA"
+   ],
+   "title": "邪聖剣ネクロマンサー"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Don't Starve: Console Edition"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Fighting Vipers"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Matt Hazard: Blood Bath and Beyond"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ぷよぷよ！！スペシャルプライス"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "イースIII Wanderers from Ys"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "スーパーモンキーボール 特盛あそビ～タ！"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ティル・ナ・ノーグ～悠久の仁～"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "三極姫～戦煌の大火･暁の覇龍～"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "地球防衛軍3 PORTABLE"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "GA"
+   ],
+   "title": "夢幻戦士ヴァリス"
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "戦極姫3～天下を切り裂く光と影～"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "THE KING OF FIGHTERS'96"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "GA"
+   ],
+   "title": "イースIV The Dawn of Ys"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "オトメイトコレクション 緋色の欠片 ポータブル"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "セガエイジスオンライン ザ・スーパー忍"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "セガエイジスオンライン ワンダーボーイ モンスターランド"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ベア・ナックルII 死闘への鎮魂歌"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "GA"
+   ],
+   "title": "ヴァリスII"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "得点王"
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "真かまいたちの夜 11人目の訪問者(サスペクト)"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Demon's Souls"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "PixelJunk Shooter Ultimate"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "アストロトリッパー"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "オトメイトコレクション 蒼黒の楔 緋色の欠片3 ポータブル"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ジェットセットラジオ"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "セガエイジスオンライン ワンダーボーイV モンスターワールドIII"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "チキチキボーイズ"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ニード・フォー・スピード ホット・パースート"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "幻想水滸伝I&II ベストセレクション"
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "platforms": [
+    "GA"
+   ],
+   "title": "弁慶外伝"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Flowery"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "PixelJunk Monsters: Ultimate HD"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Stick It To The Man"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "TowerFall Ascension"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "クライシス"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "セガエイジスオンライン モンスターワールドIV"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "メダル オブ オナー ヒーローズ"
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "platforms": [
+    "GA"
+   ],
+   "title": "大魔界村"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "FEZ"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Road Not Taken"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "スカルガールズ・アンコール"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ドロースラッシャー"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "パペッティア"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "ベースボールスターズ2"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "メタルスラッグ2"
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "無双OROCHI 2 Ultimate"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "AKIBA’S TRIP2"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "BLAZBLUE CONTINUUM SHIFT EXTEND"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Escape Plan"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "F1 Race Stars"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "LOLIPOP CHAINSAW"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Velocity 2X"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ダマスカスギヤ 東京始戦"
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "英雄伝説 空の軌跡FC:改 HD EDITION"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "Rainbow Moon"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Spelunky"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "Sportsfriends"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "flOw"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "スプラッターハウス"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "バットマン:アーカム・ビギンズ"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "ラグナロク オデッセイ エース"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "忍道2 散華"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "英雄伝説 空の軌跡SC:改 HD EDITION"
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "魔界戦記ディスガイア 3"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "PSP"
+   ],
+   "title": "ASO II"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "BattleFantasia"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Dust: An Elysian Tail"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "GRAVITY DAZE/重力的眩暈:上層への帰還において、彼女の内宇宙に生じた摂動"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "GUILTY GEAR XX ΛCORE PLUS"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ICO"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "MALICIOUS"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "NINJA GAIDEN Σ PLUS"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Pix the Cat"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "STEINS;GATE"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "TIME TRAVELERS"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アンチャーテッド -地図なき冒険の始まり-"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ザ・ハウス・オブ・ザ・デッド4"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "シェルノサージュ～失われた星へ捧ぐ詩～"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "バイキングぽいぽい！！"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "地球防衛軍4"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "墨鬼 SUMIONI"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "無限回廊 -序曲-"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "白騎士物語 -光と闇の覚醒-"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "真・三國無双 NEXT"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "英雄伝説 空の軌跡 the 3rd:改 HD EDITION"
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "蒼の英雄 -Birds of Steel-"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Frozen Synapse Prime"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "GOD EATER 2"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "KILLZONE SHADOW FALL"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "NAtURAL DOCtRINE"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "STREET FIGHTER X 鉄拳"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Secret Ponchos"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "みんなのGOLF 6"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "リトルビッグプラネット"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "魔界戦記ディスガイア4 フーカ＆デスコ編はじめました。"
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "龍が如く 1&2 HD EDITION"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Entwined"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Final Horizon"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "HIDEBOH タップダンスHERO"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Titan Attack!"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "チャイルド オブ ライト"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "バイオハザード リベレーションズ アンベールド エディション"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ヴァルハラナイツ3 GOLD"
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "俺の屍を越えてゆけ 2"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "AKIBA’S TRIP2"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "CLANNAD"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "LUFTRAUSERS"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Tearaway ～はがれた世界の大冒険～"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "エクストルーパーズ"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "スチームワールド ディグ"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ストライダー飛竜"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "レイマン レジェンド"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "閃乱カグラ SHINOVI VERSUS -少女達の証明-"
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "雷電IV OverKill"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "BLAZBLUE CHRONOPHANTASMA"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "CounterSpy"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Deadly Premonition レッドシーズプロファイル コンプリートエディション"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Dungeons & Dragons ―ミスタラ英雄戦記―"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "GRANDIA XTREME"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Oddworld: New ‘n’ Tasty"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "OlliOlli"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "テイルズ オブ シンフォニア"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "テイルズ オブ シンフォニア -ラタトスクの騎士-"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "真・三國無双７ with 猛将伝"
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "討鬼伝"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Never Alone"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "OlliOlli2: Welcome to OLLIWOOD"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ガトリング ギア"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バリアント ハート ザ グレイト ウォー"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "モンスターバッグ"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "ローグ・レガシー"
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "神様と運命革命のパラドクス"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "CHAOS RINGS"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "CHAOS RINGS Ω"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "Tower of Guns"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "うたわれるもの PORTABLE"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "うたわれるもの 散りゆく者への子守唄"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソウルキャリバーII HD ONLINE"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "トトリのアトリエPlus ～アーランドの錬金術士2～"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "トライアルズ フュージョン"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ブラザーズ 2人の息子の物語"
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "ホホクム"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "DRIVECLUB PlayStation Plus Edition"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GUILTY GEAR Xrd -SIGN-"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "METAL GEAR SOLID V: GROUND ZEROES"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "SOUL SACRIFICE DELTA"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "TorqueL"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "rain"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "クラウドベリー キングダム"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "バットマン：アーカム・ビギンズ ブラックゲート"
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "俺に働けって言われても 乙 HD"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "RACE THE SUN"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Trine 2: Complete Story"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "エビコレ+ アマガミ"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "コール・オブ・ファレス ガンスリンガー"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "パタポン3"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "信長の野望･創造"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "絶体絶命都市"
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "英雄伝説 閃の軌跡"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "Aaru’s Awakening"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Kick & Fennick"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "Super Exploding Zoo"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "THE KING OF FIGHTERS’98 ULTIMATE MATCH"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "アルカナハート3 LOVE MAX!!!!!"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "メルルのアトリエPlus ～アーランドの錬金術士3～"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ララ・クロフト アンド テンプル オブ オシリス"
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "金色のコルダ"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Grow Home"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "IS 2 イグニッション・ハーツ"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "La Mulana-EX"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "ぷよぷよSUN決定盤"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "クリミナルガールズ INVITATION"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "サウンドシェイプ"
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "絶体絶命都市２ −凍てついた記憶たち"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "Teslagrad"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "XBLAZE CODE : EMBRYO"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "メタルスラッグXX"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "モンスターファーム2"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "神様と運命覚醒のクロステーゼ"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "迷宮クロスブラッド インフィニティ Ultimate"
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "電撃文庫 FIGHTING CLIMAX"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "KILLZONE: MERCENARY"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "LUNATIC DAWN III"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Rocket League"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "The Swapper"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Woah Dave"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ファンタシースター ノヴァ"
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "勇者のくせになまいきだ：3D"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ADK魂"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Dragon Fin Soup"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "LIMBO"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "Lunatic Dawn Odyssey"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "STEINS;GATE 比翼恋理のだーりん"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "カラドリウス ブレイズ"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "フリーダムウォーズ"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "メタルスラッグ3"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "真・三國無双７ with 猛将伝(3月に一度配信済み)"
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "英雄伝説 閃の軌跡 II"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SSX"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "Urban Trial Freestyle"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Xeodrifter"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "カプコンジェネレーション ～第5集 格闘家たち～"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ハードウェア：ライバルズ"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "ロケットバード：ハードボイルドチキン"
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "討鬼伝 極"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Mousecraft"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Nom Nom Galaxy"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.40 THE 将棋2"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "みんなのGOLF ポータブル2 PSP® the Best"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ニヒラブラ"
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ペルソナ４ ジ・アルティマックス ウルトラスープレックスホールド"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Broforce"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "HELLDIVERS™"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "SIMPLE1500シリーズ Vol.39 THE 麻雀2"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "STEINS;GATE 線形拘束のフェノグラム"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "ぎゃるガンヴォルト"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "みんなのGOLF 6"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "ストリートファイター®ZERO2′"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "朧村正 PlayStation®Vita the Best"
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "閃乱カグラ SHINOVI VERSUS -少女達の証明-"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "EARTH WARS"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Skulls of the Shogun"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Wizardry 囚われし亡霊の街"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "リアリティーファイター"
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "戦国無双 Chronicle ３"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "DmC Devil May Cry"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "NINJA GAIDEN Σ2 PLUS"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "RIDE"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "イース セルセタの樹海 PlayStation®Vita the Best"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "スーパータイムフォース ＵＬＴＲＡ"
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ドリームクラブGogo."
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "メタルスラッグ3"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "FLAME OVER"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "NBA 2K16"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "THE KING OF FIGHTERS XIII"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Wizardry 囚われし魂の迷宮"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "さよなら海腹川背 ちらり"
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "サイコブレイク"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Table Top Racing：World Tour"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ゴッド・オブ・ウォー 降誕の刻印"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "スペースチャンネル5 パート2"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソニックアドベンチャー"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ダンジョントラベラーズ2 王立図書館とマモノの封印"
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "真・三國無双7 Empires"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "A Virus Named TOM"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Dead Star"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Furi"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "エンド ウォー"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "プリンス・オブ・ペルシャ 忘却の砂"
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ルミネス エレクトロニック シンフォニー"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "BLAZBLUE CHRONOPHANTASMA EXTEND"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GRAVITY DAZE"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "VAMPIRE RESURRECTION"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "よるのないくに"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "スネークボール"
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "風ノ旅ビト"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "DATURA"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Tricky Towers"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "biohazard HD REMASTER"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "コーエーテクモ the Best 信長の野望・創造"
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "二ノ国 白き聖灰の女王 オールインワン・エディション"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "BEYOND: Two Souls"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "DEAD OR ALIVE 5 PLUS"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Gone Home:Console Edition"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Grim Fandango Remastered"
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "魔界戦記ディスガイア4 Return"
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Rebel Galaxy"
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "ソフィーのアトリエ ～不思議な本の錬金術士～"
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "幕末Rock 超魂（ウルトラソウル）"
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "絶対絶望少女 ダンガンロンパ Another Episode"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Everybody's Gone to the Rapture™ -幸福な消失-"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "Goat Simulator"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Republique"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "エビコレ フォトカノ Kiss"
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "ネットハイ"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ALIENATION™"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "EVE burst error R"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Farming Simulator 14 -ポケット農園 2-"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アサシン クリード IV ブラック フラッグ(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アサシン クリード ユニティ(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ゴーストリコン フューチャーソルジャー"
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "リトルビックプラネット3"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GOD OF WAR®III Remastered(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Tearaway"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Until Dawn™ -惨劇の山荘-(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アスタブリード"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バイオハザード アンブレラコア"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "バレットガールズ2"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "地球防衛軍2 PORTABLE V2"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "影牢 ～もう１人のプリンセス～"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "鉄拳タッグトーナメント２"
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "雷電IV OverKill"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "MXGP2 － The Official Motocross Videogame"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SIMPLE500シリーズ Vol.2 THE 密室からの脱出"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ウルフェンシュタイン： ザ ニューオーダー(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ギタルマン ライブ！"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ダウンタウン熱血行進曲 それゆけ大運動会 ～オールスタースペシャル～"
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ドローン・トゥ・デス"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Lumo (ルーモ)"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "SIMPLE500シリーズ VOL.3 THE 密室からの脱出 ～月夜のマンション編～"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "Severed（セヴァード）"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Steins;Gate 0"
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "ブレイドストーム 百年戦争＆ナイトメア"
+  },
+  {
+   "year": 2017,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "Badland: Game of the Year Edition"
+  },
+  {
+   "year": 2017,
+   "month": 6,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "密室のサクリファイス"
+  },
+  {
+   "year": 2017,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "魔女と百騎兵 Revival"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GRAVITY DAZE®/重力的眩暈：上層への帰還において、彼女の内宇宙に生じた摂動"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "KILLZONE SHADOW FALL"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "The Unfinished Swan"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "PS4",
+    "PS3",
+    "Vita"
+   ],
+   "title": "アスディバインハーツ"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "チャイルド オブ ライト"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "勇者死す。"
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "＠SIMPLE Vシリーズ Vol.2 THE 逃走ハイウェイ フルブースト ～名古屋-東京 激走4時間～"
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Life Is Strange"
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "RIVE"
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ハスラーキング"
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "月英学園 -kou-"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "GLADIATOR VS"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "RIGS Machine Combat League"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "スカルガールズ 2ndアンコール"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "ニトロプラス ブラスターズ -ヒロインズ インフィニット デュエル"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バウンド：王国の欠片"
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "密室のサクリファイス ～イトカ：ある閉鎖施設からの脱出～"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "BATTLE OF TILES EX"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アイドルデスゲームTV"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "カラドリウスブレイズ"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ステレデン"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "デッドライジング(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "メタルギアソリッドV ファントムペイン"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "TOKYO JUNGLE"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Until Dawn®: Rush of Blood(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "スライド＆ゴー"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "デッドライジング2 オフ・ザ・レコード(100円)"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "密室のサクリファイス～ミキ：ハイテンションナイト～"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "戦国BASARA 真田幸村伝"
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "戦国BASARA4 皇"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "KNACK"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アキバズビート"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "バイオショック"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "戦国BASARA4"
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "餓狼 MARK OF THE WOLVES"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Aaero"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "R-Type Dimensions"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "STARBLOOD ARENA"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "バイオショック インフィニット"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ラチェット＆クランク THE GAME"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "幕末浪漫第二幕 月華の剣士～月に咲く華、散りゆく花～"
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "魔界戦記ディスガイア5"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "EVOLVE"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Eat Them!™ ～博士の怒れるモンスター～"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "SNK ARCADE CLASSICS 0"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "STARBLOOD ARENA"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "はーとふる彼氏"
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ボーダーランズ プリシークエル"
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Bloodborne"
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Downwell"
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ダークネス2"
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "メタルスラッグコンプリート"
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "platforms": [
+    "PS4",
+    "PS3"
+   ],
+   "title": "BLAZBLUE CENTRALFICTION"
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "HEAVY RAIN™ -心の軋むとき-"
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "STORM LOVER V"
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "TOY HOME"
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "STORM LOVER 2nd V"
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "るいは智を呼ぶ"
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "シャーロック・ホームズ -悪魔の娘-"
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "トラックマニア ターボ 通常版"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Nidhogg"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "PSYCHO-PASS サイコパス 選択なき幸福"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "XCOM® 2"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "コールオブデューティ ブラックオプスIII(実質0円)"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "スチームワールド ディグ"
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "最強将棋 激指13"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Metronomicon: Slay the Dance Floor"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "XCOM エネミー アンノウン +"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "オメガクインテット"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "スペランカーコレクション"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "百花百狼 ～戦国忍法帖～"
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "～聖魔導物語～"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "みんなでスペランカー"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "アサシン クリード クロニクル"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "クロバラノワルキューレ"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "マフィア III(100円セール)"
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "メイＱノ地下ニ死ス"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Destiny 2"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソウルキャリバー V"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "フェアリーフェンサー エフ ADVENT DARK FORCE"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "塔亰Clanpool"
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "超次元大戦 ネプテューヌＶＳセガ・ハード・ガールズ 夢の合体スペシャル"
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "GOD EATER 2 RAGE BURST"
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "THUMPER リズム・バイオレンスゲーム"
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ボンバーマンウルトラ"
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ボンバーマンランド ポータブル(PSP)"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "BEYOND: Two Souls"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Bulletstorm: Full Clip Edition"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Burly Men at Sea: 三人の海の男"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "スペースチャンネル5 パート2"
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ボンバーマン ぱにっくボンバー"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Action Henk"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GRAVITY DAZE 2"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "Wizardry 囚われし亡霊の街"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソニックアドベンチャー"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PSP"
+   ],
+   "title": "ボンバーマンポータブル"
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "日々、コントローラーいじり。(スペシャル枠)"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS4",
+    "Vita"
+   ],
+   "title": "Iconoclasts"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "STEEP(スティープ)"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ZONE OF THE ENDERS HD EDITION"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "よるのないくに"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "ソニックアドベンチャー２"
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ディビジョン"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "For Honor(100円セール)"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Hand of Fate"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Hitman: The Complete First Season(100円セール)"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "METAL GEAR SOLID 4 GUNS OF THE PATRIOTS"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "Vita"
+   ],
+   "title": "SILENT HILL：Book Of Memories"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "THE KING OF FIGHTERS XIII"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ラヴァーズ・イン・ア・デンジャラス・スペースタイム"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS3",
+    "Vita"
+   ],
+   "title": "影牢 ～もう1人のプリンセス～"
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "platforms": [
+    "PS3"
+   ],
+   "title": "真・三國無双７ Empires"
+  },
+  {
+   "year": 2019,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "コール オブ デューティ モダン・ウォーフェア リマスタード"
+  },
+  {
+   "year": 2019,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "地球防衛軍4.1 THE SHADOW OF NEW DESPAIR"
+  },
+  {
+   "year": 2019,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Surge (100円セール)"
+  },
+  {
+   "year": 2019,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Witness"
+  },
+  {
+   "year": 2019,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "フィンチ家の奇妙な屋敷でおきたこと"
+  },
+  {
+   "year": 2019,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Darksiders Warmastered Edition"
+  },
+  {
+   "year": 2019,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "METAL GEAR SURVIVE 通常版"
+  },
+  {
+   "year": 2019,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Hand of Fate 2"
+  },
+  {
+   "year": 2019,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ソニックマニア"
+  },
+  {
+   "year": 2019,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ボーダーランズ ダブルデラックス コレクション（100円セール）"
+  },
+  {
+   "year": 2019,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Caligula Overdose/カリギュラ オーバードーズ"
+  },
+  {
+   "year": 2019,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Detroit: Become Human デジタルデラックスエディション"
+  },
+  {
+   "year": 2019,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Aegis Defenders"
+  },
+  {
+   "year": 2019,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Wipeout Omega Collection™ Value Selection"
+  },
+  {
+   "year": 2019,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Darksiders III"
+  },
+  {
+   "year": 2019,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バットマン：アーカム・ナイト"
+  },
+  {
+   "year": 2019,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ABZÛ<"
+  },
+  {
+   "year": 2019,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "MLB® The Show™ 19 (英語版)"
+  },
+  {
+   "year": 2019,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Last of Us Remastered (100円セール)"
+  },
+  {
+   "year": 2019,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Redout: Lightspeed Edition"
+  },
+  {
+   "year": 2019,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "仁王"
+  },
+  {
+   "year": 2019,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Monster Energy Supercross-The Official Videogameモンスターエナジースーパークロス"
+  },
+  {
+   "year": 2019,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "タイタンフォール® 2"
+  },
+  {
+   "year": 2020,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Goat Simulator"
+  },
+  {
+   "year": 2020,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アンチャーテッド コレクション"
+  },
+  {
+   "year": 2020,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Firewall Zero Hour(PSVR専用)"
+  },
+  {
+   "year": 2020,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Sims 4"
+  },
+  {
+   "year": 2020,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バイオショック コレクション(100円)"
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ソニックフォース"
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "モンスターハンター：ワールド"
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ワンダと巨像"
+  },
+  {
+   "year": 2020,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アンチャーテッド® 海賊王と最後の秘宝"
+  },
+  {
+   "year": 2020,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ダートラリー2.0"
+  },
+  {
+   "year": 2020,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "X-Morph:Defense"
+  },
+  {
+   "year": 2020,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "英雄伝説 閃の軌跡I：改 -Thors Military Academy 1204-"
+  },
+  {
+   "year": 2020,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Kingdom: New Lands"
+  },
+  {
+   "year": 2020,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Star Wars バトルフロント II"
+  },
+  {
+   "year": 2020,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "コール オブ デューティ ワールドウォーII(100円セール)"
+  },
+  {
+   "year": 2020,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "NBA 2K20"
+  },
+  {
+   "year": 2020,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ニッポンマラソン"
+  },
+  {
+   "year": 2020,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ライズ オブ ザ トゥームレイダー(100円)"
+  },
+  {
+   "year": 2020,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Call of Duty®: Modern Warfare® 2 Campaign Remastered"
+  },
+  {
+   "year": 2020,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Fall Guys: Ultimate Knockout"
+  },
+  {
+   "year": 2020,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "PUBG: PlayerUnknown’s Battlegrounds"
+  },
+  {
+   "year": 2020,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "STREET FIGHTER V"
+  },
+  {
+   "year": 2020,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Need for Speed™ Payback"
+  },
+  {
+   "year": 2020,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ファーミングシミュレーター 19"
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Bugsnax"
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "GUILTY GEAR Xrd REV 2"
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Hollow Knight"
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "シャドウ・オブ・ウォー ディフィニティブ・エディション"
+  },
+  {
+   "year": 2020,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Worms Rumble"
+  },
+  {
+   "year": 2020,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ジャストコーズ4"
+  },
+  {
+   "year": 2020,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ロケットアリーナ"
+  },
+  {
+   "year": 2021,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "MISTOVER"
+  },
+  {
+   "year": 2021,
+   "month": 1,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Maneater"
+  },
+  {
+   "year": 2021,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "SHADOW OF THE TOMB RAIDER"
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Control: Ultimate Edition"
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Destruction AllStars"
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "アッシュと魔法の筆"
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ブラッドステインド: リチュアル オブ ザ ナイト"
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "FINAL FANTASY VII REMAKE"
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Farpoint Value Selection"
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "KNACK ふたりの英雄と古代兵団"
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Maquette"
+  },
+  {
+   "year": 2021,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Days Gone Value Selection"
+  },
+  {
+   "year": 2021,
+   "month": 4,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Oddworld: Soulstorm"
+  },
+  {
+   "year": 2021,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Zombie Army 4: Dead War"
+  },
+  {
+   "year": 2021,
+   "month": 5,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Wreckfest(レックフェスト)"
+  },
+  {
+   "year": 2021,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "コーヒートーク"
+  },
+  {
+   "year": 2021,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バトルフィールドⅤ"
+  },
+  {
+   "year": 2021,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Star Wars™：スコードロン"
+  },
+  {
+   "year": 2021,
+   "month": 6,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "オペレーション：タンゴ"
+  },
+  {
+   "year": 2021,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "バーチャファイター eスポーツ"
+  },
+  {
+   "year": 2021,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "WWE 2K バトルグラウンド"
+  },
+  {
+   "year": 2021,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "コール オブ デューティ ブラックオプス 4"
+  },
+  {
+   "year": 2021,
+   "month": 7,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "プレイグ テイル -イノセンス-"
+  },
+  {
+   "year": 2021,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Plants vs. Zombies: ネイバービルの戦い"
+  },
+  {
+   "year": 2021,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "テニス ワールドツアー 2"
+  },
+  {
+   "year": 2021,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ハンターズアリーナ：レジェンド"
+  },
+  {
+   "year": 2021,
+   "month": 9,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Overcooked! – オーバークック 王国のフルコース"
+  },
+  {
+   "year": 2021,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Predator: Hunting Grounds"
+  },
+  {
+   "year": 2021,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ヒットマン2"
+  },
+  {
+   "year": 2021,
+   "month": 10,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Hell Let Loose"
+  },
+  {
+   "year": 2021,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ゴルフ PGAツアー 2K21"
+  },
+  {
+   "year": 2021,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "悪魔城ドラキュラＸ・セレクション 月下の夜想曲 ＆ 血の輪廻"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "First Class Trouble"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Knockout City"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Walking Dead: Saints & Sinners"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Until You Fall"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "キングダムズ オブ アマラー：リレコニング"
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ザ・パーシステンス"
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Godfall チャレンジャーエディション"
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "JUDGE EYES：死神の遺言 新価格版"
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "The Sexy Brutale"
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "レゴ®DC スーパーヴィランズ"
+  },
+  {
+   "year": 2022,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Deep Rock Galactic"
+  },
+  {
+   "year": 2022,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "DiRT 5"
+  },
+  {
+   "year": 2022,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ペルソナ5 スクランブル ザ ファントム ストライカーズ"
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "UFC 4"
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "タイニー・ティナとドラゴンの城塞 ～ワンダーランズで一発限りの大冒険！"
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ドラゴンズクラウン・プロ"
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "プラネットコースター: コンソール エディション"
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "GHOSTRUNNER(ゴーストランナー)"
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Ghost of Tsushima: Legends／冥人奇譚"
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "void tRrLM(); //ボイド・テラリウム"
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "チームソニックレーシング"
+  },
+  {
+   "year": 2022,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Hood: Outlaws & Legends"
+  },
+  {
+   "year": 2022,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Slay the Spire"
+  },
+  {
+   "year": 2022,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "スポンジ・ボブ：Battle for Bikini Bottom – Rehydrated"
+  },
+  {
+   "year": 2022,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Curse of the Dead Gods"
+  },
+  {
+   "year": 2022,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "FIFA 22"
+  },
+  {
+   "year": 2022,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Tribes of Midgard"
+  },
+  {
+   "year": 2022,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Can’t Drive This"
+  },
+  {
+   "year": 2022,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "NARUTO TO BORUTO シノビストライカー"
+  },
+  {
+   "year": 2022,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ゴッド・オブ・ウォー"
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Arcadegeddon"
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "THE DARK PICTURES: MAN OF MEDAN(マン・オブ・メダン)"
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Zero Strain"
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "クラッシュ・バンディクー４ とんでもマルチバース"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "LITTLE NIGHTMARES-リトルナイトメア-"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "UNRAILED!"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "トニー・ホーク プロ・スケーター 1 + 2 – クロスジェンデラックスバンドル"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "龍が如く７ 光と闇の行方"
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "龍が如く７ 光と闇の行方 インターナショナル"
+  },
+  {
+   "year": 2022,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Need for Speed Heat"
+  },
+  {
+   "year": 2022,
+   "month": 9,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "TOEM(トーエム)"
+  },
+  {
+   "year": 2022,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "グランブルーファンタジー ヴァーサス Cygames Greatest Hits"
+  },
+  {
+   "year": 2022,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "HOT WHEELS UNLEASHED"
+  },
+  {
+   "year": 2022,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Rogue Explorer"
+  },
+  {
+   "year": 2022,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "SUPERHOT"
+  },
+  {
+   "year": 2022,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "CRYSTAR -クライスタ-"
+  },
+  {
+   "year": 2022,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Heavenly Bodies: ミッション in 無重力"
+  },
+  {
+   "year": 2022,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "クライシス・ウィング"
+  },
+  {
+   "year": 2022,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "仁王２"
+  },
+  {
+   "year": 2022,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Divine Knockout"
+  },
+  {
+   "year": 2022,
+   "month": 12,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Mass Effect™ Legendary Edition"
+  },
+  {
+   "year": 2022,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "バイオミュータント"
+  },
+  {
+   "year": 2023,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Axiom Verge 2"
+  },
+  {
+   "year": 2023,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Fallout 76"
+  },
+  {
+   "year": 2023,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "STAR WARS ジェダイ：フォールン・オーダー"
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Destiny 2「光の超越」"
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "オリオリワールド"
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ソードアート・オンライン アリシゼーション リコリス"
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "マフィア コンプリート・エディション"
+  },
+  {
+   "year": 2023,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Battlefield 2042"
+  },
+  {
+   "year": 2023,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "CODE VEIN"
+  },
+  {
+   "year": 2023,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Minecraft Dungeons"
+  },
+  {
+   "year": 2023,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Meet Your Maker"
+  },
+  {
+   "year": 2023,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "テイルズ・オブ・アイアン"
+  },
+  {
+   "year": 2023,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "リビッツ！ ビッグ・アドベンチャー"
+  },
+  {
+   "year": 2023,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Chivalry 2"
+  },
+  {
+   "year": 2023,
+   "month": 5,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Descenders"
+  },
+  {
+   "year": 2023,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "GRID LEGENDS"
+  },
+  {
+   "year": 2023,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "NBA 2K23"
+  },
+  {
+   "year": 2023,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Trek to Yomi"
+  },
+  {
+   "year": 2023,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ジュラシック・ワールド・エボリューション2"
+  },
+  {
+   "year": 2023,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Alan Wake Remastered"
+  },
+  {
+   "year": 2023,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Endling – Extinction is Forever"
+  },
+  {
+   "year": 2023,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "コール オブ デューティ ブラックオプス コールドウォー – 世代互換バンドル"
+  },
+  {
+   "year": 2023,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Death’s Door"
+  },
+  {
+   "year": 2023,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Dreams Universe"
+  },
+  {
+   "year": 2023,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "PGA Tour 2K23"
+  },
+  {
+   "year": 2023,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Black Desert: Traveler Edition"
+  },
+  {
+   "year": 2023,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Generation Zero"
+  },
+  {
+   "year": 2023,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Saints Row"
+  },
+  {
+   "year": 2023,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "MEGA盛りトロピコ5 コンプリートコレクション"
+  },
+  {
+   "year": 2023,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Weird West: Definitive Edition"
+  },
+  {
+   "year": 2023,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ファーミングシミュレーター22"
+  },
+  {
+   "year": 2023,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Aliens : Fireteam Elite"
+  },
+  {
+   "year": 2023,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ドラゴンボール ザ ブレイカーズ"
+  },
+  {
+   "year": 2023,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "マフィアIIコンプリート・エディション"
+  },
+  {
+   "year": 2023,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "PowerWash Simulator"
+  },
+  {
+   "year": 2023,
+   "month": 12,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Sable"
+  },
+  {
+   "year": 2023,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "レゴ®2K ドライブ"
+  },
+  {
+   "year": 2024,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "LOST EPIC"
+  },
+  {
+   "year": 2024,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Nobody Saves the World"
+  },
+  {
+   "year": 2024,
+   "month": 1,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "プレイグ テイル -レクイエム-"
+  },
+  {
+   "year": 2024,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "FOAMSTARS"
+  },
+  {
+   "year": 2024,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "スチールライジング"
+  },
+  {
+   "year": 2024,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ローラードローム"
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Destiny 2: 漆黒の女王"
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "F1 23"
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Hello Neighbor 2"
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Sifu"
+  },
+  {
+   "year": 2024,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Minecraft Legends"
+  },
+  {
+   "year": 2024,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Skul: The Hero Slayer"
+  },
+  {
+   "year": 2024,
+   "month": 4,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "アヴェウムの騎士団"
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Destiny 2「光の終焉」"
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "EA Sports FC 24 Standard Edition"
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Ghostrunner 2"
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "TUNIC"
+  },
+  {
+   "year": 2024,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "AEW: Fight Forever"
+  },
+  {
+   "year": 2024,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "スポンジ・ボブ：ザ コズミック シェイク"
+  },
+  {
+   "year": 2024,
+   "month": 6,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ベア・ナックルIV（Bare Knuckle IV）"
+  },
+  {
+   "year": 2024,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Among Us"
+  },
+  {
+   "year": 2024,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "NHL 24"
+  },
+  {
+   "year": 2024,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ボーダーランズ３"
+  },
+  {
+   "year": 2024,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ENDER LILIES: Quietus of the Knights"
+  },
+  {
+   "year": 2024,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Five Nights at Freddy’s: Security Breach"
+  },
+  {
+   "year": 2024,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "レゴ®スター・ウォーズ／スカイウォーカー・サーガ"
+  },
+  {
+   "year": 2024,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "MLB® The Show™ 24（英語版）"
+  },
+  {
+   "year": 2024,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ハリー・ポッター：クィディッチ・チャンピオンズ"
+  },
+  {
+   "year": 2024,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "リトルナイトメア2"
+  },
+  {
+   "year": 2024,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "WWE 2K24"
+  },
+  {
+   "year": 2024,
+   "month": 10,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "うたわれるもの 散りゆく者への子守唄"
+  },
+  {
+   "year": 2024,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ドキドキ文芸部プラス！"
+  },
+  {
+   "year": 2024,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Evil West"
+  },
+  {
+   "year": 2024,
+   "month": 11,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Ghostwire: Tokyo"
+  },
+  {
+   "year": 2024,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "HOT WHEELS UNLEASHED 2 – Turbocharged"
+  },
+  {
+   "year": 2024,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Aliens: Dark Descent"
+  },
+  {
+   "year": 2024,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "It Takes Two"
+  },
+  {
+   "year": 2024,
+   "month": 12,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Temtem"
+  },
+  {
+   "year": 2025,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Need for Speed Hot Pursuit Remastered"
+  },
+  {
+   "year": 2025,
+   "month": 1,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ごく普通の鹿のゲーム DEEEER Simulator"
+  },
+  {
+   "year": 2025,
+   "month": 1,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "スーサイド・スクワッド キル・ザ・ジャスティス・リーグ"
+  },
+  {
+   "year": 2025,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Payday 3"
+  },
+  {
+   "year": 2025,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ソルクレスタ"
+  },
+  {
+   "year": 2025,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "パックマンワールド リ・パック"
+  },
+  {
+   "year": 2025,
+   "month": 3,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "ソニックカラーズ アルティメット"
+  },
+  {
+   "year": 2025,
+   "month": 3,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "ドラゴンエイジ™: ヴェイルの守護者"
+  },
+  {
+   "year": 2025,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "リレイヤー"
+  },
+  {
+   "year": 2025,
+   "month": 4,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "RoboCop: Rogue City"
+  },
+  {
+   "year": 2025,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "The Texas Chain Saw Massacre"
+  },
+  {
+   "year": 2025,
+   "month": 4,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "デジモンストーリーサイバースルゥース ハッカーズメモリー"
+  },
+  {
+   "year": 2025,
+   "month": 5,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Ark: Survival Ascended"
+  },
+  {
+   "year": 2025,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Balatro"
+  },
+  {
+   "year": 2025,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Warhammer 40,000: Boltgun"
+  },
+  {
+   "year": 2025,
+   "month": 6,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Alone in the Dark"
+  },
+  {
+   "year": 2025,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Bomb Rush Cyberfunk"
+  },
+  {
+   "year": 2025,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Destiny 2「最終形態」"
+  },
+  {
+   "year": 2025,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "NBA2K25"
+  },
+  {
+   "year": 2025,
+   "month": 7,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Jusant"
+  },
+  {
+   "year": 2025,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "THE KING OF FIGHTERS XV"
+  },
+  {
+   "year": 2025,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ディアブロ IV"
+  },
+  {
+   "year": 2025,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "DEATH NOTE Killer Within"
+  },
+  {
+   "year": 2025,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Lies of P"
+  },
+  {
+   "year": 2025,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "僕のヒーローアカデミア One’s Justice2"
+  },
+  {
+   "year": 2025,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Dragon Marked For Death"
+  },
+  {
+   "year": 2025,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Psychonauts 2"
+  },
+  {
+   "year": 2025,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Viewfinder – ビューファインダー"
+  },
+  {
+   "year": 2025,
+   "month": 10,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Alan Wake 2"
+  },
+  {
+   "year": 2025,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Goat Simulator 3"
+  },
+  {
+   "year": 2025,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "コクーン"
+  },
+  {
+   "year": 2025,
+   "month": 11,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "EA Sports WRC 24"
+  },
+  {
+   "year": 2025,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Totally Accurate Battle Simulator"
+  },
+  {
+   "year": 2025,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ストレイ"
+  },
+  {
+   "year": 2025,
+   "month": 12,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "LEGO® ホライゾン アドベンチャー"
+  },
+  {
+   "year": 2025,
+   "month": 12,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "SYNDUALITY Echo of Ada"
+  },
+  {
+   "year": 2025,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ネオン・ホワイト"
+  },
+  {
+   "year": 2026,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Core Keeper"
+  },
+  {
+   "year": 2026,
+   "month": 1,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Need for Speed Unbound"
+  },
+  {
+   "year": 2026,
+   "month": 1,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ディズニー エピックミッキー：Rebrushed"
+  },
+  {
+   "year": 2026,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Subnautica: Below Zero"
+  },
+  {
+   "year": 2026,
+   "month": 2,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Ultros"
+  },
+  {
+   "year": 2026,
+   "month": 2,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Undisputed"
+  },
+  {
+   "year": 2026,
+   "month": 2,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "エースコンバット7 スカイズ・アンノウン"
+  },
+  {
+   "year": 2026,
+   "month": 3,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Slime Rancher 2"
+  },
+  {
+   "year": 2026,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "The Elder Scrolls Online Collection: Gold Road"
+  },
+  {
+   "year": 2026,
+   "month": 3,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "ゴルフ PGAツアー 2K25"
+  },
+  {
+   "year": 2026,
+   "month": 3,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "モンスターハンターライズ"
+  },
+  {
+   "year": 2026,
+   "month": 4,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Lords of the Fallen"
+  },
+  {
+   "year": 2026,
+   "month": 4,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "ソードアート・オンライン フラクチュアード デイドリーム"
+  },
+  {
+   "year": 2026,
+   "month": 4,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "トゥームレイダー I-III リマスター"
+  },
+  {
+   "year": 2026,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "EA SPORTS FC 26"
+  },
+  {
+   "year": 2026,
+   "month": 5,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "九日ナインソール"
+  },
+  {
+   "year": 2026,
+   "month": 5,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "明末：ウツロノハネ"
+  },
+  {
+   "year": 2026,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Grounded"
+  },
+  {
+   "year": 2026,
+   "month": 6,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Nickelodeon All-Star Brawl 2"
+  },
+  {
+   "year": 2026,
+   "month": 6,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Warhammer 40,000: Darktide"
+  },
+  {
+   "year": 2026,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Call of Duty®: Modern Warfare® III – クロスジェンバンドル"
+  },
+  {
+   "year": 2026,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "CrossCode"
+  },
+  {
+   "year": 2026,
+   "month": 7,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "フォー・ザ・キング II"
+  },
+  {
+   "year": 2026,
+   "month": 8,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Big Walk"
+  },
+  {
+   "year": 2026,
+   "month": 8,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "SIGNALIS"
+  },
+  {
+   "year": 2026,
+   "month": 8,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ダイイングライト2 ステイ ヒューマン"
+  },
+  {
+   "year": 2026,
+   "month": 9,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Chained Echoes"
+  },
+  {
+   "year": 2026,
+   "month": 9,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "MLB The Show 26"
+  },
+  {
+   "year": 2026,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Sniper Elite: Resistance"
+  },
+  {
+   "year": 2026,
+   "month": 9,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ウォブリーライフ"
+  },
+  {
+   "year": 2026,
+   "month": 10,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "F1 25"
+  },
+  {
+   "year": 2026,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "Hello Neighbor"
+  },
+  {
+   "year": 2026,
+   "month": 10,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "四角い地球に再びシカク現る!? デジボク地球防衛軍２ EARTH DEFENSE FORCE: WORLD BROTHERS"
+  },
+  {
+   "year": 2026,
+   "month": 11,
+   "platforms": [
+    "PS5"
+   ],
+   "title": "Monster Train 2"
+  },
+  {
+   "year": 2026,
+   "month": 11,
+   "platforms": [
+    "PS4"
+   ],
+   "title": "Secret Neighbor"
+  },
+  {
+   "year": 2026,
+   "month": 11,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "トゥームレイダー IV-VI リマスター"
+  },
+  {
+   "year": 2026,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "BLEACH Rebirth of Souls"
+  },
+  {
+   "year": 2026,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "トニー・ホーク™ プロ・スケーター™ 3+4 -クロスジェネレーションエディション"
+  },
+  {
+   "year": 2026,
+   "month": 12,
+   "platforms": [
+    "PS5",
+    "PS4"
+   ],
+   "title": "ドラゴンボール ゼノバース2"
+  }
+ ]
+}
