@@ -28,7 +28,8 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .box::after{content:"";position:absolute;right:-1px;bottom:-1px;width:18px;height:18px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .bt{color:var(--gold);font-size:16px;font-weight:700;letter-spacing:.3em}
 .bs{color:#e6e2d6;font-size:10px;letter-spacing:.3em;margin-bottom:10px}
-.stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word}
+.stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word;max-height:230px;overflow:hidden;cursor:pointer;position:relative}
+.stmt.full{max-height:none;cursor:auto}
 .stmt b{color:var(--gold)}
 .cluster{position:relative;height:470px;max-width:760px;margin:0 auto}
 .wires{position:absolute;inset:0;width:100%;height:100%}
@@ -143,7 +144,9 @@ function norm(r){var m=SYS.filter(function(s){return s.id===String(r&&r.id)})[0]
 function setProc(hasSt,delib,verdict){var set=function(id,on){var el=document.getElementById(id);if(el){el.className=on?"pstep on":"pstep"}};set("pProp",hasSt);set("pDelib",delib);set("pRes",!!verdict);var c1=document.getElementById("c1"),c2=document.getElementById("c2");if(c1)c1.className=hasSt?"pconn on":"pconn";if(c2)c2.className=(hasSt&&verdict)?"pconn on":"pconn";}
 function render(status){
  var systems=Array.isArray(status&&status.systems)?status.systems.map(norm):SYS.map(function(s){return norm({id:s.id})});
- document.getElementById('stmt').innerHTML=status&&status.statement?escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
+ var se=document.getElementById('stmt');se.classList.remove('full');
+ se.innerHTML=status&&status.statement?escapeHtml(status.statement):'<span class="note">提訴データなし</span>';
+ se.onclick=function(){if(se.scrollHeight>se.clientHeight+4)se.classList.toggle('full');};
  var cluster=document.getElementById('cluster');
  Array.prototype.slice.call(cluster.querySelectorAll('.hex')).forEach(function(n){n.remove()});
  var glyphs={approve:'承認',reject:'否定',conditional:'条件付承認'};var stateLabel={online:'ON-LINE',deliberating:'審議中',idle:'STANDBY'};
