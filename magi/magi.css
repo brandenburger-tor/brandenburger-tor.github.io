@@ -84,6 +84,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .mt8{margin-top:8px}.mt12{margin-top:12px}.mt14{margin-top:14px}
 
 .gate{position:fixed;inset:0;background:#04050a;display:flex;align-items:center;justify-content:center;z-index:90}
+.gate[hidden]{display:none}
 .gateBox{width:min(620px,92%);padding:28px}
 .gateLabel{color:var(--ink);font-size:15px;margin-bottom:8px}
 .gateInput{width:100%;padding:10px 12px;font-size:16px;background:#fff;border:2px solid #e6e2d6;border-radius:6px;color:#111}
