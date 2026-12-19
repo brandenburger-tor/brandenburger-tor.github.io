@@ -5,7 +5,9 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .wrap{max-width:2360px;margin:0 auto;padding:10px 16px 24px}
 .head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}.head{position:relative}.hdTitle{position:absolute;left:50%;transform:translateX(-50%);text-align:center}.head>.mono{margin-left:auto}
 .brand{font-size:30px;font-weight:700;letter-spacing:.18em;color:var(--gold)}
-.brand small{color:var(--dim);font-size:11px;letter-spacing:.2em;margin-left:10px}
+.brand small{color:var(--dim);font-size:11px;letter-spacing:.2em;margin-left:10px;white-space:nowrap}
+.hdTitle{max-width:96%}
+.hdTitle .brand{display:inline-block;max-width:100%;line-height:1.3}
 .time{font-size:26px;color:var(--gold);text-shadow:0 0 12px rgba(232,179,75,.45);text-align:right}
 .sub{font-size:11px;color:var(--dim)}
 .stage{display:grid;grid-template-columns:minmax(300px,420px) minmax(420px,1fr) minmax(300px,420px);gap:12px;align-items:stretch}
