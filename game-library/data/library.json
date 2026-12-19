@@ -1,0 +1,1807 @@
+{
+  "note": "所有ゲームの正本。steam分は steam-sync.py で同期(手編集の aliases/notes は保持)。",
+  "entries": [
+    {
+      "title": "Half-Life 2",
+      "normalized": "half life 2",
+      "aliases": [
+        "app220"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Half-Life 2: Deathmatch",
+      "normalized": "half life 2 deathmatch",
+      "aliases": [
+        "app320"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Half-Life Deathmatch: Source",
+      "normalized": "half life deathmatch source",
+      "aliases": [
+        "app360"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Metro 2033",
+      "normalized": "metro 2033",
+      "aliases": [
+        "app43110"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Deponia",
+      "normalized": "deponia",
+      "aliases": [
+        "app214340"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Grim Dawn",
+      "normalized": "grim dawn",
+      "aliases": [
+        "app219990"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "RPG Maker VX Ace",
+      "normalized": "rpg maker vx ace",
+      "aliases": [
+        "app220700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Outlast",
+      "normalized": "outlast",
+      "aliases": [
+        "app238320"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Plague Inc: Evolved",
+      "normalized": "plague inc evolved",
+      "aliases": [
+        "app246620"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Metro 2033 Redux",
+      "normalized": "metro 2033 redux",
+      "aliases": [
+        "app286690",
+        "メトロ2033 リダックス",
+        "メトロ 2033"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Titan Souls",
+      "normalized": "titan souls",
+      "aliases": [
+        "app297130"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Last Inua",
+      "normalized": "last inua",
+      "aliases": [
+        "app331980"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "ARK: Survival Evolved",
+      "normalized": "ark survival evolved",
+      "aliases": [
+        "app346110"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Disgaea PC",
+      "normalized": "disgaea pc",
+      "aliases": [
+        "app405900"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "ARK: Survival Of The Fittest",
+      "normalized": "ark survival of the fittest",
+      "aliases": [
+        "app407530"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Outlast 2",
+      "normalized": "outlast 2",
+      "aliases": [
+        "app414700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Little Nightmares",
+      "normalized": "little nightmares",
+      "aliases": [
+        "app424840"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "VA-11 Hall-A: Cyberpunk Bartender Action",
+      "normalized": "va 11 hall a cyberpunk bartender action",
+      "aliases": [
+        "app447530"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Crystal Crisis",
+      "normalized": "crystal crisis",
+      "aliases": [
+        "app447700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Surviving Mars",
+      "normalized": "surviving mars",
+      "aliases": [
+        "app464920"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Titan Quest Anniversary Edition",
+      "normalized": "titan quest anniversary edition",
+      "aliases": [
+        "app475150"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Warhammer 40,000: Gladius - Relics of War",
+      "normalized": "warhammer 40 000 gladius relics of war",
+      "aliases": [
+        "app489630"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Disgaea 2 PC",
+      "normalized": "disgaea 2 pc",
+      "aliases": [
+        "app495280"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "The House of Da Vinci",
+      "normalized": "the house of da vinci",
+      "aliases": [
+        "app522470"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": ".hack//G.U. Last Recode",
+      "normalized": "hack g u last recode",
+      "aliases": [
+        "app525480"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Labyrinth of Refrain: Coven of Dusk",
+      "normalized": "labyrinth of refrain coven of dusk",
+      "aliases": [
+        "app566540"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Moonlighter",
+      "normalized": "moonlighter",
+      "aliases": [
+        "app606150"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "CHRONO TRIGGER",
+      "normalized": "chrono trigger",
+      "aliases": [
+        "app613830"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Car Mechanic Simulator 2018",
+      "normalized": "car mechanic simulator 2018",
+      "aliases": [
+        "app645630"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "428 Shibuya Scramble",
+      "normalized": "428 shibuya scramble",
+      "aliases": [
+        "app648590"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Return of the Obra Dinn",
+      "normalized": "return of the obra dinn",
+      "aliases": [
+        "app653530"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Yet Another Zombie Defense HD",
+      "normalized": "yet another zombie defense hd",
+      "aliases": [
+        "app674750"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Breathedge",
+      "normalized": "breathedge",
+      "aliases": [
+        "app738520"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tales of Vesperia: Definitive Edition",
+      "normalized": "tales of vesperia definitive edition",
+      "aliases": [
+        "app738540"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Hexologic",
+      "normalized": "hexologic",
+      "aliases": [
+        "app785890"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Monster Sanctuary",
+      "normalized": "monster sanctuary",
+      "aliases": [
+        "app814370"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Gravity Circuit",
+      "normalized": "gravity circuit",
+      "aliases": [
+        "app858710"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "SNK 40th Anniversary Collection",
+      "normalized": "snk 40th anniversary collection",
+      "aliases": [
+        "app865940"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "The Forgotten City",
+      "normalized": "the forgotten city",
+      "aliases": [
+        "app874260"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "OCTOPATH TRAVELER",
+      "normalized": "octopath traveler",
+      "aliases": [
+        "app921570"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Atelier Rorona ~The Alchemist of Arland~ DX",
+      "normalized": "atelier rorona the alchemist of arland dx",
+      "aliases": [
+        "app936160"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Atelier Totori ~The Adventurer of Arland~ DX",
+      "normalized": "atelier totori the adventurer of arland dx",
+      "aliases": [
+        "app936180"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Atelier Meruru ~The Apprentice of Arland~ DX",
+      "normalized": "atelier meruru the apprentice of arland dx",
+      "aliases": [
+        "app936190"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "CARRION",
+      "normalized": "carrion",
+      "aliases": [
+        "app953490"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Banner of the Maid",
+      "normalized": "banner of the maid",
+      "aliases": [
+        "app994730"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Castlevania Anniversary Collection",
+      "normalized": "castlevania anniversary collection",
+      "aliases": [
+        "app1018010"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tales of the Black Forest",
+      "normalized": "tales of the black forest",
+      "aliases": [
+        "app1093910"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Adabana Odd Tales",
+      "normalized": "adabana odd tales",
+      "aliases": [
+        "app1094820"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Persona 4 Golden",
+      "normalized": "persona 4 golden",
+      "aliases": [
+        "app1113000"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Prison Princess",
+      "normalized": "prison princess",
+      "aliases": [
+        "app1151740"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Return to Shironagasu Island",
+      "normalized": "return to shironagasu island",
+      "aliases": [
+        "app1156990"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Paradise Killer",
+      "normalized": "paradise killer",
+      "aliases": [
+        "app1160220"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Trepang2",
+      "normalized": "trepang2",
+      "aliases": [
+        "app1164940"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Orbital Bullet",
+      "normalized": "orbital bullet",
+      "aliases": [
+        "app1167680"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY",
+      "normalized": "final fantasy",
+      "aliases": [
+        "app1173770"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY II",
+      "normalized": "final fantasy ii",
+      "aliases": [
+        "app1173780"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY III",
+      "normalized": "final fantasy iii",
+      "aliases": [
+        "app1173790"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY IV",
+      "normalized": "final fantasy iv",
+      "aliases": [
+        "app1173800"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY V",
+      "normalized": "final fantasy v",
+      "aliases": [
+        "app1173810"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "FINAL FANTASY VI",
+      "normalized": "final fantasy vi",
+      "aliases": [
+        "app1173820"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tell Me Why",
+      "normalized": "tell me why",
+      "aliases": [
+        "app1180660"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "ATRI -My Dear Moments-",
+      "normalized": "atri my dear moments",
+      "aliases": [
+        "app1230140"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "The House of Da Vinci 2",
+      "normalized": "the house of da vinci 2",
+      "aliases": [
+        "app1259840"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "The Life and Suffering of Sir Brante",
+      "normalized": "the life and suffering of sir brante",
+      "aliases": [
+        "app1272160"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "The Outlast Trials",
+      "normalized": "the outlast trials",
+      "aliases": [
+        "app1304930"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Wizardry: The Five Ordeals",
+      "normalized": "wizardry the five ordeals",
+      "aliases": [
+        "app1308700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "UNREAL LIFE",
+      "normalized": "unreal life",
+      "aliases": [
+        "app1335560"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "KARMA: The Dark World",
+      "normalized": "karma the dark world",
+      "aliases": [
+        "app1376200"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Ocean's Heart",
+      "normalized": "ocean s heart",
+      "aliases": [
+        "app1393750"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "BRAVELY DEFAULT II",
+      "normalized": "bravely default ii",
+      "aliases": [
+        "app1446650"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "NEEDY STREAMER OVERLOAD",
+      "normalized": "needy streamer overload",
+      "aliases": [
+        "app1451940"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Marfusha:Sentinel Girls ",
+      "normalized": "marfusha sentinel girls",
+      "aliases": [
+        "app1456820"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Capcom Arcade Stadium",
+      "normalized": "capcom arcade stadium",
+      "aliases": [
+        "app1515950"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "STONKS-9800: Stock Market Simulator",
+      "normalized": "stonks 9800 stock market simulator",
+      "aliases": [
+        "app1539140"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Castlevania Advance Collection",
+      "normalized": "castlevania advance collection",
+      "aliases": [
+        "app1552550"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "7 Years From Now",
+      "normalized": "7 years from now",
+      "aliases": [
+        "app1562920"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "NEOGEO POCKET COLOR SELECTION Vol.1 Steam Edition",
+      "normalized": "neogeo pocket color selection vol 1 steam edition",
+      "aliases": [
+        "app1586350"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Little Witch in the Woods",
+      "normalized": "little witch in the woods",
+      "aliases": [
+        "app1594940"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Potato Flowers in Full Bloom",
+      "normalized": "potato flowers in full bloom",
+      "aliases": [
+        "app1601280"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Nuclear Blaze",
+      "normalized": "nuclear blaze",
+      "aliases": [
+        "app1662480"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Volcano Princess",
+      "normalized": "volcano princess",
+      "aliases": [
+        "app1669980"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "START AGAIN: a prologue",
+      "normalized": "start again a prologue",
+      "aliases": [
+        "app1691420"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dead Space",
+      "normalized": "dead space",
+      "aliases": [
+        "app1693980"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Afterimage",
+      "normalized": "afterimage",
+      "aliases": [
+        "app1701520"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Arkanoid - Eternal Battle",
+      "normalized": "arkanoid eternal battle",
+      "aliases": [
+        "app1717270"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "LIBLADE",
+      "normalized": "liblade",
+      "aliases": [
+        "app1736300"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Path of the Abyss",
+      "normalized": "path of the abyss",
+      "aliases": [
+        "app1768650"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Maid Cafe on Electric Street",
+      "normalized": "maid cafe on electric street",
+      "aliases": [
+        "app1789030"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Vampire Survivors",
+      "normalized": "vampire survivors",
+      "aliases": [
+        "app1794680"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Etrian Odyssey III HD",
+      "normalized": "etrian odyssey iii hd",
+      "aliases": [
+        "app1810820"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Station Manager",
+      "normalized": "station manager",
+      "aliases": [
+        "app1842690"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Brigandine The Legend of Runersia",
+      "normalized": "brigandine the legend of runersia",
+      "aliases": [
+        "app1843940"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dungeon Village",
+      "normalized": "dungeon village",
+      "aliases": [
+        "app1859360"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Etrian Odyssey II HD",
+      "normalized": "etrian odyssey ii hd",
+      "aliases": [
+        "app1868170"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Etrian Odyssey HD",
+      "normalized": "etrian odyssey hd",
+      "aliases": [
+        "app1868180"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Shin Megami Tensei V: Vengeance",
+      "normalized": "shin megami tensei v vengeance",
+      "aliases": [
+        "app1875830"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Pocket Mirror ~ GoldenerTraum",
+      "normalized": "pocket mirror goldenertraum",
+      "aliases": [
+        "app1899060"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Demonologist",
+      "normalized": "demonologist",
+      "aliases": [
+        "app1929610"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Ghost Trick: Phantom Detective",
+      "normalized": "ghost trick phantom detective",
+      "aliases": [
+        "app1967430"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "OCTOPATH TRAVELER II",
+      "normalized": "octopath traveler ii",
+      "aliases": [
+        "app1971650"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Mega Mall Story 2",
+      "normalized": "mega mall story 2",
+      "aliases": [
+        "app1983700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "NEOGEO POCKET COLOR SELECTION Vol.2",
+      "normalized": "neogeo pocket color selection vol 2",
+      "aliases": [
+        "app1983850"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dokimon Quest",
+      "normalized": "dokimon quest",
+      "aliases": [
+        "app2019300"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "BALL x PIT",
+      "normalized": "ball x pit",
+      "aliases": [
+        "app2062430"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Kairobotica",
+      "normalized": "kairobotica",
+      "aliases": [
+        "app2072150"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tropical Resort Story",
+      "normalized": "tropical resort story",
+      "aliases": [
+        "app2119680"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Staffer Case: A Supernatural Mystery Adventure",
+      "normalized": "staffer case a supernatural mystery adventure",
+      "aliases": [
+        "app2128480"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "DUNGEON ARTIFACT",
+      "normalized": "dungeon artifact",
+      "aliases": [
+        "app2144220"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Little Nightmares Enhanced Edition",
+      "normalized": "little nightmares enhanced edition",
+      "aliases": [
+        "app2149010"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Persona 3 Reload",
+      "normalized": "persona 3 reload",
+      "aliases": [
+        "app2161700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Pocket Academy 3",
+      "normalized": "pocket academy 3",
+      "aliases": [
+        "app2191490"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Yog-Sothoth's Yard",
+      "normalized": "yog sothoth s yard",
+      "aliases": [
+        "app2194530"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Chillquarium",
+      "normalized": "chillquarium",
+      "aliases": [
+        "app2276930"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Castlevania Dominus Collection",
+      "normalized": "castlevania dominus collection",
+      "aliases": [
+        "app2369900"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Cafe Master Story",
+      "normalized": "cafe master story",
+      "aliases": [
+        "app2427100"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Backpack Battles",
+      "normalized": "backpack battles",
+      "aliases": [
+        "app2427700"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "High Sea Saga DX",
+      "normalized": "high sea saga dx",
+      "aliases": [
+        "app2431880"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Neko Odyssey",
+      "normalized": "neko odyssey",
+      "aliases": [
+        "app2476350"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dream Town Island",
+      "normalized": "dream town island",
+      "aliases": [
+        "app2488340"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Garden of Witches",
+      "normalized": "garden of witches",
+      "aliases": [
+        "app2530470"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tales of Graces f Remastered",
+      "normalized": "tales of graces f remastered",
+      "aliases": [
+        "app2530980"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "SUMMERHOUSE",
+      "normalized": "summerhouse",
+      "aliases": [
+        "app2533960"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Tiny Aquarium",
+      "normalized": "tiny aquarium",
+      "aliases": [
+        "app2581950"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Staffer Reborn",
+      "normalized": "staffer reborn",
+      "aliases": [
+        "app2658920"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "No Case Should Remain Unsolved",
+      "normalized": "no case should remain unsolved",
+      "aliases": [
+        "app2676840"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Journey of Realm：Dawn Dew",
+      "normalized": "journey of realm dawn dew",
+      "aliases": [
+        "app2678640"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Kemono Teatime",
+      "normalized": "kemono teatime",
+      "aliases": [
+        "app2698470"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Mirage Feathers",
+      "normalized": "mirage feathers",
+      "aliases": [
+        "app2719060"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Petit Game Collection vol.1",
+      "normalized": "petit game collection vol 1",
+      "aliases": [
+        "app2757490"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Sea Fantasy",
+      "normalized": "sea fantasy",
+      "aliases": [
+        "app2835110"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Content Warning",
+      "normalized": "content warning",
+      "aliases": [
+        "app2881650"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Legends of Heropolis DX",
+      "normalized": "legends of heropolis dx",
+      "aliases": [
+        "app3042830"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "TCG Card Shop Simulator",
+      "normalized": "tcg card shop simulator",
+      "aliases": [
+        "app3070070"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "DRAPLINE",
+      "normalized": "drapline",
+      "aliases": [
+        "app3103780"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dungeon Antiqua",
+      "normalized": "dungeon antiqua",
+      "aliases": [
+        "app3198540"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Last Report",
+      "normalized": "last report",
+      "aliases": [
+        "app3209480"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Hymer 2000",
+      "normalized": "hymer 2000",
+      "aliases": [
+        "app3255860"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "OneRoom ―Yui Hanasaka Memorial―",
+      "normalized": "oneroom yui hanasaka memorial",
+      "aliases": [
+        "app3334690"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Pro Wrestler Story",
+      "normalized": "pro wrestler story",
+      "aliases": [
+        "app3334710"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "GIRLS MADE PUDDING",
+      "normalized": "girls made pudding",
+      "aliases": [
+        "app3337210"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Maltese's Fluffy Onsen",
+      "normalized": "maltese s fluffy onsen",
+      "aliases": [
+        "app3404470"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Demonic Mahjong",
+      "normalized": "demonic mahjong",
+      "aliases": [
+        "app3444020"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Cast n Chill",
+      "normalized": "cast n chill",
+      "aliases": [
+        "app3483740"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Crescent Tower",
+      "normalized": "crescent tower",
+      "aliases": [
+        "app3524160"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Chill with You Lo-Fi Story",
+      "normalized": "chill with you lo fi story",
+      "aliases": [
+        "app3548580"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Magical Princess",
+      "normalized": "magical princess",
+      "aliases": [
+        "app3562120"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Skating Rink Story",
+      "normalized": "skating rink story",
+      "aliases": [
+        "app3601190"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Slots & Daggers",
+      "normalized": "slots daggers",
+      "aliases": [
+        "app3631290"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Dungeon Antiqua 2",
+      "normalized": "dungeon antiqua 2",
+      "aliases": [
+        "app4005090"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    },
+    {
+      "title": "Breath of Fire IV",
+      "normalized": "breath of fire iv",
+      "aliases": [
+        "app4249150"
+      ],
+      "platforms": [
+        "steam"
+      ],
+      "purchase_date": "",
+      "notes": ""
+    }
+  ]
+}

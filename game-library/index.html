@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ゲーム所持検索(PS / Switch / Steam 重複購入防止)</title>
+<style>
+  body{font-family:"Hiragino Sans","Meiryo",sans-serif;max-width:760px;margin:1.5em auto;padding:0 14px;background:#16181d;color:#e6e6e6}
+  h1{font-size:1.25em} .src{color:#9aa;font-size:.85em}
+  #q{width:100%;padding:.7em;font-size:1.05em;border-radius:8px;border:1px solid #444;background:#22252c;color:#eee;box-sizing:border-box}
+  #hint{color:#9aa;font-size:.85em;margin:.5em 0}
+  .hit{border:1px solid #333;border-left:4px solid #555;border-radius:8px;padding:.7em .9em;margin:.55em 0;background:#1d2027}
+  .own{border-left-color:#6ac46a}.near{border-left-color:#ffd76a}.none{border-left-color:#a55}
+  .pl{display:inline-block;background:#2c3140;border-radius:4px;padding:0 .45em;margin:0 .15em;font-size:.82em}
+  .ref{margin-top:.5em;padding-top:.4em;border-top:1px dashed #3a3f4c;color:#9fb;font-size:.85em}
+  .meta{color:#8a92a2;font-size:.8em}
+  a{color:#8fb3ff}
+</style>
+</head>
+<body>
+<h1>ゲーム所持検索</h1>
+<p class="src">タイトルを入れると、PS / Switch / Steam のどれで所持しているか(または未所持)を表示します。近い表記は「もしかして:」で出します。未所持のときは過去のフリープレイ提供実績を参考表示します。</p>
+<input id="q" placeholder="例: hollow night silksong / ペルソナ5R" autocomplete="off" autofocus>
+<div id="hint">所持データ: Steamは公式API同期、PS/Switchは棚卸し・レシート取り込み分。</div>
+<div id="out"></div>
+<p class="src">参考DB: <a href="../psplus/">PS Plusフリープレイ過去一覧(2010〜)</a></p>
+<script>
+let LIB=[],HIST=[];
+const P={psn:"PlayStation",switch:"Switch",steam:"Steam",ps3:"PS3",ps4:"PS4",ps5:"PS5"};
+function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/\[[^\]]*\]|\([^)]*\)/g,' ').replace(/[^\w\s]/g,' ').replace(/\s+/g,' ').trim();}
+function sim(a,b){const m=Math.min(a.length,b.length);if(!m)return 0;let s=0;for(let i=0;i<m;i++)if(a[i]===b[i])s++;return s/Math.max(a.length,b.length);}
+function score(q,e){const cs=[norm(e.title),e.normalized||'',...(e.aliases||[]).map(norm)];let b=0;for(const c of cs){if(!c)continue;if(c.includes(q)||q.includes(c))b=Math.max(b,.9);b=Math.max(b,sim(q,c));}return b;}
+function badge(p){return `<span class="pl">${P[p]||p}</span>`;}
+function refs(t){return HIST.filter(e=>norm(e.title).includes(t)||t.includes(norm(e.title))).slice(0,4)
+  .map(e=>`${e.year}年${e.month}月 ${e.platforms.join('/')}`).join(' / ');}
+const out=document.getElementById('out'),q=document.getElementById('q');
+q.addEventListener('input',()=>{
+  const n=norm(q.value);
+  if(!n){out.innerHTML='';return;}
+  const sc=LIB.map(e=>[score(n,e),e]).sort((a,b)=>b[0]-a[0]);
+  const exact=sc.filter(([s])=>s>=.92),near=exact.length?[]:sc.filter(([s])=>s>=.55).slice(0,6);
+  if(!exact.length&&!near.length){
+    const r=refs(n);
+    out.innerHTML=`<div class="hit none"><b>未所持</b>(この表に該当なし)${r?`<div class="ref">参考: 過去フリープレイ提供実績 → ${r}</div>`:''}</div>`;
+    return;
+  }
+  let h='';
+  for(const [,e] of exact){
+    h+=`<div class="hit own"><b>所持</b> 「${e.title}」 ${e.platforms.map(badge).join('')}`
+      +(e.purchase_date?`<div class="meta">購入 ${e.purchase_date}${e.notes?' / '+e.notes:''}</div>`:'')
+      +'</div>';
+  }
+  if(near.length){h+='<div id="hint">もしかして:(近い順) いずれも外なら未所持です</div>';
+    for(const [,e] of near)h+=`<div class="hit near">${e.title} ${e.platforms.map(badge).join('')}</div>`;}
+  out.innerHTML=h;
+});
+Promise.all([fetch('data/library.json').then(r=>r.json()),fetch('../psplus/data.json').then(r=>r.json())])
+  .then(([l,h])=>{LIB=l.entries;HIST=h.entries;document.getElementById('hint').textContent=`所持 ${LIB.length}件 / 参考DB ${HIST.length}件 読込済`;});
+</script>
+</body>
+</html>
