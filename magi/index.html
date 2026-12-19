@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>MAGI Control Room</title>
 <link rel="stylesheet" href="magi.css?v=2">
 </head>
@@ -11,7 +12,7 @@
 <div class="gate" id="gate">
  <div class="gateBox">
   <div class="gateLabel">▼入場パス</div>
-  <input class="gateInput" id="gateInput" type="text" autocomplete="off" spellcheck="false" placeholder="">
+  <input class="gateInput" id="gateInput" type="password" autocomplete="off" spellcheck="false" placeholder="">
   <button class="gateBtn" id="gateBtn" type="button">入室する</button>
   <div class="gateErr" id="gateErr"></div>
  </div>
