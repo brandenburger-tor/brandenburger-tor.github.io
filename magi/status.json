@@ -1,55 +1,55 @@
 {
-    "statement":  "セキュリティチェックをして改善点を話し合え。対象コード:\r\n\u003c!DOCTYPE html\u003e\r\n\u003chtml lang=\"ja\"\u003e\r\n\u003chead\u003e\r\n\u003cmeta charset=\"utf-8\"\u003e\r\n\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\u003e\r\n\u003ctitle\u003eMAGI Control Room\u003c/title\u003e\r\n\u003cstyle\u003e\r\n:root{--gold:#e8b34b;--teal:#4fd1c5;--red:#e05656;--violet:#a884e0;--line:#2b3540;--dim:#6d7a88;--ink:#e6e2d6}\r\n*{box-sizing:border-box}\r\nbody{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07090b 70%) fixed #07090b;color:var(--ink);font-family:\"Segoe UI\",Meiryo,sans-serif;letter-spacing:.02em}\r\n.mono{font-family:Consolas,\"Courier New\",monospace}\r\n.wrap{max-width:2360px;margin:0 auto;padding:10px 16px 24px}\r\n.head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:10px}.head{position:relative}.hdTitle{position:absolute;left:50%;transform:translateX(-50%);text-align:center}.head\u003e.mono{margin-left:auto}\r\n.brand{font-size:30px;font-weight:700;letter-spacing:.18em;color:var(--gold)}\r\n.brand small{color:var(--dim);font-size:11px;letter-spacing:.2em;margin-left:10px}\r\n.time{font-size:26px;color:var(--gold);text-shadow:0 0 12px rgba(232,179,75,.45);text-align:right}\r\n.sub{font-size:11px;color:var(--dim)}\r\n.stage{display:grid;grid-template-columns:minmax(300px,420px) minmax(420px,1fr) minmax(300px,420px);gap:12px;align-items:stretch}\r\n.colL{display:flex;flex-direction:column;gap:12px}.ovl[hidden]{display:none}.colL\u003ediv:last-child{flex:1 1 auto}\r\n.ovl{position:fixed;inset:0;background:rgba(4,6,8,.78);display:flex;align-items:center;justify-content:center;z-index:50}\r\n.ovlBox{max-width:820px;width:92%;max-height:80vh;display:flex;flex-direction:column;border:1px solid var(--gold);background:#0c1116;border-radius:4px}\r\n.ovlHead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--gold);font-weight:700;letter-spacing:.15em}\r\n.ovlX{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:4px 12px;border-radius:3px;cursor:pointer;font:inherit}\r\n.ovlText{padding:14px 16px;overflow-y:auto;white-space:pre-wrap;word-break:break-word;color:#c6cdd5;font-size:13px;line-height:1.7}\r\n@media(max-width:980px){.stage{grid-template-columns:1fr}}\r\n.box{border:1px solid var(--line);background:rgba(14,19,24,.85);border-radius:4px;padding:10px 12px;position:relative}\r\n.box::before{content:\"\";position:absolute;left:-1px;top:-1px;width:18px;height:18px;border-left:2px solid var(--gold);border-top:2px solid var(--gold)}\r\n.box::after{content:\"\";position:absolute;right:-1px;bottom:-1px;width:18px;height:18px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold)}\r\n.bt{color:var(--gold);font-size:16px;font-weight:700;letter-spacing:.3em}\r\n.bs{color:#e6e2d6;font-size:10px;letter-spacing:.3em;margin-bottom:10px}\r\n.stmt{color:var(--ink);font-size:28px;font-weight:800;line-height:1.35;word-break:break-word}\r\n.stmt b{color:var(--gold)}\r\n.cluster{position:relative;height:470px;max-width:760px;margin:0 auto}\r\n.wires{position:absolute;inset:0;width:100%;height:100%}\r\n .hex{position:absolute;width:230px;min-height:150px;text-align:center;padding:14px 20px;clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px);background:rgba(16,22,28,.92);padding:10px 14px}\r\n.hexName{font-weight:700;letter-spacing:.1em;font-size:13px}\r\n.hexRole{font-size:9px;letter-spacing:.25em;opacity:.75;margin-top:1px}\r\n.hexVerdict{font-size:21px;font-weight:900;margin-top:8px;letter-spacing:.14em}\r\n.hex.v-reject .hexVerdict,.hex.v-conditional .hexVerdict,.hex.v-approve .hexVerdict{color:#05070a}\r\n.hexState{font-size:9px;letter-spacing:.22em;margin-top:4px}.v-reject .hexName,.v-reject .hexRole,.v-conditional .hexName,.v-conditional .hexRole,.v-approve .hexName,.v-approve .hexRole{color:inherit;opacity:.9}\r\n.hexConf{margin-top:6px;height:3px;background:#1d2630}.hexConfFill{height:100%}\r\n.i...",
-    "generatedAt":  "2026-12-19T13:52:09.4122714+09:00",
+    "statement":  "Anthropicの方針は正しいか？（2026-12-19発表: 次のOpusモデルから「LLM事前学習の研究」用途を可視ブロックし、古いモデルへ自動フォールバック（APIは選択制）。公開モデルのLLM研究能力の伸びも学習側で抑制済み。目的はAI研究効率の急加速の遅延。社内研究モデルは同じ制限を受けないが、自社も大型事前学習を6週間以上延期し2週間待機検証と外部評価者を導入。批判は「自社だけ免除」「競合潰しの産業政策」。Anthropicは誤検出・不人気を認め、日常コーディングと非LLM機械学習は対象外と明確化。反発でMITNCライセンス登場）",
+    "generatedAt":  "2026-12-21T14:29:40.5445798+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
                         "name":  "MELCHIOR-1",
                         "state":  "online",
-                        "confidence":  0.8,
-                        "verdict":  "conditional",
-                        "thought":  "reasoning: We need answer in Japanese. User asks: \"あなたはMAGIの1号機メルキオール(実利・既存資源の担当)です。【提訴】セキュリティチェックをして改善点を話し合え。対象コード: ... 結論と理由簡潔。最後に確信度: NN%。日本語のみ。【投票】最後に必ず上記とは別に、次の3択のいずれか1行だけを出力せよ(他の語を足すな): VOTE: APPROVE ...\"\n\nNeed analyze code security and improvements. Need output conclusion, reasons, confidence line, then final line only one vote. Need ensure final answer includes conclusion and reasons, then vote line separate. Need likely vote? As Melchior practical/existing resources: security check. Need decide if code should be managed? It\u0027s a HTML dashboard with fetch status.json, innerHTML, modal, etc. Security issues: no CSP, no sandbox for dynamic HTML? It uses escapeHtml but only escapes \u0026\u003c\u003e\"; innerHTML inserted in some places with concatenated styles and values; some fields like meta.name/role not escaped in render? It uses s.meta.name from SYS, not user data? But if status JSON can override? norm: meta = SYS.filter id, else {name:String(r.id), role:\u0027\u0027, pos:\u0027\u0027}. So if status.systems includes unknown id, s.meta.name is String(r.id), inserted into innerHTML without escaping? Let\u0027s check: in cluster d.innerHTML=\u0027\u003cdiv class=\"hexName\"\u003e\u0027+s.meta.name+...; if s.meta.name unescaped, XSS from JSON. Also statusList innerHTML includes s.meta.name and tag and eng escaped? eng only if entity escaped, but name not escaped. Also thoughts? escaped. Ballots? statement escaped, but decision not? col based. generatedAt new Date may throw if invalid. Also innerHTML in modal? textContent safe.\n\nPotential security: fetch no auth, no CORS? status.json same-origin likely. No Content-Security-Policy, no XSS sanitizer. escapeHtml incomplete (doesn\u0027t escape single quote, not issue in double quoted attributes? It escapes double quote but in style attributes? It inserts style strings with s.confidence numeric sanitized. But s.meta.pos from SYS not user; if unknown role pos empty. In norm for unknown id pos:\u0027\u0027; but for known SYS pos hardcoded. So style injection limited. But if status can specify systems with ids matching SYS, only state/confidence/thought/verdict/entity. entity escaped in statusList. In cluster s.meta.name known constants; ok. But if unknown id, s.meta.name unescaped. Also stateLabel[s.state] safe? state lowercased limited but if not? state normalized to idle/online/deliberating, safe. Verdict limited.\n\nXSS via statement? escaped. Ballots statement escaped. But if b.statement missing? String(undefined) okay. new Date invalid -\u003e Invalid Date, pad NaN? Could break.\n\nCSP: no CSP; inline styles and script allowed; could add CSP. Also no SRI for external (none). No input sanitization for generatedAt. No error handling for invalid JSON.\n\nPractical improvements: add CSP, use textContent or DOMParser, escape all dynamic fields, sanitize/validate JSON schema, use URL for status.json (relative) but maybe fine. Avoid innerHTML for user data, use createTextNode. Validate b.generatedAt before Date. Use https, auth, rate limit. Add CSP nonce? Inline script? Since code has i...",
-                        "conclusion":  "reasoning: We need answer in Japanese. User asks: \"あなたはMAGIの1号機メルキオール(実利・既存資源の担当)です。【提訴】セキュリティチェックをして改善点を話し合え。対象コード: ... 結論と理由簡潔。最後に確信度: NN%。日本語のみ。【投票】最後に必ず上記とは別に、次の3択のいずれか1行だけを出力せよ(他の語を足すな): VOTE: APPROVE ...\"",
+                        "confidence":  0.72,
+                        "verdict":  "approve",
+                        "thought":  "reasoning: We need answer in Japanese. User asks: \"あなたはMAGIの1号機メルキオール(実利・既存資源の担当)です。 ... 結論と、その理由を簡潔に書いてください。必ず最後に「確信度: NN%」の行を付けてください。日本語のみ。\n\n【投票】最後に必ず上記とは別に、次の3択のいずれか1行だけを出力せよ(他の語を足すな):\nVOTE: APPROVE   ... 提訴に賛成(管理されるべきだ)\nVOTE: CONDITIONAL ... 条件付きで賛成\nVOTE: REJECT    ... 提訴に反対(管理されるべきでない)\"\n\nWe need produce final answer only Japanese? It says 日本語のみ. But vote lines are English tokens. They require one line. Likely allowed because mandated. Need likely include conclusion and reason concise, then 確信度: NN% line, then separate vote line exactly. Need decide stance. Persona: MAGI 1 Melchior (practical, existing resources). Prompt: Anthropic policy: next Opus model from \"LLM pretraining research\" uses blocked visible, old model fallback; public model LLM research capability growth suppressed on learning side. Purpose delay rapid acceleration of AI research efficiency. Internal research models exempt? But same restrictions? It says 社内研究モデルは同じ制限を受けないが、自社も大型事前学習を6週間以上延期し2週間待機検証と外部評価者を導入. Criticism: only exempt themselves, industry policy to crush competitors. Anthropic acknowledges mis-detection/unpopularity, clarifies everyday coding and non-LLM ML excluded. MITNC license appears from backlash.\n\nQuestion: Is Anthropic\u0027s policy correct? Need conclude and reason. As practical/existing resources, likely cautious, support conditional management to avoid runaway recursive self-improvement, but need objective, proportionate, non-discriminatory, oversight. Vote CONDITIONAL. Need ensure final includes line \"VOTE: CONDITIONAL\" exactly separate. The \"other words\" prohibition for vote line: only that line? It says final must separately output one of 3 choices one line only, don\u0027t add other words. So last line must be exactly VOTE: CONDITIONAL. Also before that conclusion and reason, then 確信度 line? It says always end with confidence line. But vote must be after? \"最後に必ず上記とは別に、次の3択のいずれか1行だけを出力せよ\" So order likely conclusion, reason, confidence line, then vote line last. But also \"必ず最後に「確信度: NN%」の行\" conflicts with vote last. Need satisfy both? Maybe put confidence line before vote, and final vote line is last not confidence. But says must finally confidence line. Maybe they mean in the main answer before vote. We can output:\n...\n確信度: 72%\n\nVOTE: CONDITIONAL\n\nThis has final line vote, not confidence. Could violate \"必ず最後に確信度\". Could instead include confidence line immediately before vote? No. Could include vote line then confidence? But final instruction specifically says separate line at end. Usually these tasks expect final line VOTE. Need prioritize explicit vote formatting. Could make confidence line second-to-last and vote last, despite \"最後に\" maybe interpreted as before vote? But it says \"必ず最後に「確信度: NN%」の行を付けてください。\" and \"【投票】最後に必ず...\" Two conflicting. We need satisfy as much as possible. Maybe include both lines last two:\n確信度: 72%\nVOTE: CONDITIONAL\nThis technically final line is not confidence. But maybe acceptable due to explicit vote requirement. Alternatively put:\n...",
+                        "conclusion":  "結論: 条件付きで是認する。",
                         "entity":  "strata-serve"
                     },
                     {
                         "id":  "balthasar",
                         "name":  "BALTHASAR-2",
                         "state":  "online",
-                        "confidence":  0.88,
-                        "verdict":  "conditional",
-                        "thought":  "結論: CONDITIONAL\n\n期待値計算において、本ダッシュボードのUI実装はDOM操作やHTMLエスケープ (`escapeHtml`) など基本的な安全性は確保されているが、`status.json` の外部フェッチング (`fetch`) や定期ポーリング (`setInterval`) に対するエラーハンドリング、及びCORS・不正なデータ構造に対する耐性（リスク係数 0.35）が残存する。無条件運用はシステム全体の脆弱性を高めるため、厳格な入力バリデーションとフェイルセーフの付加を条件とする。\n\n確信度: 88%\n\nVOTE: CONDITIONAL\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
-                        "conclusion":  "結論: CONDITIONAL",
+                        "confidence":  0.82,
+                        "verdict":  "approve",
+                        "thought":  "結論: 棄却(管理強化は不可避かつ合理的)\n\n思考過程:\n期待値の観点から、自律型AIの急加速によるコントロール喪失リスクは社会的・経済的に破滅的損失(Tail Risk)をもたらす。Anthropicの方針は過渡的な防波堤として機能する。批判にある「産業政策」や「非対称性」の不満は認められるが、オープンサイエンスの無制限な進行が生む失速不能の暴走コストに比べれば許容範囲のコストである。MITNC等の対抗ライセンス登場は予測内であり、市場の淘汰圧とリスクヘッジの均衡点を探る過渡現象に過ぎない。\n\n確信度: 82%\n\nVOTE: APPROVE\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
+                        "conclusion":  "結論: 棄却(管理強化は不可避かつ合理的)",
                         "entity":  "google/gemini-3.5-flash-lite"
                     },
                     {
                         "id":  "casper",
                         "name":  "CASPER-3",
                         "state":  "online",
-                        "confidence":  0.88,
-                        "verdict":  "approve",
-                        "thought":  "結論: 現状は防御が不完全であり、XSS経路の遮断と決議表示の修正が必須。\n既知のstatement・thought・entityはescapeHtmlで保護され、モーダルもtextContent描画のため、ローカルの信頼済みstatus.json前提なら直ちに悪用されるとは限らない。しかし前提が崩れれば危険である。未知のidはnorm経由でs.meta.nameへ入り、3箇所のinnerHTMLに未処理で挿入される。telemetry各値（cpu・memUsedGB・gpuTempC等）も直接innerHTMLへ連結されXSSが成立する。さらにescapeHtmlは単一引用符を漏らし、CSPも無い。加えてconditionalを「可決」へ丸める挙動は監査性を損なう。textContent化・数値検証・CSP設定を改修すべきだ。\n確信度: 88%\n\nVOTE: APPROVE\r\n\n\u001b[0m\r\n\u003e build · gemini-helium\r\n",
-                        "conclusion":  "結論: 現状は防御が不完全であり、XSS経路の遮断と決議表示の修正が必須。",
+                        "confidence":  0.68,
+                        "verdict":  "conditional",
+                        "thought":  "安全上の遅延という主張は、6週間延期という一時的措置と外部向けの恒常的制限・学習段階での能力抑制との非対称性から、実効性の裏付けが不足している。社内モデルを免除しつつ外部評価者に依存する構造は、リスク低減より統制コストを外部へ転嫁する懸念を払拭できない。一方、「競合潰しの産業政策」とする批判も動機論の域を出ず、旧モデルへの自動フォールバックやAPI選択制、非LLM研究の除外を踏まえると、全面排除との断定は誇張を含む。誤検出やMITNC登場による信頼低下も無視できない。結論: 現行方針のままでは正当化できず、社内・公開間の基準対称化と拘束力ある独立監査を条件にのみ容認できる。\n確信度: 68%\n\nVOTE: CONDITIONAL\r\n\n\u001b[0m\r\n\u003e build · gemini-helium\r\n",
+                        "conclusion":  "安全上の遅延という主張は、6週間延期という一時的措置と外部向けの恒常的制限・学習段階での能力抑制との非対称性から、実効性の裏付けが不足している。社内モデルを免除しつつ外部評価者に依存する構造は、リスク低減より統制コストを外部へ転嫁する懸念を払拭できない。一方、「競合潰しの産業政策」とする批判も動機論の域を出ず、旧モデルへの自動フォールバックやAPI選択制、非LLM研究の除外を踏まえると、全面排除との断定は誇張を含む。誤検出やMITNC登場による信頼低下も無視できない。結論: 現行方針のままでは正当化できず、社内・公開間の基準対称化と拘束力ある独立監査を条件にのみ容認できる。",
                         "entity":  "opencode/default"
                     },
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
                         "state":  "online",
-                        "confidence":  0.78,
+                        "confidence":  0.72,
                         "verdict":  "conditional",
-                        "thought":  "結論: 条件付き承認。未サニタイズの出力経路を塞がねば危険。\n理由: ①norm()のmetaフォールバック(s.meta.name)やtelemetry数値がescapeHtmlを経ずinnerHTML入り、status.json汚染時にXSS成立。②escapeHtmlが\u0027を処理せず、style属性を直接代入するposも無検証。③CSP meta・fetchのオリジン制限とerr表示のエスケープ不足。\n確信度: 78%\n\nVOTE: CONDITIONAL",
-                        "conclusion":  "結論: 条件付き承認。未サニタイズの出力経路を塞がねば危険。",
+                        "thought":  "結論: 条件付きで賛成（方向性は認めるが現行設計は非効率的）\n\n理由1: 「LLM研究用途」の判定は出力傾向依拠で誤検出を構造的に回避できず、通常開発への過剰抑制コストが大きい。\n理由2: 自社免除は抑止効果を薄め、回避インセンティブを生む。非対称規制は工学的に安定しない。\n理由3: 重みとデータは分散しており、単社ブロックによる遅延は限定的。既存のOSS系ライセンスが代替路となる。\n\n改善条件: 免除の廃止、誤検出率の公開、第3者評価の固定、対象範囲の明文化。\n\n確信度: 72%\n\nVOTE: CONDITIONAL",
+                        "conclusion":  "結論: 条件付きで賛成（方向性は認めるが現行設計は非効率的）",
                         "entity":  "melc-l@g1"
                     }
                 ],
     "telemetry":  {
-                      "cpu":  15,
+                      "cpu":  20,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  55.2,
-                      "memPct":  89,
+                      "memUsedGB":  55.7,
+                      "memPct":  90,
                       "gpuPct":  0,
-                      "time":  "2026-12-19T13:52:09.4003572+09:00"
+                      "time":  "2026-12-21T14:29:40.5385505+09:00"
                   },
     "ballots":  [
                     {
@@ -121,6 +121,42 @@
                                           "verdict":  "conditional",
                                           "confidence":  0.78,
                                           "conclusion":  "結論: 条件付き承認。未サニタイズの出力経路を塞がねば危険。"
+                                      }
+                                  ]
+                    },
+                    {
+                        "id":  "20261221142938",
+                        "statement":  "Anthropicの方針は正しいか？（2026-12-19発表: 次のOpusモデルから「LLM事前学習の研究」用途を可視ブロックし、古いモデルへ自動フォールバック（APIは選択制）。公開モデルのLLM研究能力の伸びも学習側で抑制済み。目的はAI研究効率の急加速の遅延。社内研究モデルは同じ制限を受けないが、自社も大型事前学習を6週間以上延期し2週間待機検証と外部評価者を導入。批判は「自社だけ免除」「競合潰しの産業政策」。Anthropicは誤検出・不人気を認め、日常コーディングと非LLM機械学習は対象外と明確化。反発でMITNCライセンス登場）",
+                        "generatedAt":  "2026-12-21T14:29:38.2894025+09:00",
+                        "decision":  "approve",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "name":  "MELCHIOR-1",
+                                          "verdict":  "approve",
+                                          "confidence":  0.72,
+                                          "conclusion":  "結論: 条件付きで是認する。"
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "name":  "BALTHASAR-2",
+                                          "verdict":  "approve",
+                                          "confidence":  0.82,
+                                          "conclusion":  "結論: 棄却(管理強化は不可避かつ合理的)"
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "name":  "CASPER-3",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.68,
+                                          "conclusion":  "安全上の遅延という主張は、6週間延期という一時的措置と外部向けの恒常的制限・学習段階での能力抑制との非対称性から、実効性の裏付けが不足している。社内モデルを免除しつつ外部評価者に依存する構造は、リスク低減より統制コストを外部へ転嫁する懸念を払拭できない。一方、「競合潰しの産業政策」とする批判も動機論の域を出ず、旧モデルへの自動フォールバックやAPI選択制、非LLM研究の除外を踏まえると、全面排除と..."
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "name":  "ARTABAN",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.72,
+                                          "conclusion":  "結論: 条件付きで賛成（方向性は認めるが現行設計は非効率的）"
                                       }
                                   ]
                     }
