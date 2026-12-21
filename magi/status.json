@@ -1,6 +1,6 @@
 {
     "statement":  "氷河期世代が苦労してるのは時代が悪かったというのは単なる言い訳で、自助努力が足りなかった結果でしか無い",
-    "generatedAt":  "2026-12-21T22:56:36.2690205+09:00",
+    "generatedAt":  "2026-12-21T22:56:53.9573387+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -35,21 +35,21 @@
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
-                        "state":  "deliberating",
-                        "confidence":  0,
-                        "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "state":  "online",
+                        "confidence":  0.8,
+                        "verdict":  "reject",
+                        "thought":  "結論: この主張は技術的に成立せず、管理の対象とすべきでない。\n理由1: 学卒求人倍率の低下や非正規雇用比率の上昇は統計で確認できる構造的要因であり、個人努力の不足とは排他的ではない。\n理由2: 同一世代内でも所得・雇用の分布は極めて広く、「全員が自助努力不足」ではデータに適合しない。\n理由3: 「言い訳だ」という動機帰属は反証不能な断定であり、検証も抑制も誤りを修正しない。\n\n確信度: 80%\nVOTE: REJECT",
+                        "conclusion":  "結論: この主張は技術的に成立せず、管理の対象とすべきでない。",
+                        "entity":  "melc-l@g1"
                     }
                 ],
     "telemetry":  {
                       "cpu":  100,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  58.6,
+                      "memUsedGB":  58.9,
                       "memPct":  95,
-                      "gpuPct":  65,
-                      "time":  "2026-12-21T22:56:36.2445131+09:00"
+                      "gpuPct":  79,
+                      "time":  "2026-12-21T22:56:53.9329070+09:00"
                   },
     "ballots":  [
                     {
