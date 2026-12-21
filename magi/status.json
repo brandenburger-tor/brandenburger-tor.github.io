@@ -1,6 +1,6 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T21:08:40.1691435+09:00",
+    "generatedAt":  "2026-12-21T21:08:45.2942155+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  4,
+                      "cpu":  14,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  55.7,
+                      "memUsedGB":  55.6,
                       "memPct":  90,
                       "gpuPct":  1,
-                      "time":  "2026-12-21T21:08:40.1661220+09:00"
+                      "time":  "2026-12-21T21:08:45.2911934+09:00"
                   },
     "ballots":  [
                     {
@@ -265,6 +265,42 @@
                                           "verdict":  "approve",
                                           "confidence":  0.84,
                                           "conclusion":  "結論: 親族間での有償性的行為の法的容認には反対する。"
+                                      }
+                                  ]
+                    },
+                    {
+                        "id":  "9CC20D987DB5",
+                        "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
+                        "generatedAt":  "2026-12-21T21:08:42.5680410+09:00",
+                        "decision":  "reject",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "name":  "MELCHIOR-1",
+                                          "verdict":  "reject",
+                                          "confidence":  0.88,
+                                          "conclusion":  "結論: 提訴は支持しない。"
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "name":  "BALTHASAR-2",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.75,
+                                          "conclusion":  "結論: CONDITIONAL"
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "name":  "CASPER-3",
+                                          "verdict":  "reject",
+                                          "confidence":  0,
+                                          "conclusion":  "**結論:** 提訴が指摘するような対中配慮的に見える言動や、感情的・先鋭的な政府批判が一部の論者・活動家に存在し、SNS上で目立ちやすい側面は議論の対象となり得ます。しかし、それを日本の左派・リベラル層全体に広げ、「日本改善の意図がなく中国に迎合して政府を罵倒する集団」と断じるのは、内部の多様性や政策的な動機を見落とした過度な一般化であり、客観的な定義としては成立しません。評価は「左翼層」という..."
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "name":  "ARTABAN",
+                                          "verdict":  "reject",
+                                          "confidence":  0.76,
+                                          "conclusion":  "結論: 立証不能な一般化であり、事実主張として採用すべきでない。"
                                       }
                                   ]
                     }
