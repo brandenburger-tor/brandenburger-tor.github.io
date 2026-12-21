@@ -1,6 +1,6 @@
 {
     "statement":  "氷河期世代が苦労してるのは時代が悪かったというのは単なる言い訳で、自助努力が足りなかった結果でしか無い",
-    "generatedAt":  "2026-12-21T22:53:46.1085860+09:00",
+    "generatedAt":  "2026-12-21T22:53:55.2193442+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -15,7 +15,7 @@
                     {
                         "id":  "balthasar",
                         "name":  "BALTHASAR-2",
-                        "state":  "idle",
+                        "state":  "deliberating",
                         "confidence":  0,
                         "verdict":  "conditional",
                         "thought":  "",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  96,
+                      "cpu":  100,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  56.9,
-                      "memPct":  92,
-                      "gpuPct":  74,
-                      "time":  "2026-12-21T22:53:46.0749382+09:00"
+                      "memUsedGB":  57.7,
+                      "memPct":  94,
+                      "gpuPct":  75,
+                      "time":  "2026-12-21T22:53:55.1919574+09:00"
                   },
     "ballots":  [
                     {
