@@ -37,7 +37,7 @@ body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#10161c 0%,#07
 .hexName{font-weight:700;letter-spacing:.1em;font-size:13px}
 .hexRole{font-size:9px;letter-spacing:.25em;opacity:.75;margin-top:1px}
 .hexVerdict{font-size:21px;font-weight:900;margin-top:8px;letter-spacing:.14em}
-.hex.v-reject .hexVerdict,.hex.v-conditional .hexVerdict,.hex.v-approve .hexVerdict{color:#05070a}
+.hex.v-reject .hexVerdict,.hex.v-conditional .hexVerdict,.hex.v-approve .hexVerdict{color:#fff}
 .hexState{font-size:9px;letter-spacing:.22em;margin-top:4px}.v-reject .hexName,.v-reject .hexRole,.v-conditional .hexName,.v-conditional .hexRole,.v-approve .hexName,.v-approve .hexRole{color:inherit;opacity:.9}
 .hexConf{margin-top:6px;height:3px;background:#1d2630}.hexConfFill{height:100%}
 .auxtag{color:var(--violet)}
