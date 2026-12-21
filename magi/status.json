@@ -1,16 +1,16 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T20:57:56.4221098+09:00",
+    "generatedAt":  "2026-12-21T20:59:11.5337466+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
                         "name":  "MELCHIOR-1",
-                        "state":  "deliberating",
-                        "confidence":  0,
-                        "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "state":  "online",
+                        "confidence":  0.88,
+                        "verdict":  "reject",
+                        "thought":  "content: 結論: 提訴は支持しない。\n理由: 左翼層の主張は憲法・労働・福祉・歴史・外交など国内改善を目的とする場合があり、「中国のご機嫌伺い」という単一動機の一般化は実証的に裏付けが弱い。誤認は政策資源の誤配と不要な対立を招くため、実利上も不当。\n確信度: 88%\nVOTE: REJECT",
+                        "conclusion":  "結論: 提訴は支持しない。",
+                        "entity":  "strata-serve"
                     },
                     {
                         "id":  "balthasar",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  100,
+                      "cpu":  17,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  59.7,
-                      "memPct":  97,
-                      "gpuPct":  92,
-                      "time":  "2026-12-21T20:57:56.4150561+09:00"
+                      "memUsedGB":  59,
+                      "memPct":  96,
+                      "gpuPct":  0,
+                      "time":  "2026-12-21T20:59:11.5292166+09:00"
                   },
     "ballots":  [
                     {
