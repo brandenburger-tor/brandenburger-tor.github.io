@@ -3,13 +3,15 @@ var SYS=[{id:'balthasar',name:'BALTHASAR',role:'MAGI-1',engine:'opencode / gemin
 {id:'melchior',name:'MELCHIOR',role:'MAGI-3',engine:'Strata serve'},
 {id:'artabanza',name:'ARTABAN',role:'AUX',engine:'Melc-L @ G1'}];
 var GATE_PASS='magi42';
+var lastThoughts=[];
+var lastBallots=[];
 function pad(n){return String(n).padStart(2,'0')}
 function tick(){var d=new Date();document.getElementById('clock').textContent=pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
 setInterval(tick,1000);tick();
 function escapeHtml(x){return String(x).replace(/[&<>"'`]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]})}
 function formatDateSafe(v){var t=Date.parse(v);if(!isFinite(t))return '--/-- --:--';var d=new Date(t);return pad(d.getMonth()+1)+'/'+pad(d.getDate())+' '+pad(d.getHours())+':'+pad(d.getMinutes())}
 function gateInit(){
- var g=document.getElementById('gate');
+  var g=document.getElementById('gate');
  var ok=false;try{ok=window.sessionStorage.getItem('magi_gate')==='ok'}catch(e){}
  if(ok){g.hidden=true;return}
  var input=document.getElementById('gateInput');
@@ -49,16 +51,15 @@ function render(status){
  var verdict=null;if(dv==='approved'||dv==='conditional'||dv==='rejected')verdict=dv;
  else if(votes.length){var total=votes.length;verdict='conditional';
   if(count.reject*2>total)verdict='rejected';else if(count.approve===total)verdict='approved';}
+ var bl=Array.isArray(status&&status.ballots)?status.ballots.slice().reverse().slice(0,20):[];
+ lastBallots=bl;
+ document.getElementById('ballots').innerHTML=bl.length?bl.map(function(b,i){var lab=b.decision==='reject'?'否決':'可決';var col=b.decision==='reject'?'var(--red)':'var(--teal)';
+  return '<li class="brow" data-b="'+i+'"><b style="color:'+col+'">'+lab+'</b> <span class="mono bdate">'+formatDateSafe(b.generatedAt)+'</span> — '+escapeHtml(String(b.statement).slice(0,30))+'</li>'}).join(''):'<li class="note">投票記録なし</li>';
  var res=document.getElementById('res');
  if(!verdict){res.textContent='決議未定';res.className='resV vt-none';document.getElementById('tally').hidden=true}
- else{var labels={approved:'可決',rejected:'否決'};verdict=(verdict==='conditional')?'approved':verdict;
+ else{var labels={approved:'可決',rejected:'否決',conditional:'条件付承認'};
   res.textContent=labels[verdict];res.className='resV vt-'+verdict;
-  var tl=document.getElementById('tally');tl.hidden=false;tl.innerHTML='<span>approve: '+count.approve+'</span><span>cond: '+count.conditional+'</span><span>reject: '+count.reject+'</span>';
-  var bl=Array.isArray(status&&status.ballots)?status.ballots.slice().reverse().slice(0,20):[];
-  lastBallots=bl;
-  var bel=document.getElementById('ballots');
-  bel.innerHTML=bl.length?bl.map(function(b,i){var lab=b.decision==='reject'?'否決':'可決';var col=b.decision==='reject'?'var(--red)':'var(--teal)';
-   return '<li class="brow" data-b="'+i+'"><b style="color:'+col+'">'+lab+'</b> <span class="mono bdate">'+formatDateSafe(b.generatedAt)+'</span> — '+escapeHtml(String(b.statement).slice(0,30))+'</li>'}).join(''):'<li class="note">投票記録なし</li>'}
+  var tl=document.getElementById('tally');tl.hidden=false;tl.innerHTML='<span>approve: '+count.approve+'</span><span>cond: '+count.conditional+'</span><span>reject: '+count.reject+'</span>';}
  document.getElementById('statusList').innerHTML=systems.map(function(s){var c=s.state==='online'?'#4fd1c5':s.state==='deliberating'?'#e8b34b':'#39434e';
   var en=s.entity||s.meta.engine;var eng=en?'<span class="mono seng">('+escapeHtml(en)+')</span>':'';
   var tag=s.meta.role.indexOf('MAGI-')===0?('-'+s.meta.role.slice(5)):'';
@@ -79,11 +80,9 @@ function render(status){
  lastThoughts=act;
  document.getElementById('thoughts').innerHTML=act.length?act.map(function(s){return '<div class="tcol" data-i="'+s.ti+'" title="クリックで全文"><div class="tname mono">'+escapeHtml(s.meta.name)+' // '+escapeHtml(s.meta.role)+'</div><div class="ttext">'+escapeHtml(s.thought)+'</div></div>'}).join(''):'<div class="note">審議待機中</div>';
  document.getElementById('err').textContent=''}
-function poll(){fetch('status.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(render).catch(function(e){document.getElementById('err').textContent='状態の読み取り失敗: '+e.message})}
-poll();setInterval(poll,8000);
+function poll(){fetch('status.json?t='+Date.now()).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(render).catch(function(e){document.getElementById('err').textContent='状態の読み取り失敗: '+e.message}).then(function(){setTimeout(poll,8000)})}
+poll();
 // 思考の全文をモーダル(別窓風の重ね表示)で開く
-var lastThoughts=[];
-var lastBallots=[];
 document.getElementById('ballots').addEventListener('click',function(ev){var li=ev.target.closest?ev.target.closest('.brow'):null;if(!li)return;
  var b=lastBallots[Number(li.getAttribute('data-b'))];if(!b)return;
  var NL=String.fromCharCode(10);
