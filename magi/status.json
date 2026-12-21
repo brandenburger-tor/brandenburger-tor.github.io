@@ -1,6 +1,6 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T21:08:11.0929161+09:00",
+    "generatedAt":  "2026-12-21T21:08:40.1691435+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -35,21 +35,21 @@
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
-                        "state":  "deliberating",
-                        "confidence":  0,
-                        "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "state":  "online",
+                        "confidence":  0.76,
+                        "verdict":  "reject",
+                        "thought":  "結論: 立証不能な一般化であり、事実主張として採用すべきでない。\n理由一、「日本で話題になる左翼層」の母体定義が不明で、反証可能性を欠く。\n理由二、動機が「対中忖度」である点は内面推定であり、観測可能なデータで裏付けられない。\n理由三、政府批判と対外姿勢の相関・因果は未検証で、一部事例の過剰一般化と判断する。\n\n確信度: 76%\n\nVOTE: REJECT",
+                        "conclusion":  "結論: 立証不能な一般化であり、事実主張として採用すべきでない。",
+                        "entity":  "melc-l@g1"
                     }
                 ],
     "telemetry":  {
-                      "cpu":  18,
+                      "cpu":  4,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  55.8,
+                      "memUsedGB":  55.7,
                       "memPct":  90,
-                      "gpuPct":  0,
-                      "time":  "2026-12-21T21:08:11.0883952+09:00"
+                      "gpuPct":  1,
+                      "time":  "2026-12-21T21:08:40.1661220+09:00"
                   },
     "ballots":  [
                     {
