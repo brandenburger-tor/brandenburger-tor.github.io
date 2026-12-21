@@ -1,16 +1,16 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T20:29:23.2753635+09:00",
+    "generatedAt":  "2026-12-21T20:30:14.0200748+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
                         "name":  "MELCHIOR-1",
-                        "state":  "deliberating",
-                        "confidence":  0,
+                        "state":  "online",
+                        "confidence":  0.75,
                         "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "thought":  "content: 結論: 部分的に観察されうるが、一般命題としては不成立。条件付きで管理対象。\n\n理由: 実利・既存資源の観点では、中国関連の利害が国内批判を歪めている事例があれば、検証・監視に値する。ただし「日本で話題になる左翼層」全体を「中国のご機嫌伺い」と断定するのは過度な一般化で、福祉・労働・憲法・反戦など国内改善を目的とする動機まで混同する。実務的な管理には、個人や団体ではなく、発言内容・資金源・行動単位での個別検証を条件とすべきだ。\n\n確信度: 75%\nVOTE: CONDITIONAL",
+                        "conclusion":  "結論: 部分的に観察されうるが、一般命題としては不成立。条件付きで管理対象。",
+                        "entity":  "strata-serve"
                     },
                     {
                         "id":  "balthasar",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  7,
+                      "cpu":  6,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  58.5,
-                      "memPct":  95,
+                      "memUsedGB":  58,
+                      "memPct":  94,
                       "gpuPct":  0,
-                      "time":  "2026-12-21T20:29:23.2708453+09:00"
+                      "time":  "2026-12-21T20:30:14.0125363+09:00"
                   },
     "ballots":  [
                     {
