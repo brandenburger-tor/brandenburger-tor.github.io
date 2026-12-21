@@ -1,16 +1,16 @@
 {
     "statement":  "メルカリは闇市。利用者にも古物商許可の登録を必須にするなど盗品売買や転売対策を外部圧力でかけ犯罪者を締め出させよ",
-    "generatedAt":  "2026-12-21T22:14:11.9231881+09:00",
+    "generatedAt":  "2026-12-21T22:14:41.7485205+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
                         "name":  "MELCHIOR-1",
-                        "state":  "deliberating",
-                        "confidence":  0,
+                        "state":  "online",
+                        "confidence":  0.72,
                         "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "thought":  "content: 結論: 条件付きで賛成。\n\n理由: 全利用者に古物商許可を義務付けるのは実務的に過剰で、既存資源・取引利便性を損ない、取引が外部に逃げるだけで効果は限定的。盗品や無届転売の抑止には、高頻度販売者・高額品・不審取引に限定した本人確認・記録保存・行政連携など、対象を絞った管理が現実的。犯罪者の排除は、一律登録より取引リスクに基づく取り締まりで十分。\n\n確信度: 72%\n\nVOTE: CONDITIONAL",
+                        "conclusion":  "結論: 条件付きで賛成。",
+                        "entity":  "strata-serve"
                     },
                     {
                         "id":  "balthasar",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  9,
+                      "cpu":  20,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  56.2,
+                      "memUsedGB":  56.1,
                       "memPct":  91,
                       "gpuPct":  0,
-                      "time":  "2026-12-21T22:14:11.9065604+09:00"
+                      "time":  "2026-12-21T22:14:41.7303851+09:00"
                   },
     "ballots":  [
                     {
