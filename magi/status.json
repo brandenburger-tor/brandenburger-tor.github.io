@@ -1,6 +1,6 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T21:08:05.7303105+09:00",
+    "generatedAt":  "2026-12-21T21:08:11.0929161+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -35,7 +35,7 @@
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
-                        "state":  "idle",
+                        "state":  "deliberating",
                         "confidence":  0,
                         "verdict":  "conditional",
                         "thought":  "",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  7,
+                      "cpu":  18,
                       "memTotalGB":  61.7,
                       "memUsedGB":  55.8,
                       "memPct":  90,
                       "gpuPct":  0,
-                      "time":  "2026-12-21T21:08:05.7272934+09:00"
+                      "time":  "2026-12-21T21:08:11.0883952+09:00"
                   },
     "ballots":  [
                     {
