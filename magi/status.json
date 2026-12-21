@@ -1,6 +1,6 @@
 {
     "statement":  "日本で話題になる左翼層とは日本という国家の改善ではなく、中国のご機嫌伺いで政府に罵詈雑言浴びせる集団である",
-    "generatedAt":  "2026-12-21T20:59:17.0802032+09:00",
+    "generatedAt":  "2026-12-21T21:06:31.5576974+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -15,12 +15,12 @@
                     {
                         "id":  "balthasar",
                         "name":  "BALTHASAR-2",
-                        "state":  "deliberating",
-                        "confidence":  0,
+                        "state":  "online",
+                        "confidence":  0.75,
                         "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "thought":  "結論: CONDITIONAL\n\n思考過程:\n国家批判と外部意図への依存を同一視する言説は、政治的対立において過度な単純化とレッテル貼りのリスクを孕む。健全な民主主義社会において、多様な批判精神や政府の政策に対する監視機能は必要不可欠であり、一律に「管理・排除の対象」とすることは権力の濫用や言論封殺の危険性を高める。ただし、安全保障上の脅威や不当な外国勢力への迎合が実証される場合に限り、法と証拠に基づく厳格な規律管理は正当化される余地がある。したがって無条件の賛否ではなく、厳密な事実検証と法治に基づく限定的な適用を条件とすべきである。\n\n確信度: 75%\n\nVOTE: CONDITIONAL\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
+                        "conclusion":  "結論: CONDITIONAL",
+                        "entity":  "google/gemini-3.5-flash-lite"
                     },
                     {
                         "id":  "casper",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  4,
+                      "cpu":  13,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  59.1,
-                      "memPct":  96,
-                      "gpuPct":  0,
-                      "time":  "2026-12-21T20:59:17.0771882+09:00"
+                      "memUsedGB":  55.8,
+                      "memPct":  90,
+                      "gpuPct":  1,
+                      "time":  "2026-12-21T21:06:31.5546777+09:00"
                   },
     "ballots":  [
                     {
