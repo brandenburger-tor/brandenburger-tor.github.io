@@ -1,6 +1,6 @@
 {
     "statement":  "多くの人がローカルLLMに期待しているのは無検閲のエロ画像生成である",
-    "generatedAt":  "2026-12-21T21:23:10.7964867+09:00",
+    "generatedAt":  "2026-12-21T21:23:27.2919129+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -25,12 +25,12 @@
                     {
                         "id":  "casper",
                         "name":  "CASPER-3",
-                        "state":  "deliberating",
-                        "confidence":  0,
-                        "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "state":  "online",
+                        "confidence":  0.78,
+                        "verdict":  "reject",
+                        "thought":  "「ローカルLLM」と「画像生成」の混同自体に懐疑の目を向けるべきだ。前者は言語モデルであり、画像生成を担う拡散モデル等とは技術が異なる。俗称としてローカルAI全般を指すとしても、無検閲の性的画像生成がクラウド検閲回避の強力な牽引役である点は否定できない。しかし「多くの人が期待している」と断定する定量的な裏付けは乏しい。実際には機密情報の保護、API課金の回避、オフライン利用、コーディングや業務効率化を目的とする層も大きく、性的用途は可視化されやすい一側面に過ぎない。目立つ需要を全体の総意へ過大一般化すべきではない。\n結論: 技術混同と過大一般化を含み、提訴は妥当でない\n確信度: 78%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · gemini-helium\r\n\u001b[93m\u001b[1m! \u001b[0mretrying (attempt 2): This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\r\n",
+                        "conclusion":  "結論: 技術混同と過大一般化を含み、提訴は妥当でない",
+                        "entity":  "opencode/default"
                     },
                     {
                         "id":  "artabanza",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  1,
+                      "cpu":  7,
                       "memTotalGB":  61.7,
                       "memUsedGB":  58.3,
                       "memPct":  94,
-                      "gpuPct":  1,
-                      "time":  "2026-12-21T21:23:10.7934659+09:00"
+                      "gpuPct":  2,
+                      "time":  "2026-12-21T21:23:27.2888929+09:00"
                   },
     "ballots":  [
                     {
