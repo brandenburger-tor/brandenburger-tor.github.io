@@ -1,6 +1,6 @@
 {
     "statement":  "メルカリは闇市。利用者にも古物商許可の登録を必須にするなど盗品売買や転売対策を外部圧力でかけ犯罪者を締め出させよ",
-    "generatedAt":  "2026-12-21T22:15:51.4705044+09:00",
+    "generatedAt":  "2026-12-21T22:15:56.1301860+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -35,7 +35,7 @@
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
-                        "state":  "idle",
+                        "state":  "deliberating",
                         "confidence":  0,
                         "verdict":  "conditional",
                         "thought":  "",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  2,
+                      "cpu":  6,
                       "memTotalGB":  61.7,
                       "memUsedGB":  56,
                       "memPct":  91,
                       "gpuPct":  0,
-                      "time":  "2026-12-21T22:15:51.4508576+09:00"
+                      "time":  "2026-12-21T22:15:56.1120488+09:00"
                   },
     "ballots":  [
                     {
