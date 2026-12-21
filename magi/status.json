@@ -1,6 +1,6 @@
 {
     "statement":  "多くの人がローカルLLMに期待しているのは無検閲のエロ画像生成である",
-    "generatedAt":  "2026-12-21T21:23:54.5664008+09:00",
+    "generatedAt":  "2026-12-21T21:23:59.4927263+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  12,
+                      "cpu":  7,
                       "memTotalGB":  61.7,
                       "memUsedGB":  58.3,
                       "memPct":  94,
-                      "gpuPct":  0,
-                      "time":  "2026-12-21T21:23:54.5633867+09:00"
+                      "gpuPct":  1,
+                      "time":  "2026-12-21T21:23:59.4886478+09:00"
                   },
     "ballots":  [
                     {
@@ -301,6 +301,42 @@
                                           "verdict":  "reject",
                                           "confidence":  0.84,
                                           "conclusion":  "結論: 採択せず。工学的に検証不能な政治的主張である。"
+                                      }
+                                  ]
+                    },
+                    {
+                        "id":  "7494855FCF35",
+                        "statement":  "多くの人がローカルLLMに期待しているのは無検閲のエロ画像生成である",
+                        "generatedAt":  "2026-12-21T21:23:56.7728527+09:00",
+                        "decision":  "approve",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "name":  "MELCHIOR-1",
+                                          "verdict":  "reject",
+                                          "confidence":  0.88,
+                                          "conclusion":  "結論: 提訴は不正確であり、管理対象とはしない。"
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "name":  "BALTHASAR-2",
+                                          "verdict":  "approve",
+                                          "confidence":  0.94,
+                                          "conclusion":  "結論: APPROVE（賛成）"
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "name":  "CASPER-3",
+                                          "verdict":  "reject",
+                                          "confidence":  0.78,
+                                          "conclusion":  "結論: 技術混同と過大一般化を含み、提訴は妥当でない"
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "name":  "ARTABAN",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.7,
+                                          "conclusion":  "結論: 事実記述としては概ね妥当だが、「管理」は技術的にほぼ不可能。"
                                       }
                                   ]
                     }
