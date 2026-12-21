@@ -1,6 +1,6 @@
 {
     "statement":  "多くの人がローカルLLMに期待しているのは無検閲のエロ画像生成である",
-    "generatedAt":  "2026-12-21T21:23:32.6202477+09:00",
+    "generatedAt":  "2026-12-21T21:23:54.5664008+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -35,21 +35,21 @@
                     {
                         "id":  "artabanza",
                         "name":  "ARTABAN",
-                        "state":  "deliberating",
-                        "confidence":  0,
+                        "state":  "online",
+                        "confidence":  0.7,
                         "verdict":  "conditional",
-                        "thought":  "",
-                        "conclusion":  "",
-                        "entity":  ""
+                        "thought":  "結論: 事実記述としては概ね妥当だが、「管理」は技術的にほぼ不可能。\n\n理由: ①ローカル実行では通信・ログ・審査層が存在せず、出力段階の制御手段が設計上ない。②「制限なしを求めてローカルLLMを選ぶ」という期待は、モデル選定行動から観測可能な事実として成立する。③法は期待ではなく実害(肖像権・名誉・未成年)に介入すべきで、技術や願望自体の管理は費用対効果が悪すぎる。\n\n確信度: 70%\n\nVOTE: CONDITIONAL",
+                        "conclusion":  "結論: 事実記述としては概ね妥当だが、「管理」は技術的にほぼ不可能。",
+                        "entity":  "melc-l@g1"
                     }
                 ],
     "telemetry":  {
-                      "cpu":  8,
+                      "cpu":  12,
                       "memTotalGB":  61.7,
                       "memUsedGB":  58.3,
                       "memPct":  94,
-                      "gpuPct":  1,
-                      "time":  "2026-12-21T21:23:32.6169583+09:00"
+                      "gpuPct":  0,
+                      "time":  "2026-12-21T21:23:54.5633867+09:00"
                   },
     "ballots":  [
                     {
