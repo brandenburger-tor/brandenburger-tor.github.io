@@ -1,6 +1,6 @@
 {
     "statement":  "メルカリは闇市。利用者にも古物商許可の登録を必須にするなど盗品売買や転売対策を外部圧力でかけ犯罪者を締め出させよ",
-    "generatedAt":  "2026-12-21T22:16:14.7976301+09:00",
+    "generatedAt":  "2026-12-21T22:16:19.6118194+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -44,12 +44,12 @@
                     }
                 ],
     "telemetry":  {
-                      "cpu":  7,
+                      "cpu":  5,
                       "memTotalGB":  61.7,
-                      "memUsedGB":  55.9,
+                      "memUsedGB":  56,
                       "memPct":  91,
                       "gpuPct":  0,
-                      "time":  "2026-12-21T22:16:14.7840421+09:00"
+                      "time":  "2026-12-21T22:16:19.5921620+09:00"
                   },
     "ballots":  [
                     {
@@ -337,6 +337,42 @@
                                           "verdict":  "conditional",
                                           "confidence":  0.79,
                                           "conclusion":  "結論: \u003c技術的に執行不可能であり、包括的管理は非合理的\u003e"
+                                      }
+                                  ]
+                    },
+                    {
+                        "id":  "55CB335BCA59",
+                        "statement":  "メルカリは闇市。利用者にも古物商許可の登録を必須にするなど盗品売買や転売対策を外部圧力でかけ犯罪者を締め出させよ",
+                        "generatedAt":  "2026-12-21T22:16:17.1303211+09:00",
+                        "decision":  "approve",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "name":  "MELCHIOR-1",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.72,
+                                          "conclusion":  "結論: 条件付きで賛成。"
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "name":  "BALTHASAR-2",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.82,
+                                          "conclusion":  "結論: CONDITIONAL"
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "name":  "CASPER-3",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.84,
+                                          "conclusion":  "結論: 過度な一律規制は退け、営利出品者への選別的規制と捜査連携の法制化にとどめるべき。"
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "name":  "ARTABAN",
+                                          "verdict":  "conditional",
+                                          "confidence":  0.78,
+                                          "conclusion":  "結論: 現行案は技術的に非現実的であり、代替規制を条件に賛成する。"
                                       }
                                   ]
                     }
