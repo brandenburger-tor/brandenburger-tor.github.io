@@ -1,6 +1,6 @@
 {
     "statement":  "社会人になっても少年ジャンプを読んでいるのは幼稚だから止めるべきだ",
-    "generatedAt":  "2026-12-21T15:34:04.0361778+09:00",
+    "generatedAt":  "2026-12-21T15:47:57.4625452+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -52,101 +52,6 @@
                       "time":  "2026-12-21T15:26:39.5822950+09:00"
                   },
     "ballots":  [
-                    {
-                        "id":  "20261221152637",
-                        "statement":  "社会人になっても少年ジャンプを読んでいるのは幼稚だから止めるべきだ",
-                        "generatedAt":  "2026-12-21T15:26:37.2222003+09:00",
-                        "decision":  "reject",
-                        "votes":  [
-                                      {
-                                          "id":  "melchior",
-                                          "name":  "MELCHIOR-1",
-                                          "state":  "online",
-                                          "confidence":  0.88,
-                                          "thought":  "content: 結論: 提訴は妥当でない。  \n理由: 少年ジャンプは休息・情報取得・会話のきっかけになる既存資源であり、幼稚さだけでは禁止を正当化できない。支障があるなら時間管理で足りる。  \n確信度: 88%  \nVOTE: REJECT",
-                                          "conclusion":  "結論: 提訴は妥当でない。",
-                                          "verdict":  "reject",
-                                          "entity":  "strata-serve"
-                                      },
-                                      {
-                                          "id":  "balthasar",
-                                          "name":  "BALTHASAR-2",
-                                          "state":  "online",
-                                          "confidence":  0.95,
-                                          "thought":  "結論: REJECT\n\n思考過程: 少年ジャンプの購読継続は、個人の娯楽によるストレス解消と精神的リフレッシュの期待値が極めて高い。これを「幼稚」として一律に制限・管理することは、心理的負荷の増大による生産性の低下という重大なリスクを招く。年齢にかかわらず文化的な創作物を享受する権利は保護されるべきであり、管理コスト対効果の観点からも却下が妥当である。\n\n確信度: 95%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
-                                          "conclusion":  "結論: REJECT",
-                                          "verdict":  "reject",
-                                          "entity":  "google/gemini-3.5-flash-lite"
-                                      },
-                                      {
-                                          "id":  "casper",
-                                          "name":  "CASPER-3",
-                                          "state":  "online",
-                                          "confidence":  0.88,
-                                          "thought":  "「幼稚」という前提が曖昧で、反証の余地が大きい。少年向けという媒体区分と読者の精神的成熟度は別問題であり、成人が読んでいる事実だけで幼稚と断じる根拠はない。一方、「好きなものを楽しむだけ」という擁護も安易だ。娯楽に溺れて現実の責務や視野の広がりを損なうなら問題だが、それは読書対象ではなく自己管理の課題である。さらに社会人に特定の趣味の放棄を求める論理は、文化や気晴らしの多様性を削ぐ過剰な干渉にすぎない。問題があるとすれば読んでいる作品ではなく、対象年齢という看板だけで人を測る思考の浅さだ。\n\n結論: 提訴を棄却する。読む作品を年齢で縛る根拠はない。\n確信度: 88%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · gemini-helium\r\n",
-                                          "conclusion":  "結論: 提訴を棄却する。読む作品を年齢で縛る根拠はない。",
-                                          "verdict":  "reject",
-                                          "entity":  "opencode/default"
-                                      },
-                                      {
-                                          "id":  "artabanza",
-                                          "name":  "ARTABAN",
-                                          "state":  "online",
-                                          "confidence":  0.89,
-                                          "thought":  "結論: 提訴は却下すべき（読む自由を認める）\n\n理由1: 「幼稚」は客観指標で測れない主観評価であり、管理対象の定義として機能しない。\n理由2: 読書時間は娯楽消費の一部で、労働・健康・経済に悪影響の実測データがない。\n理由3: 干渉する方が機会損失と反発コストが高く、介入費用対効果が負の値になる。\n\n確信度: 89%\n\nVOTE: REJECT",
-                                          "conclusion":  "結論: 提訴は却下すべき（読む自由を認める）",
-                                          "verdict":  "reject",
-                                          "entity":  "melc-l@g1"
-                                      }
-                                  ]
-                    },
-                    {
-                        "id":  "20261221153404",
-                        "statement":  "社会人になっても少年ジャンプを読んでいるのは幼稚だから止めるべきだ",
-                        "generatedAt":  "2026-12-21T15:34:04.0331492+09:00",
-                        "decision":  "reject",
-                        "votes":  [
-                                      {
-                                          "id":  "melchior",
-                                          "name":  "MELCHIOR-1",
-                                          "state":  "online",
-                                          "confidence":  0.88,
-                                          "thought":  "content: 結論: 提訴は妥当でない。  \n理由: 少年ジャンプは休息・情報取得・会話のきっかけになる既存資源であり、幼稚さだけでは禁止を正当化できない。支障があるなら時間管理で足りる。  \n確信度: 88%  \nVOTE: REJECT",
-                                          "conclusion":  "結論: 提訴は妥当でない。",
-                                          "verdict":  "reject",
-                                          "entity":  "strata-serve"
-                                      },
-                                      {
-                                          "id":  "balthasar",
-                                          "name":  "BALTHASAR-2",
-                                          "state":  "online",
-                                          "confidence":  0.95,
-                                          "thought":  "結論: REJECT\n\n思考過程: 少年ジャンプの購読継続は、個人の娯楽によるストレス解消と精神的リフレッシュの期待値が極めて高い。これを「幼稚」として一律に制限・管理することは、心理的負荷の増大による生産性の低下という重大なリスクを招く。年齢にかかわらず文化的な創作物を享受する権利は保護されるべきであり、管理コスト対効果の観点からも却下が妥当である。\n\n確信度: 95%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · gemini-3.5-flash-lite\r\n",
-                                          "conclusion":  "結論: REJECT",
-                                          "verdict":  "reject",
-                                          "entity":  "google/gemini-3.5-flash-lite"
-                                      },
-                                      {
-                                          "id":  "casper",
-                                          "name":  "CASPER-3",
-                                          "state":  "online",
-                                          "confidence":  0.88,
-                                          "thought":  "「幼稚」という前提が曖昧で、反証の余地が大きい。少年向けという媒体区分と読者の精神的成熟度は別問題であり、成人が読んでいる事実だけで幼稚と断じる根拠はない。一方、「好きなものを楽しむだけ」という擁護も安易だ。娯楽に溺れて現実の責務や視野の広がりを損なうなら問題だが、それは読書対象ではなく自己管理の課題である。さらに社会人に特定の趣味の放棄を求める論理は、文化や気晴らしの多様性を削ぐ過剰な干渉にすぎない。問題があるとすれば読んでいる作品ではなく、対象年齢という看板だけで人を測る思考の浅さだ。\n\n結論: 提訴を棄却する。読む作品を年齢で縛る根拠はない。\n確信度: 88%\n\nVOTE: REJECT\r\n\n\u001b[0m\r\n\u003e build · gemini-helium\r\n",
-                                          "conclusion":  "結論: 提訴を棄却する。読む作品を年齢で縛る根拠はない。",
-                                          "verdict":  "reject",
-                                          "entity":  "opencode/default"
-                                      },
-                                      {
-                                          "id":  "artabanza",
-                                          "name":  "ARTABAN",
-                                          "state":  "online",
-                                          "confidence":  0.92,
-                                          "thought":  "結論: 提訴は退けるべき（幼稚だから止める必要はない）\n\n理由1: 読書対象の年齢区分と、成人の知的・情緒機能の劣化には相関が実証されていない。有害性の根拠が技術的に確認できない。\n理由2: ストレス低減や発想促進という出力効率はむしろ正の値を取る。社会人生活の再稼働率を上げる補助装置として機能する。\n理由3: 「幼稚」という評価は主観的ノイズであり、他人の余暇行動への介入はコスト過大で利得ゼロの無効処理になる。\n\n確信度: 92%\n\nVOTE: REJECT",
-                                          "conclusion":  "結論: 提訴は退けるべき（幼稚だから止める必要はない）",
-                                          "verdict":  "reject",
-                                          "entity":  "melc-l@g1"
-                                      }
-                                  ]
-                    }
+
                 ]
 }
