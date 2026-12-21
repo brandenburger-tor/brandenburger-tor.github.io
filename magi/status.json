@@ -1,6 +1,6 @@
 {
     "statement":  "氷河期世代が苦労してるのは時代が悪かったというのは単なる言い訳で、自助努力が足りなかった結果でしか無い",
-    "generatedAt":  "2026-12-21T22:56:53.9573387+09:00",
+    "generatedAt":  "2026-12-21T22:56:59.2637699+09:00",
     "systems":  [
                     {
                         "id":  "melchior",
@@ -48,8 +48,8 @@
                       "memTotalGB":  61.7,
                       "memUsedGB":  58.9,
                       "memPct":  95,
-                      "gpuPct":  79,
-                      "time":  "2026-12-21T22:56:53.9329070+09:00"
+                      "gpuPct":  78,
+                      "time":  "2026-12-21T22:56:59.2359655+09:00"
                   },
     "ballots":  [
                     {
@@ -373,6 +373,42 @@
                                           "verdict":  "conditional",
                                           "confidence":  0.78,
                                           "conclusion":  "結論: 反対（技術的に非実行な手段）"
+                                      }
+                                  ]
+                    },
+                    {
+                        "id":  "9E2F50EFBFC5",
+                        "statement":  "氷河期世代が苦労してるのは時代が悪かったというのは単なる言い訳で、自助努力が足りなかった結果でしか無い",
+                        "generatedAt":  "2026-12-21T22:56:56.5475735+09:00",
+                        "decision":  "reject",
+                        "votes":  [
+                                      {
+                                          "id":  "melchior",
+                                          "name":  "MELCHIOR-1",
+                                          "verdict":  "reject",
+                                          "confidence":  0.92,
+                                          "conclusion":  "結論: 提訴は妥当ではなく、管理すべき主張ではない。"
+                                      },
+                                      {
+                                          "id":  "balthasar",
+                                          "name":  "BALTHASAR-2",
+                                          "verdict":  "reject",
+                                          "confidence":  0.92,
+                                          "conclusion":  "結論: REJECT"
+                                      },
+                                      {
+                                          "id":  "casper",
+                                          "name":  "CASPER-3",
+                                          "verdict":  "reject",
+                                          "confidence":  0.88,
+                                          "conclusion":  "結論: 構造的要因と個人的要因の複合であり、自助努力不足のみへの還元は不適切。"
+                                      },
+                                      {
+                                          "id":  "artabanza",
+                                          "name":  "ARTABAN",
+                                          "verdict":  "reject",
+                                          "confidence":  0.8,
+                                          "conclusion":  "結論: この主張は技術的に成立せず、管理の対象とすべきでない。"
                                       }
                                   ]
                     }
