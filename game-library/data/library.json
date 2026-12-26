@@ -15705,8 +15705,28 @@
    "notes": "eShop購入(ec.nintendo.com 記録)"
   },
   {
-   "title": "ピクロスS NAMCO LEGENDARY edition ビビッドナイト アイドル麻雀 ファイナルロマンス4 Remaster 確認いただける利用記録は過去2年分です。 1 2 3 ご利用規約 プライバシーポリシー 資金決済法に基づく表示",
-   "normalized": "ピクロスs namco legendary edition ビビッドナイト アイドル麻雀 ファイナルロマンス4 remaster 確認いただける利用記録は過去2年分です 1 2 3 ご利用規約 プライバシーポリシー 資金決済法に基づく表示",
+   "title": "ピクロスS NAMCO LEGENDARY edition",
+   "normalized": "ピクロスs namco legendary edition",
+   "aliases": [],
+   "platforms": [
+    "switch"
+   ],
+   "purchase_date": "2024-12-21",
+   "notes": "eShop購入(ec.nintendo.com 記録)"
+  },
+  {
+   "title": "ビビッドナイト",
+   "normalized": "ビビッドナイト",
+   "aliases": [],
+   "platforms": [
+    "switch"
+   ],
+   "purchase_date": "2024-12-21",
+   "notes": "eShop購入(ec.nintendo.com 記録)"
+  },
+  {
+   "title": "アイドル麻雀 ファイナルロマンス4 Remaster",
+   "normalized": "アイドル麻雀 ファイナルロマンス4 remaster",
    "aliases": [],
    "platforms": [
     "switch"
